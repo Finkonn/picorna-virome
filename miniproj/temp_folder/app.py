@@ -37,7 +37,9 @@ HOST_COL    = "host_names_normalized"
 COUNTRY_COL = "country_iso3"
 YEAR_COL    = "year"
 CLASS_COL   = "host_class"
+VIRUS_COL   = "virus"
 
+# ---------- sidebar ----------
 # ---------- sidebar ----------
 st.sidebar.header("Filters")
 
@@ -47,16 +49,74 @@ class_filter = st.sidebar.multiselect(
     default=[],
 )
 
+class_contains = st.sidebar.multiselect(
+    "Only clusters that contain class(es):",
+    ["bat", "mammal", "unknown", "other"],
+    default=[],
+    help="Keep clusters whose class set includes at least these classes "
+         "(may contain others too).",
+)
+
 min_seqs = st.sidebar.slider(
     "Min sequences in cluster",
     int(summ["n_seqs"].min()), int(summ["n_seqs"].max()),
     int(summ["n_seqs"].min()),
 )
 
+# content filters (host / country / year / virus)
+st.sidebar.markdown("---")
+st.sidebar.subheader("Cluster content filters")
+
+all_hosts     = sorted(df[HOST_COL].unique().tolist())
+all_countries = sorted(df[COUNTRY_COL].unique().tolist())
+all_years     = sorted(df[YEAR_COL].unique().tolist())
+all_viruses   = sorted(df[VIRUS_COL].unique().tolist())
+
+host_filter = st.sidebar.multiselect(
+    "Clusters containing host(s):",
+    all_hosts,
+    default=[],
+    help="Keep clusters that contain at least one sequence with any of these hosts.",
+)
+country_filter = st.sidebar.multiselect(
+    "Clusters containing country/countries:",
+    all_countries,
+    default=[],
+    help="Keep clusters that contain at least one sequence from any of these countries.",
+)
+year_filter = st.sidebar.multiselect(
+    "Clusters containing year(s):",
+    all_years,
+    default=[],
+    help="Keep clusters that contain at least one sequence from any of these years.",
+)
+virus_filter = st.sidebar.multiselect(
+    "Clusters containing virus(es):",
+    all_viruses,
+    default=[],
+    help="Keep clusters that contain at least one sequence with any of these viruses.",
+)
+
 view = summ.copy()
 if class_filter:
     view = view[view["class_set"] == frozenset(class_filter)]
+if class_contains:
+    view = view[view["class_set"] >= frozenset(class_contains)]
 view = view[view["n_seqs"] >= min_seqs]
+
+# apply content filters — keep clusters that match any selected value per field
+if host_filter:
+    keep = df.loc[df[HOST_COL].isin(host_filter), "cluster_number"].unique()
+    view = view[view["cluster_number"].isin(keep)]
+if country_filter:
+    keep = df.loc[df[COUNTRY_COL].isin(country_filter), "cluster_number"].unique()
+    view = view[view["cluster_number"].isin(keep)]
+if year_filter:
+    keep = df.loc[df[YEAR_COL].isin(year_filter), "cluster_number"].unique()
+    view = view[view["cluster_number"].isin(keep)]
+if virus_filter:
+    keep = df.loc[df[VIRUS_COL].isin(virus_filter), "cluster_number"].unique()
+    view = view[view["cluster_number"].isin(keep)]
 
 # ---------- header ----------
 st.title("Cluster browser")
@@ -93,7 +153,6 @@ def overview_panel(df, view, class_filter):
 
     # ---- 1. top chart: class composition, or n_seqs distribution if filtered ----
     if class_filter:
-        # distribution of cluster sizes among the filtered clusters
         fig = px.histogram(
             view, x="n_seqs", nbins=30,
             color_discrete_sequence=["#6b7280"],
@@ -125,7 +184,7 @@ def overview_panel(df, view, class_filter):
         st.markdown("**Clusters by host-class composition**")
         st.plotly_chart(fig_cls, use_container_width=True)
 
-    # ---- 2. distribution charts (unchanged) ----
+    # ---- 2. distribution charts ----
     c1, c2, c3 = st.columns(3)
 
     with c1:
@@ -159,6 +218,21 @@ def overview_panel(df, view, class_filter):
                           xaxis_title=None, yaxis_title="sequences",
                           title=f"Years (n={len(sub_view)})")
         st.plotly_chart(fig, use_container_width=True)
+
+    # ---- 3. overall virus distribution ----
+    vc = sub_view[VIRUS_COL].value_counts().head(20).reset_index()
+    vc.columns = ["virus", "n"]
+    fig_virus = px.bar(
+        vc, x="n", y="virus", orientation="h",
+        color_discrete_sequence=["#9333ea"],
+    )
+    fig_virus.update_layout(
+        height=max(320, 20 * len(vc)), margin=dict(l=0, r=0, t=20, b=0),
+        yaxis=dict(autorange="reversed"),
+        xaxis_title="sequences", yaxis_title=None,
+        title=f"Top viruses (n={len(sub_view)})",
+    )
+    st.plotly_chart(fig_virus, use_container_width=True)
 
 # =========================================================
 # CLUSTER MODE — a cluster is selected
@@ -194,7 +268,7 @@ def cluster_panel(df, summ, picked):
                         use_container_width=True)
     with r1c2:
         st.markdown("### Virus")
-        st.plotly_chart(bar(sub["virus"], "virus", "#9333ea", 360),
+        st.plotly_chart(bar(sub[VIRUS_COL], "virus", "#9333ea", 360),
                         use_container_width=True)
 
     r2c1, r2c2 = st.columns(2)
@@ -223,7 +297,7 @@ with col_detail:
         picked = int(view.iloc[selected_rows[0]]["cluster_number"])
         cluster_panel(df, summ, picked)
     else:
-        overview_panel(df, view, class_filter) 
+        overview_panel(df, view, class_filter)
 
 # =========================================================
 # BOTTOM — top-10 clusters stacked panel (always visible)
@@ -248,15 +322,12 @@ COLORS = {"host": px.colors.qualitative.Set3,
           "country": px.colors.qualitative.Plotly,
           "year": px.colors.qualitative.T10}[mode]
 
-# order clusters by n_seqs (largest first) for the x-axis
 order = top10["cluster_number"].tolist()
 sub_top = df[df["cluster_number"].isin(order)].copy()
 
-# build stacked counts per (cluster, category)
 piv = (sub_top.groupby(["cluster_number", COL]).size()
        .reset_index(name="n"))
 
-# keep category order stable: by overall frequency in top10
 cat_order = (piv.groupby(COL)["n"].sum()
              .sort_values(ascending=False).index.tolist())
 
