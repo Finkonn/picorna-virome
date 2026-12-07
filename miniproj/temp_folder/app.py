@@ -5,10 +5,14 @@ import plotly.graph_objects as go
 
 st.set_page_config(page_title="Cluster browser", layout="wide")
 
-# ---------- load ----------
+import os
+
+APP_DIR = os.path.dirname(os.path.abspath(__file__))
+CSV_PATH = os.path.join(APP_DIR, "clusters_members_normalized.csv")
+
 @st.cache_data
 def load():
-    df = pd.read_csv("clusters_members_normalized.csv")
+    df = pd.read_csv(CSV_PATH)
     df["cluster_number"]    = df["cluster_number"].astype(int)
     df["n_seqs_in_cluster"] = df["n_seqs_in_cluster"].astype(int)
     for col in ("country", "sublocation", "year",
