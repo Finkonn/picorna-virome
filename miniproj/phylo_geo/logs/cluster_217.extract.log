@@ -1,0 +1,7 @@
+$ C:\MALICHAVA\Tools\miniconda\envs\virus\python.exe get_cluster_seqs.py --csv clusters_members_normalized.csv --fasta all_pcr_sequences_together_aln_no_dupes_no_gaps_results_all_seqs.translated.faa --outdir cluster_fastas 217
+
+Loading clusters_members_normalized.csv ...
+Extracting 1 cluster(s) from all_pcr_sequences_together_aln_no_dupes_no_gaps_results_all_seqs.translated.faa ...
+[info] skipped 444 empty-sequence record(s)
+  cluster 217: 27 sequence(s) -> cluster_fastas\cluster_217.fasta
+Done.

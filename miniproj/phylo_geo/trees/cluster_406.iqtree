@@ -1,0 +1,409 @@
+IQ-TREE 3.0.1 built May  5 2025
+
+Input file name: aligned\cluster_406.aln.fasta
+Type of analysis: ModelFinder + tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 994018
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Hector Banos, Andrew J. Roger,
+Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman, Matthew W. Hahn,
+Gavin Huttley, Robert Lanfear, Bui Quang Minh (2025)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Submitted.
+
+Please also cite the following paper(s) for the feature(s) that you used:
+
+To cite ModelFinder please use: 
+
+Subha Kalyaanamoorthy, Bui Quang Minh, Thomas KF Wong, Arndt von Haeseler,
+and Lars S Jermiin (2017) ModelFinder: Fast model selection for
+accurate phylogenetic estimates. Nature Methods, 14:587–589.
+https://doi.org/10.1038/nmeth.4285
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+SEQUENCE ALIGNMENT
+------------------
+
+Input data: 24 sequences with 129 amino-acid sites
+Number of constant sites: 73 (= 56.5891% of all sites)
+Number of invariant (constant or ambiguous constant) sites: 73 (= 56.5891% of all sites)
+Number of parsimony informative sites: 36
+Number of distinct site patterns: 81
+
+ModelFinder
+-----------
+
+Best-fit model according to BIC: Q.INSECT+I+G4
+
+List of models sorted by BIC scores: 
+
+Model                  LogL         AIC      w-AIC        AICc     w-AICc         BIC      w-BIC
+Q.INSECT+I+G4     -1552.403    3198.806 +    0.297    3254.510 +    0.538    3333.217 +    0.548
+Q.INSECT+G4       -1555.454    3202.908 -   0.0382    3255.640 +    0.306    3334.459 +    0.295
+Q.YEAST+I+G4      -1554.219    3202.438 -   0.0483    3258.142 +   0.0875    3336.850 +   0.0891
+Q.YEAST+G4        -1557.198    3206.396 -  0.00668    3259.127 +   0.0535    3337.947 +   0.0515
+Q.INSECT+I+R2     -1553.878    3203.756 -    0.025    3262.556 -  0.00963    3341.027 -    0.011
+Q.YEAST+I+R2      -1555.375    3206.750 -   0.0056    3265.550 -  0.00216    3344.021 -  0.00247
+LG+I+G4           -1558.272    3210.543 -  0.00084    3266.247 -  0.00152    3344.955 -  0.00155
+LG+G4             -1560.710    3213.419 - 0.000199    3266.151 -   0.0016    3344.970 -  0.00154
+LG+I+R2           -1559.141    3214.282 -  0.00013    3273.082 - 4.99e-05    3351.553 - 5.72e-05
+Q.PFAM+I+G4       -1561.650    3217.300 - 2.86e-05    3273.004 - 5.19e-05    3351.711 - 5.28e-05
+Q.PFAM+G4         -1564.231    3220.462 -  5.9e-06    3273.193 - 4.72e-05    3352.013 - 4.54e-05
+LG+I+R3           -1556.304    3212.609 - 0.000299    3277.993 - 4.28e-06    3355.599 - 7.56e-06
+JTT+I+G4          -1564.112    3222.223 - 2.44e-06    3277.927 - 4.42e-06    3356.634 - 4.51e-06
+LG+R3             -1559.649    3217.298 - 2.87e-05    3279.323 -  2.2e-06    3357.428 - 3.03e-06
+JTTDCMUT+I+G4     -1564.771    3223.543 - 1.26e-06    3279.246 - 2.29e-06    3357.954 - 2.33e-06
+JTT+G4            -1567.482    3226.964 - 2.28e-07    3279.695 - 1.83e-06    3358.515 - 1.76e-06
+Q.PFAM+I+R2       -1562.967    3221.934 - 2.82e-06    3280.734 - 1.09e-06    3359.205 - 1.25e-06
+WAG+I+G4          -1565.613    3225.225 - 5.45e-07    3280.929 - 9.86e-07    3359.637 -    1e-06
+JTTDCMUT+G4       -1568.163    3228.326 - 1.16e-07    3281.058 - 9.25e-07    3359.878 -  8.9e-07
+WAG+G4            -1568.267    3228.535 - 1.04e-07    3281.267 - 8.33e-07    3360.086 - 8.02e-07
+LG+R2             -1566.669    3227.337 - 1.89e-07    3283.041 - 3.43e-07    3361.748 - 3.49e-07
+JTT+I+R2          -1564.353    3224.705 - 7.06e-07    3283.505 - 2.72e-07    3361.976 - 3.12e-07
+VT+G4             -1569.237    3230.475 - 3.95e-08    3283.207 - 3.16e-07    3362.026 - 3.04e-07
+VT+I+G4           -1566.910    3227.819 - 1.49e-07    3283.523 -  2.7e-07    3362.230 - 2.75e-07
+Q.PLANT+I+G4      -1566.913    3227.827 - 1.48e-07    3283.531 - 2.69e-07    3362.238 - 2.74e-07
+JTTDCMUT+I+R2     -1564.923    3225.846 - 3.99e-07    3284.646 - 1.54e-07    3363.117 - 1.76e-07
+WAG+I+R2          -1565.604    3227.208 - 2.02e-07    3286.008 - 7.78e-08    3364.479 - 8.92e-08
+LG+R4             -1558.563    3219.127 - 1.15e-05    3288.010 - 2.86e-08    3364.977 - 6.96e-08
+Q.PLANT+G4        -1571.824    3235.648 - 2.97e-09    3288.379 - 2.38e-08    3367.199 - 2.29e-08
+VT+I+R2           -1567.195    3230.391 - 4.12e-08    3289.191 - 1.58e-08    3367.662 - 1.82e-08
+Q.PLANT+I+R2      -1568.859    3233.717 -  7.8e-09    3292.517 -    3e-09    3370.988 - 3.44e-09
+BLOSUM62+G4       -1573.902    3239.804 - 3.72e-10    3292.536 - 2.98e-09    3371.356 - 2.87e-09
+CPREV+I+G4        -1572.313    3238.626 -  6.7e-10    3294.330 - 1.21e-09    3373.037 - 1.24e-09
+BLOSUM62+I+G4     -1573.026    3240.053 - 3.28e-10    3295.757 - 5.95e-10    3374.464 - 6.06e-10
+PMB+G4            -1575.771    3243.543 - 5.73e-11    3296.275 - 4.59e-10    3375.094 - 4.42e-10
+CPREV+I+R2        -1571.027    3238.054 - 8.92e-10    3296.854 - 3.43e-10    3375.325 - 3.94e-10
+PMB+I+G4          -1574.600    3243.199 - 6.81e-11    3298.903 - 1.23e-10    3377.610 - 1.26e-10
+CPREV+G4          -1577.164    3246.327 - 1.43e-11    3299.059 - 1.14e-10    3377.878 -  1.1e-10
+BLOSUM62+I+R2     -1572.762    3241.525 - 1.57e-10    3300.325 - 6.06e-11    3378.796 - 6.94e-11
+Q.MAMMAL+I+G4     -1576.247    3246.494 - 1.31e-11    3302.198 - 2.37e-11    3380.905 - 2.42e-11
+PMB+I+R2          -1574.590    3245.180 - 2.53e-11    3303.980 - 9.74e-12    3382.451 - 1.12e-11
+Q.MAMMAL+G4       -1580.609    3253.217 - 4.55e-13    3305.949 - 3.64e-12    3384.769 -  3.5e-12
+RTREV+I+G4        -1578.206    3250.412 - 1.85e-12    3306.116 - 3.35e-12    3384.824 - 3.41e-12
+Q.YEAST+F+G4      -1535.226    3200.452 +     0.13    3336.642 - 7.87e-19    3386.340 -  1.6e-12
+RTREV+G4          -1581.683    3255.367 - 1.55e-13    3308.098 - 1.24e-12    3386.918 -  1.2e-12
+Q.YEAST+F+I+G4    -1533.155    3198.310 +    0.381    3340.955 - 9.11e-20    3387.057 - 1.12e-12
+RTREV+I+R2        -1579.157    3254.314 - 2.63e-13    3313.114 - 1.01e-13    3391.585 - 1.16e-13
+Q.MAMMAL+I+R2     -1579.582    3255.164 - 1.72e-13    3313.964 - 6.62e-14    3392.435 - 7.58e-14
+Q.YEAST+F+I+R2    -1533.927    3201.853 +   0.0648    3351.230 - 5.35e-22    3393.461 - 4.54e-14
+Q.BIRD+I+G4       -1582.936    3259.871 - 1.63e-14    3315.575 - 2.96e-14    3394.282 - 3.01e-14
+DAYHOFF+I+G4      -1584.125    3262.250 - 4.97e-15    3317.953 -    9e-15    3396.661 - 9.17e-15
+DCMUT+I+G4        -1584.194    3262.387 - 4.64e-15    3318.091 -  8.4e-15    3396.798 - 8.56e-15
+DAYHOFF+G4        -1586.783    3265.567 - 9.46e-16    3318.299 - 7.57e-15    3397.118 - 7.29e-15
+DCMUT+G4          -1586.801    3265.602 -  9.3e-16    3318.333 - 7.44e-15    3397.153 - 7.17e-15
+Q.INSECT+F+G4     -1541.547    3213.093 - 0.000235    3349.284 - 1.42e-21    3398.981 - 2.87e-15
+Q.INSECT+F+I+G4   -1539.463    3210.926 - 0.000694    3353.571 - 1.66e-22    3399.674 - 2.03e-15
+DAYHOFF+I+R2      -1583.389    3262.778 - 3.82e-15    3321.578 - 1.47e-15    3400.049 - 1.68e-15
+DCMUT+I+R2        -1583.398    3262.796 - 3.78e-15    3321.596 - 1.46e-15    3400.067 - 1.67e-15
+LG+F+G4           -1542.616    3215.233 - 8.05e-05    3351.423 - 4.86e-22    3401.120 - 9.86e-16
+Q.BIRD+G4         -1588.787    3269.573 - 1.28e-16    3322.305 - 1.02e-15    3401.124 - 9.84e-16
+LG+F+I+G4         -1541.066    3214.131 -  0.00014    3356.776 - 3.34e-23    3402.879 - 4.09e-16
+Q.PFAM+F+G4       -1543.839    3217.678 - 2.37e-05    3353.868 - 1.43e-22    3403.566 -  2.9e-16
+Q.PFAM+F+I+G4     -1542.191    3216.381 - 4.53e-05    3359.027 - 1.08e-23    3405.129 - 1.33e-16
+Q.INSECT+F+I+R2   -1540.629    3215.259 - 7.95e-05    3364.636 - 6.57e-25    3406.866 - 5.57e-17
+Q.BIRD+I+R2       -1587.233    3270.467 - 8.17e-17    3329.267 - 3.14e-17    3407.738 - 3.61e-17
+LG+F+I+R2         -1541.709    3217.418 -  2.7e-05    3366.795 - 2.23e-25    3409.025 - 1.89e-17
+RTREV+F+G4        -1546.684    3223.368 - 1.38e-06    3359.558 - 8.32e-24    3409.255 - 1.69e-17
+RTREV+F+I+G4      -1544.482    3220.963 - 4.59e-06    3363.609 -  1.1e-24    3409.711 - 1.34e-17
+LG+I              -1593.452    3278.903 -  1.2e-18    3331.635 - 9.62e-18    3410.455 - 9.27e-18
+MTINV+F+I+G4      -1545.181    3222.362 - 2.28e-06    3365.007 - 5.45e-25    3411.109 - 6.68e-18
+Q.PFAM+F+I+R2     -1543.239    3220.477 - 5.85e-06    3369.854 - 4.83e-26    3412.085 -  4.1e-18
+MTINV+F+G4        -1549.253    3228.506 - 1.06e-07    3364.697 - 6.37e-25    3414.394 - 1.29e-18
+WAG+F+G4          -1550.240    3230.480 - 3.94e-08    3366.670 - 2.37e-25    3416.367 - 4.82e-19
+RTREV+F+I+R2      -1545.523    3225.046 - 5.96e-07    3374.423 - 4.92e-27    3416.654 - 4.18e-19
+WAG+F+I+G4        -1548.122    3228.243 -  1.2e-07    3370.888 - 2.88e-26    3416.991 - 3.53e-19
+MTINV+F+I+R2      -1546.198    3226.395 - 3.03e-07    3375.772 - 2.51e-27    3418.003 - 2.13e-19
+CPREV+F+I+G4      -1548.981    3229.961 -  5.1e-08    3372.606 - 1.22e-26    3418.709 - 1.49e-19
+JTT+F+I+G4        -1549.107    3230.214 -  4.5e-08    3372.859 - 1.08e-26    3418.961 - 1.32e-19
+JTT+F+G4          -1551.830    3233.659 - 8.03e-09    3369.850 - 4.84e-26    3419.547 - 9.83e-20
+MTZOA+F+I+G4      -1549.492    3230.985 - 3.06e-08    3373.630 - 7.32e-27    3419.732 - 8.96e-20
+JTTDCMUT+F+I+G4   -1550.052    3232.105 - 1.75e-08    3374.750 - 4.18e-27    3420.852 - 5.12e-20
+VT+F+G4           -1552.775    3235.549 - 3.12e-09    3371.740 - 1.88e-26    3421.437 - 3.82e-20
+JTTDCMUT+F+G4     -1552.787    3235.574 - 3.08e-09    3371.764 - 1.86e-26    3421.462 - 3.77e-20
+CPREV+F+I+R2      -1548.089    3230.178 - 4.58e-08    3379.555 - 3.78e-28    3421.785 - 3.21e-20
+FLU+I+G4          -1596.960    3287.919 - 1.33e-20    3343.623 -  2.4e-20    3422.330 - 2.44e-20
+WAG+F+I+R2        -1548.420    3230.840 - 3.29e-08    3380.217 - 2.72e-28    3422.447 - 2.31e-20
+MTZOA+F+G4        -1553.317    3236.634 - 1.81e-09    3372.824 - 1.09e-26    3422.521 - 2.22e-20
+VT+F+I+G4         -1551.176    3234.353 - 5.68e-09    3376.998 - 1.36e-27    3423.100 - 1.66e-20
+CPREV+F+G4        -1553.835    3237.669 - 1.08e-09    3373.860 - 6.52e-27    3423.557 - 1.32e-20
+JTT+F+I+R2        -1550.019    3234.038 - 6.64e-09    3383.415 - 5.49e-29    3425.646 - 4.66e-21
+JTTDCMUT+F+I+R2   -1550.916    3235.831 - 2.71e-09    3385.208 - 2.24e-29    3427.439 -  1.9e-21
+MTZOA+F+I+R2      -1551.038    3236.077 -  2.4e-09    3385.454 - 1.98e-29    3427.684 - 1.68e-21
+FLU+G4            -1602.234    3296.468 - 1.84e-22    3349.200 - 1.48e-21    3428.019 - 1.42e-21
+VT+F+I+R2         -1551.418    3236.835 - 1.64e-09    3386.212 - 1.36e-29    3428.443 - 1.15e-21
+MTMET+F+I+G4      -1554.393    3240.786 - 2.28e-10    3383.431 - 5.44e-29    3429.534 - 6.67e-22
+FLU+I+R2          -1598.251    3292.502 - 1.34e-21    3351.302 - 5.16e-22    3429.773 - 5.92e-22
+Q.PLANT+F+I+G4    -1556.231    3244.463 - 3.62e-11    3387.108 - 8.66e-30    3433.210 - 1.06e-22
+MTMET+F+G4        -1558.785    3247.570 - 7.66e-12    3383.761 - 4.62e-29    3433.458 - 9.37e-23
+MTZOA+I+G4        -1603.600    3301.199 - 1.73e-23    3356.903 - 3.14e-23    3435.610 -  3.2e-23
+Q.PLANT+F+G4      -1560.181    3250.362 -  1.9e-12    3386.552 - 1.14e-29    3436.249 - 2.32e-23
+MTMET+F+I+R2      -1556.223    3246.447 - 1.34e-11    3395.824 - 1.11e-31    3438.054 - 9.42e-24
+HIVB+I+G4         -1604.965    3303.929 - 4.42e-24    3359.633 - 8.01e-24    3438.340 - 8.16e-24
+DCMUT+F+I+G4      -1559.133    3250.266 - 1.99e-12    3392.911 - 4.76e-31    3439.013 - 5.83e-24
+DAYHOFF+F+I+G4    -1559.133    3250.267 - 1.99e-12    3392.912 - 4.76e-31    3439.015 - 5.82e-24
+DCMUT+F+G4        -1561.797    3253.594 - 3.77e-13    3389.784 - 2.27e-30    3439.482 - 4.61e-24
+DAYHOFF+F+G4      -1561.834    3253.668 - 3.63e-13    3389.858 - 2.19e-30    3439.556 - 4.44e-24
+BLOSUM62+F+G4     -1562.095    3254.190 -  2.8e-13    3390.380 - 1.69e-30    3440.078 - 3.42e-24
+Q.PLANT+F+I+R2    -1557.917    3249.834 - 2.47e-12    3399.211 - 2.04e-32    3441.442 - 1.73e-24
+HIVB+I+R2         -1604.712    3305.424 - 2.09e-24    3364.224 - 8.07e-25    3442.695 - 9.25e-25
+MTZOA+G4          -1609.964    3311.928 - 8.11e-26    3364.660 - 6.49e-25    3443.479 - 6.25e-25
+BLOSUM62+F+I+G4   -1561.545    3255.091 - 1.78e-13    3397.736 - 4.26e-32    3443.838 - 5.22e-25
+DCMUT+F+I+R2      -1559.183    3252.367 - 6.96e-13    3401.744 - 5.75e-33    3443.974 - 4.88e-25
+DAYHOFF+F+I+R2    -1559.221    3252.443 -  6.7e-13    3401.820 - 5.53e-33    3444.050 -  4.7e-25
+PMB+F+G4          -1564.497    3258.995 - 2.53e-14    3395.185 - 1.53e-31    3444.883 -  3.1e-25
+HIVB+G4           -1611.396    3314.792 - 1.94e-26    3367.524 - 1.55e-25    3446.343 - 1.49e-25
+BLOSUM62+F+I+R2   -1560.986    3255.972 - 1.15e-13    3405.349 - 9.47e-34    3447.580 - 8.04e-26
+MTART+F+I+G4      -1563.424    3258.848 - 2.72e-14    3401.493 - 6.51e-33    3447.596 - 7.98e-26
+PMB+F+I+G4        -1563.608    3259.215 - 2.27e-14    3401.860 - 5.42e-33    3447.963 - 6.64e-26
+Q.MAMMAL+F+I+G4   -1565.816    3263.632 - 2.49e-15    3406.277 - 5.96e-34    3452.379 -  7.3e-27
+PMB+F+I+R2        -1563.421    3260.842 -    1e-14    3410.219 -  8.3e-35    3452.449 - 7.05e-27
+MTZOA+I+R2        -1609.822    3315.643 - 1.27e-26    3374.443 - 4.87e-27    3452.914 - 5.58e-27
+Q.MAMMAL+F+G4     -1570.015    3270.030 - 1.02e-16    3406.221 - 6.13e-34    3455.918 - 1.24e-27
+MTART+F+G4        -1570.224    3270.449 - 8.24e-17    3406.639 - 4.97e-34    3456.336 - 1.01e-27
+Q.MAMMAL+F+I+R2   -1569.551    3273.102 - 2.19e-17    3422.479 - 1.81e-37    3464.709 - 1.53e-29
+MTINV+I+G4        -1618.178    3330.357 - 8.07e-30    3386.060 - 1.46e-29    3464.768 - 1.49e-29
+MTART+F+I+R2      -1569.741    3273.482 - 1.81e-17    3422.859 - 1.49e-37    3465.090 - 1.27e-29
+FLAVI+I+G4        -1618.696    3331.391 - 4.81e-30    3387.095 - 8.72e-30    3465.802 - 8.88e-30
+Q.BIRD+F+I+G4     -1572.580    3277.160 - 2.88e-18    3419.805 - 6.88e-37    3465.907 - 8.42e-30
+MTINV+G4          -1621.531    3335.062 - 7.68e-31    3387.794 - 6.14e-30    3466.614 - 5.92e-30
+FLAVI+G4          -1622.963    3337.925 - 1.83e-31    3390.657 - 1.47e-30    3469.477 - 1.41e-30
+Q.BIRD+F+G4       -1578.369    3286.738 - 2.39e-20    3422.929 - 1.44e-37    3472.626 - 2.93e-31
+FLU+F+I+G4        -1575.949    3283.899 - 9.89e-20    3426.544 - 2.37e-38    3472.647 -  2.9e-31
+FLAVI+I+R2        -1620.116    3336.232 - 4.28e-31    3395.032 - 1.65e-31    3473.503 - 1.89e-31
+MTMET+I+G4        -1623.064    3340.127 -  6.1e-32    3395.831 -  1.1e-31    3474.538 - 1.13e-31
+MTINV+I+R2        -1621.283    3338.565 - 1.33e-31    3397.365 - 5.13e-32    3475.836 - 5.88e-32
+MTART+I+G4        -1624.014    3342.029 - 2.36e-32    3397.732 - 4.27e-32    3476.440 - 4.35e-32
+Q.BIRD+F+I+R2     -1577.223    3288.445 - 1.02e-20    3437.822 - 8.42e-41    3480.052 - 7.14e-33
+MTMET+G4          -1629.304    3350.608 - 3.23e-34    3403.339 - 2.59e-33    3482.159 - 2.49e-33
+MTART+G4          -1629.907    3351.815 - 1.77e-34    3404.547 - 1.42e-33    3483.366 - 1.36e-33
+FLU+F+G4          -1584.772    3299.544 - 3.96e-23    3435.735 - 2.39e-40    3485.432 - 4.85e-34
+FLU+F+I+R2        -1580.497    3294.995 - 3.85e-22    3444.372 - 3.18e-42    3486.602 -  2.7e-34
+HIVB+F+I+G4       -1585.544    3303.089 - 6.73e-24    3445.734 - 1.61e-42    3491.836 - 1.97e-35
+MTMET+I+R2        -1629.432    3354.863 - 3.85e-35    3413.663 - 1.48e-35    3492.134 -  1.7e-35
+MTREV+F+I+G4      -1587.203    3306.406 - 1.28e-24    3449.051 - 3.07e-43    3495.154 - 3.76e-36
+HIVB+F+I+R2       -1586.954    3307.909 - 6.05e-25    3457.286 -    5e-45    3499.516 - 4.24e-37
+MTVER+F+I+G4      -1589.425    3310.849 - 1.39e-25    3453.494 - 3.33e-44    3499.597 - 4.07e-37
+MTREV+F+G4        -1592.973    3315.946 - 1.09e-26    3452.137 - 6.56e-44    3501.834 - 1.33e-37
+MTVER+F+G4        -1593.620    3317.240 - 5.69e-27    3453.430 - 3.43e-44    3503.128 - 6.97e-38
+HIVB+F+G4         -1593.923    3317.846 - 4.21e-27    3454.036 - 2.54e-44    3503.734 - 5.15e-38
+MTVER+F+I+R2      -1590.386    3314.772 - 1.96e-26    3464.149 - 1.62e-46    3506.379 - 1.37e-38
+MTART+I+R2        -1636.745    3369.491 - 2.57e-38    3428.291 - 9.88e-39    3506.762 - 1.13e-38
+FLAVI+F+I+G4      -1593.547    3319.095 - 2.25e-27    3461.740 - 5.39e-46    3507.842 -  6.6e-39
+MTREV+F+I+R2      -1591.408    3316.815 - 7.04e-27    3466.192 - 5.82e-47    3508.423 - 4.94e-39
+FLAVI+F+G4        -1600.146    3330.293 - 8.34e-30    3466.483 - 5.03e-47    3516.181 - 1.02e-40
+FLAVI+F+I+R2      -1595.705    3325.410 - 9.58e-29    3474.787 - 7.91e-49    3517.017 - 6.72e-41
+MTMAM+F+I+G4      -1606.710    3345.419 - 4.33e-33    3488.064 - 1.04e-51    3534.167 - 1.27e-44
+MTMAM+F+G4        -1623.242    3376.484 - 7.78e-40    3512.674 - 4.69e-57    3562.371 - 9.52e-51
+MTREV+I+G4        -1668.606    3431.212 - 1.02e-51    3486.916 - 1.84e-51    3565.623 - 1.87e-51
+MTMAM+F+I+R2      -1620.266    3374.532 - 2.06e-39    3523.909 -  1.7e-59    3566.139 - 1.45e-51
+MTVER+I+G4        -1669.224    3432.447 - 5.48e-52    3488.151 - 9.92e-52    3566.858 - 1.01e-51
+HIVW+F+I+G4       -1624.466    3380.932 - 8.41e-41    3523.578 - 2.01e-59    3569.680 - 2.46e-52
+MTVER+G4          -1675.946    3443.893 - 1.79e-54    3496.624 - 1.43e-53    3575.444 - 1.38e-53
+MTREV+G4          -1676.258    3444.516 - 1.31e-54    3497.248 - 1.05e-53    3576.067 - 1.01e-53
+HIVW+F+I+R2       -1625.851    3385.701 - 7.75e-42    3535.079 -  6.4e-62    3577.309 - 5.43e-54
+HIVW+F+G4         -1632.013    3394.025 - 1.21e-43    3530.216 - 7.28e-61    3579.913 - 1.48e-54
+HIVW+I+G4         -1676.195    3446.390 - 5.14e-55    3502.093 - 9.31e-55    3580.801 - 9.48e-55
+HIVW+I+R2         -1675.061    3446.122 - 5.87e-55    3504.922 - 2.26e-55    3583.393 - 2.59e-55
+HIVW+G4           -1681.193    3454.385 - 9.43e-57    3507.117 - 7.55e-56    3585.936 - 7.27e-56
+MTREV+I+R2        -1676.359    3448.717 - 1.61e-55    3507.517 - 6.18e-56    3585.988 - 7.09e-56
+LG                -1686.097    3462.194 -  1.9e-58    3512.073 - 6.33e-57    3590.885 - 6.12e-57
+MTVER+I+R2        -1679.668    3455.337 - 5.86e-57    3514.137 - 2.26e-57    3592.608 - 2.59e-57
+MTMAM+I+G4        -1684.707    3463.414 - 1.03e-58    3519.118 - 1.87e-58    3597.825 - 1.91e-58
+MTMAM+G4          -1691.363    3474.727 - 3.61e-61    3527.458 - 2.89e-60    3606.278 - 2.78e-60
+MTMAM+I+R2        -1700.274    3496.548 - 6.59e-66    3555.348 - 2.54e-66    3633.819 - 2.91e-66
+
+AIC, w-AIC   : Akaike information criterion scores and weights.
+AICc, w-AICc : Corrected AIC scores and weights.
+BIC, w-BIC   : Bayesian information criterion scores and weights.
+
+Plus signs denote the 95% confidence sets.
+Minus signs denote significant exclusion.
+
+SUBSTITUTION PROCESS
+--------------------
+
+Model of substitution: Q.INSECT+I+G4
+
+State frequencies: (model)
+
+Model of rate heterogeneity: Invar+Gamma with 4 categories
+Proportion of invariable sites: 0.3813
+Gamma shape alpha: 0.6062
+
+ Category  Relative_rate  Proportion
+  0         0              0.3813
+  1         0.0879         0.1547
+  2         0.5103         0.1547
+  3         1.4296         0.1547
+  4         4.4376         0.1547
+Relative rates are computed as MEAN of the portion of the Gamma distribution falling in the category.
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -1540.4916 (s.e. 143.2960)
+Unconstrained log-likelihood (without tree): -530.2687
+Number of free parameters (#branches + #model parameters): 47
+Akaike information criterion (AIC) score: 3174.9831
+Corrected Akaike information criterion (AICc) score: 3230.6868
+Bayesian information criterion (BIC) score: 3309.3943
+
+Total tree length (sum of branch lengths): 2.5816
+Sum of internal branch lengths: 0.6878 (26.6413% of tree length)
+
+WARNING: 1 near-zero internal branches (<0.0078) should be treated with caution
+         Such branches are denoted by '**' in the figure below
+
+NOTE: Tree is UNROOTED although outgroup taxon 'EU847213/CHN/2005/Miniopterus-magnater/NA' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
++--EU847213/CHN/2005/Miniopterus-magnater/NA
+|
++-----------------EU847201/CHN/2006/Miniopterus-pusillus/NA
+|
+|                                             +--EU847207/CHN/2005/Miniopterus-magnater/NA
+|                                      +------| (93)
+|                                      |      +------------MG840987/KOR/NA/Miniopterus-schreibersii/NA
+|                                   +--| (20)
+|                                   |  |   +-------------------KY054003/COG/2012/Triaenops-persicus/NA
+|                                   |  +---| (27)
+|                                   |      +---------------EU847214/CHN/2005/Miniopterus-pusillus/NA
+|                               +---| (21)
+|                               |   +---------------------------KU510470/GAB/2009/Miniopterus-inflatus/NA
+|                       +-------| (24)
+|                       |       |         +**MG841031/KOR/NA/Miniopterus-schreibersii/NA
+|                       |       +---------| (98)
+|                       |                 +--MG841032/KOR/NA/Miniopterus-schreibersii/NA
+|                    +**| (10)
+|                    |  +------------EU847200/CHN/2006/Miniopterus-pusillus/NA
+|                 +--| (20)
+|                 |  |      +--------------MG841030/KOR/NA/Miniopterus-schreibersii/NA
+|                 |  |   +--| (50)
+|                 |  |   |  +---------------------JX863711/MMR/2008/Miniopterus-fuliginosus/NA
+|                 |  +---| (55)
+|                 |      |   +-------------JX863708/MMR/2008/Miniopterus-fuliginosus/NA
+|                 |      +---| (96)
+|                 |          +---EU847185/CHN/2005/Miniopterus-magnater/NA
+|              +--| (14)
+|              |  |                    +**MG841034/KOR/NA/Miniopterus-schreibersii/NA
+|              |  |         +----------| (100)
+|              |  |         |          |  +--MG841018/KOR/NA/Miniopterus-schreibersii/NA
+|              |  |         |          +--| (99)
+|              |  |         |             +--MG841020/KOR/NA/Miniopterus-schreibersii/NA
+|              |  |    +----| (40)
+|              |  |    |    +----------------JX863709/MMR/2008/Miniopterus-fuliginosus/NA
+|              |  +----| (39)
+|              |       +---SRR27962830_k141_6149/ESP/2022/Miniopterus-schreibersii/NA
+|           +--| (21)
+|           |  +---------OP589977/AUS/2013/Miniopterus-orianae/NA
+|      +----| (51)
+|      |    +----------SRR28250537_k141_24845/KEN/2015/Miniopterus-sp.-clade-10-TD-2020/NA
+|  +---| (58)
+|  |   +---------KY054125/LAO/2013/Miniopterus-magnater/NA
++--| (62)
+   |                +**MG841028/KOR/NA/Miniopterus-schreibersii/NA
+   +----------------| (100)
+                    +**MG841027/KOR/NA/Miniopterus-schreibersii/NA
+
+Tree in newick format:
+
+(EU847213/CHN/2005/Miniopterus-magnater/NA:0.0173976071,EU847201/CHN/2006/Miniopterus-pusillus/NA:0.1379091969,(((((((((((EU847207/CHN/2005/Miniopterus-magnater/NA:0.0227149455,MG840987/KOR/NA/Miniopterus-schreibersii/NA:0.1055314755)93:0.0584129190,(KY054003/COG/2012/Triaenops-persicus/NA:0.1529372111,EU847214/CHN/2005/Miniopterus-pusillus/NA:0.1275930060)27:0.0365558830)20:0.0152356173,KU510470/GAB/2009/Miniopterus-inflatus/NA:0.2144733556)21:0.0325873140,(MG841031/KOR/NA/Miniopterus-schreibersii/NA:0.0000009990,MG841032/KOR/NA/Miniopterus-schreibersii/NA:0.0189787276)98:0.0779817518)24:0.0649536926,EU847200/CHN/2006/Miniopterus-pusillus/NA:0.1054115217)10:0.0000024060,((MG841030/KOR/NA/Miniopterus-schreibersii/NA:0.1187338345,JX863711/MMR/2008/Miniopterus-fuliginosus/NA:0.1731525709)50:0.0083582262,(JX863708/MMR/2008/Miniopterus-fuliginosus/NA:0.1083280110,EU847185/CHN/2005/Miniopterus-magnater/NA:0.0310179072)96:0.0373611995)55:0.0342058042)20:0.0140465401,(((MG841034/KOR/NA/Miniopterus-schreibersii/NA:0.0000009990,(MG841018/KOR/NA/Miniopterus-schreibersii/NA:0.0087342659,MG841020/KOR/NA/Miniopterus-schreibersii/NA:0.0087598185)99:0.0087340398)100:0.0847723046,JX863709/MMR/2008/Miniopterus-fuliginosus/NA:0.1305360283)40:0.0394044547,SRR27962830_k141_6149/ESP/2022/Miniopterus-schreibersii/NA:0.0335595440)39:0.0448786154)14:0.0162810723,OP589977/AUS/2013/Miniopterus-orianae/NA:0.0770134268)21:0.0184853106,SRR28250537_k141_24845/KEN/2015/Miniopterus-sp.-clade-10-TD-2020/NA:0.0848700568)51:0.0451678736,KY054125/LAO/2013/Miniopterus-magnater/NA:0.0793780230)58:0.0315505207,(MG841028/KOR/NA/Miniopterus-schreibersii/NA:0.0000009990,MG841027/KOR/NA/Miniopterus-schreibersii/NA:0.0000009990)100:0.1367582909)62:0.0187850071);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -1548.444253
+Robinson-Foulds distance between ML tree and consensus tree: 16
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
++--EU847213/CHN/2005/Miniopterus-magnater/NA
+|
++-----------------EU847201/CHN/2006/Miniopterus-pusillus/NA
+|
+|                                        +---EU847207/CHN/2005/Miniopterus-magnater/NA
+|                        +---------------| (93)
+|                        |               +-----------MG840987/KOR/NA/Miniopterus-schreibersii/NA
+|                     +--| (2)
+|                     |  |                    +--MG841034/KOR/NA/Miniopterus-schreibersii/NA
+|                     |  |          +---------| (100)
+|                     |  |          |         |  +--MG841018/KOR/NA/Miniopterus-schreibersii/NA
+|                     |  |          |         +--| (99)
+|                     |  |          |            +--MG841020/KOR/NA/Miniopterus-schreibersii/NA
+|                     |  |      +---| (40)
+|                     |  |      |   +-----------------JX863709/MMR/2008/Miniopterus-fuliginosus/NA
+|                     |  |  +---| (39)
+|                     |  |  |   +---SRR27962830_k141_6149/ESP/2022/Miniopterus-schreibersii/NA
+|                     |  +--| (11)
+|                     |     |     +-------------MG841030/KOR/NA/Miniopterus-schreibersii/NA
+|                     |     |  +--| (50)
+|                     |     |  |  +----------------------JX863711/MMR/2008/Miniopterus-fuliginosus/NA
+|                     |     +--| (55)
+|                     |        |    +-------------JX863708/MMR/2008/Miniopterus-fuliginosus/NA
+|                     |        +----| (96)
+|                     |             +----EU847185/CHN/2005/Miniopterus-magnater/NA
+|                  +--| (8)
+|                  |  +-------------EU847200/CHN/2006/Miniopterus-pusillus/NA
+|              +---| (8)
+|              |   +--------OP589977/AUS/2013/Miniopterus-orianae/NA
+|         +----| (26)
+|         |    |       +---SRR28250537_k141_24845/KEN/2015/Miniopterus-sp.-clade-10-TD-2020/NA
+|         |    |  +----| (35)
+|         |    |  |    +--------------------EU847214/CHN/2005/Miniopterus-pusillus/NA
+|         |    +--| (24)
+|         |       |               +--MG841031/KOR/NA/Miniopterus-schreibersii/NA
+|         |       |       +-------| (98)
+|         |       |       |       +--MG841032/KOR/NA/Miniopterus-schreibersii/NA
+|         |       +-------| (30)
+|         |               +---------------------------------KU510470/GAB/2009/Miniopterus-inflatus/NA
+|      +--| (51)
+|      |  +---------------------------KY054003/COG/2012/Triaenops-persicus/NA
+|  +---| (58)
+|  |   +---------KY054125/LAO/2013/Miniopterus-magnater/NA
++--| (62)
+   |                +--MG841028/KOR/NA/Miniopterus-schreibersii/NA
+   +----------------| (100)
+                    +--MG841027/KOR/NA/Miniopterus-schreibersii/NA
+
+
+Consensus tree in newick format: 
+
+(EU847213/CHN/2005/Miniopterus-magnater/NA:0.0162453450,EU847201/CHN/2006/Miniopterus-pusillus/NA:0.1319384963,((((((((EU847207/CHN/2005/Miniopterus-magnater/NA:0.0335889110,MG840987/KOR/NA/Miniopterus-schreibersii/NA:0.0899933217)93:0.1154241914,((((MG841034/KOR/NA/Miniopterus-schreibersii/NA:0.0000029132,(MG841018/KOR/NA/Miniopterus-schreibersii/NA:0.0083589117,MG841020/KOR/NA/Miniopterus-schreibersii/NA:0.0083825512)99:0.0083587020)100:0.0732533841,JX863709/MMR/2008/Miniopterus-fuliginosus/NA:0.1333647803)40:0.0316291888,SRR27962830_k141_6149/ESP/2022/Miniopterus-schreibersii/NA:0.0287085484)39:0.0350754748,((MG841030/KOR/NA/Miniopterus-schreibersii/NA:0.1035528875,JX863711/MMR/2008/Miniopterus-fuliginosus/NA:0.1694945764)50:0.0132105838,(JX863708/MMR/2008/Miniopterus-fuliginosus/NA:0.0997960663,EU847185/CHN/2005/Miniopterus-magnater/NA:0.0361749090)96:0.0361007391)55:0.0259303192)11:0.0234654220)2:0.0000029132,EU847200/CHN/2006/Miniopterus-pusillus/NA:0.1004539307)8:0.0214885375,OP589977/AUS/2013/Miniopterus-orianae/NA:0.0686610602)8:0.0284230034,((SRR28250537_k141_24845/KEN/2015/Miniopterus-sp.-clade-10-TD-2020/NA:0.0301806089,EU847214/CHN/2005/Miniopterus-pusillus/NA:0.1515019679)35:0.0414381780,((MG841031/KOR/NA/Miniopterus-schreibersii/NA:0.0000029132,MG841032/KOR/NA/Miniopterus-schreibersii/NA:0.0181058242)98:0.0570097992,KU510470/GAB/2009/Miniopterus-inflatus/NA:0.2454930727)30:0.0599159322)24:0.0049831387)26:0.0381486301,KY054003/COG/2012/Triaenops-persicus/NA:0.2014748759)51:0.0194179431,KY054125/LAO/2013/Miniopterus-magnater/NA:0.0714942443)58:0.0323541094,(MG841028/KOR/NA/Miniopterus-schreibersii/NA:0.0000029132,MG841027/KOR/NA/Miniopterus-schreibersii/NA:0.0000029132)100:0.1208730462)62:0.0237613237);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t trees\cluster_406.treefile -m "Q.INSECT+I{0.381327}+G4{0.606219}" --length 129
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s aligned\cluster_406.aln.fasta --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s aligned\cluster_406.aln.fasta --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Mon Dec 07 15:29:02 2026
+Total CPU time used: 29.3125 seconds (0h:0m:29s)
+Total wall-clock time used: 7.5383191 seconds (0h:0m:7s)
+
