@@ -1,0 +1,7 @@
+$ C:\Users\Mate_\miniconda3\envs\test\python.exe get_cluster_seqs.py --csv clusters_members_normalized.csv --fasta all_pcr_sequences_together_aln_no_dupes_no_gaps_results_all_seqs.translated.faa --outdir cluster_fastas 403
+
+Loading clusters_members_normalized.csv ...
+Extracting 1 cluster(s) from all_pcr_sequences_together_aln_no_dupes_no_gaps_results_all_seqs.translated.faa ...
+[info] skipped 444 empty-sequence record(s)
+  cluster 403: 25 sequence(s) -> cluster_fastas\cluster_403.fasta
+Done.

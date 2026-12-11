@@ -25,8 +25,11 @@ import pandas as pd
 # ---- paths (edit if needed) ----
 CSV          = "clusters_members_normalized.csv"
 MASTER_FASTA = "all_pcr_sequences_together_aln_no_dupes_no_gaps_results_all_seqs.translated.faa"
-MAFFT_EXE    = r"C:\MALICHAVA\Tools\mafft-win\mafft.bat"          # or full path
-IQTREE_EXE   = r"C:\MALICHAVA\Tools\iqtree-3.0.1\iqtree-3.0.1-Windows\bin\iqtree3.exe"         # or full path
+#MAFFT_EXE    = r"C:\MALICHAVA\Tools\mafft-win\mafft.bat"          # or full path
+#IQTREE_EXE   = r"C:\MALICHAVA\Tools\iqtree-3.0.1\iqtree-3.0.1-Windows\bin\iqtree3.exe"         # or full path
+
+MAFFT_EXE = r"C:\Users\Mate_\Downloads\Main\Tools\MAFFT\mafft-win\mafft.bat"
+IQTREE_EXE = r"C:\Users\Mate_\Downloads\Main\Tools\iqtree-3.0.1-Windows\bin\iqtree3.exe"
 
 CLUSTER_FASTA_DIR = "cluster_fastas"
 ALIGNED_DIR       = "aligned"
@@ -104,11 +107,32 @@ def align_one(cn, fasta_path, force, threads):
         raise RuntimeError(f"MAFFT failed for cluster {cn} (see {log})")
     return out
 
-
+def cleanup_tree_outputs(cn):
+    """Delete IQ-TREE intermediate files for cluster `cn`, keeping only
+    trees/cluster_<cn>.treefile."""
+    keep = f"cluster_{cn}.treefile"
+    removed = []
+    for fname in os.listdir(TREE_DIR):
+        if not fname.startswith(f"cluster_{cn}."):
+            continue
+        if fname == keep:
+            continue
+        fpath = os.path.join(TREE_DIR, fname)
+        try:
+            if os.path.isfile(fpath) or os.path.islink(fpath):
+                os.remove(fpath)
+                removed.append(fname)
+        except OSError as e:
+            print(f"  [warn] could not remove {fpath}: {e}")
+    if removed:
+        print(f"  [cleanup] removed {len(removed)} IQ-TREE file(s): "
+              f"{', '.join(sorted(removed))}")
+        
 def tree_one(cn, aln_path, force, threads, model, bootstrap):
     out = os.path.join(TREE_DIR, f"cluster_{cn}.treefile")
     if os.path.exists(out) and not force:
         print(f"  [skip] cluster {cn}: {out} exists")
+        cleanup_tree_outputs(cn)
         return out
     print(f"  [tree]    cluster {cn}")
     prefix = os.path.join(TREE_DIR, f"cluster_{cn}")
@@ -125,6 +149,7 @@ def tree_one(cn, aln_path, force, threads, model, bootstrap):
     rc = run(cmd, log)
     if rc != 0 or not os.path.exists(out):
         raise RuntimeError(f"IQ-TREE failed for cluster {cn} (see {log})")
+    cleanup_tree_outputs(cn)
     return out
 
 
