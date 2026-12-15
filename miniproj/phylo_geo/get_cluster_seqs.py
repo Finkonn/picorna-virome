@@ -4,12 +4,16 @@ get_cluster_seqs.py
 Usage:
     python get_cluster_seqs.py 12 34 56
     python get_cluster_seqs.py --csv clusters_members_normalized.csv \
-                                    --fasta all_pcr_sequences_together_aln_no_dupes_no_gaps.fasta \
+                                    --faa all_pcr_sequences_together_aln_no_dupes_no_gaps_results_all_seqs.translated.faa \
+                                    --fna all_pcr_sequences_together_aln_no_dupes_no_gaps_results_all_seqs.fna \
                                     12 34 56
     python get_cluster_seqs.py --list          # show all cluster numbers
     python get_cluster_seqs.py --all           # extract every cluster
 
-Output: one file per cluster in ./cluster_fastas/, named cluster_<N>.fasta.
+Extracts from BOTH the amino-acid FASTA and the nucleotide FASTA by default.
+Output: two files per cluster in ./cluster_fastas/:
+    cluster_<N>.faa   (amino acid)
+    cluster_<N>.fna   (nucleotide)
 Headers are rewritten to the normalized format:
     accession/country/year/host/virus
 """
@@ -21,9 +25,10 @@ from collections import defaultdict
 
 import pandas as pd
 
-DEFAULT_CSV   = "clusters_members_normalized.csv"
-DEFAULT_FASTA = "all_pcr_sequences_together_aln_no_dupes_no_gaps_results_all_seqs.translated.faa"
-OUT_DIR       = "cluster_fastas"
+DEFAULT_CSV       = "clusters_members_normalized.csv"
+DEFAULT_FAA_FASTA = "all_pcr_sequences_together_aln_no_dupes_no_gaps_results_all_seqs.translated.faa"
+DEFAULT_FNA_FASTA = "all_pcr_sequences_together_aln_no_dupes_no_gaps_results_all_seqs.fna"
+OUT_DIR           = "cluster_fastas"
 
 # must match the pipeline's normalize() rules
 SUFFIX_RE = re.compile(r"/\d+-seqs/\[\d+\]$")
@@ -37,8 +42,10 @@ def parse_args():
                    help="Cluster number(s) to extract")
     p.add_argument("--csv", default=DEFAULT_CSV,
                    help=f"Path to normalized CSV (default: {DEFAULT_CSV})")
-    p.add_argument("--fasta", default=DEFAULT_FASTA,
-                   help=f"Path to FASTA (default: {DEFAULT_FASTA})")
+    p.add_argument("--faa", default=DEFAULT_FAA_FASTA,
+                   help=f"Path to amino-acid FASTA (default: {DEFAULT_FAA_FASTA})")
+    p.add_argument("--fna", default=DEFAULT_FNA_FASTA,
+                   help=f"Path to nucleotide FASTA (default: {DEFAULT_FNA_FASTA})")
     p.add_argument("--outdir", default=OUT_DIR,
                    help=f"Output directory (default: {OUT_DIR}/)")
     p.add_argument("--list", action="store_true",
@@ -132,7 +139,9 @@ def normalize(name):
     return name
 
 
-def extract(clusters, members_by_cluster, fasta_path, outdir):
+def extract(clusters, members_by_cluster, fasta_path, outdir, ext="faa"):
+    """Extract the requested clusters from `fasta_path` into
+    `outdir` as cluster_<N>.<ext>."""
     os.makedirs(outdir, exist_ok=True)
 
     wanted = {cn: members_by_cluster.get(cn, {}) for cn in clusters}
@@ -175,7 +184,7 @@ def extract(clusters, members_by_cluster, fasta_path, outdir):
 
     for cn in clusters:
         records = hits.get(cn, [])
-        out_path = os.path.join(outdir, f"cluster_{cn}.fasta")
+        out_path = os.path.join(outdir, f"cluster_{cn}.{ext}")
         with open(out_path, "w") as fh:
             for norm_header, seq in records:
                 fh.write(f">{norm_header}\n")
@@ -186,7 +195,7 @@ def extract(clusters, members_by_cluster, fasta_path, outdir):
         status = f"{len(records)} sequence(s)"
         if missing:
             status += f", {len(missing)} accession(s) NOT found in FASTA"
-        print(f"  cluster {cn}: {status} -> {out_path}")
+        print(f"  cluster {cn} (.{ext}): {status} -> {out_path}")
         if missing:
             for m in sorted(missing):
                 print(f"      missing: {m}")
@@ -212,8 +221,12 @@ def main():
     print(f"Loading {args.csv} ...")
     members = load_cluster_members(args.csv)
 
-    print(f"Extracting {len(targets)} cluster(s) from {args.fasta} ...")
-    extract(targets, members, args.fasta, args.outdir)
+    print(f"Extracting {len(targets)} cluster(s) from amino-acid FASTA ...")
+    extract(targets, members, args.faa, args.outdir, ext="faa")
+
+    print(f"Extracting {len(targets)} cluster(s) from nucleotide FASTA ...")
+    extract(targets, members, args.fna, args.outdir, ext="fna")
+
     print("Done.")
 
 

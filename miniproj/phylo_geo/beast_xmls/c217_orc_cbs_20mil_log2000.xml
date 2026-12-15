@@ -1,0 +1,658 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?><beast beautitemplate='Standard' beautistatus='' namespace="beast.core:beast.evolution.alignment:beast.evolution.tree.coalescent:beast.core.util:beast.evolution.nuc:beast.evolution.operators:beast.evolution.sitemodel:beast.evolution.substitutionmodel:beast.base.evolution.alignment:beast.pkgmgmt:beast.base.core:beast.base.inference:beast.base.evolution.tree.coalescent:beast.pkgmgmt:beast.base.core:beast.base.inference.util:beast.evolution.nuc:beast.base.evolution.operator:beast.base.inference.operator:beast.base.evolution.sitemodel:beast.base.evolution.substitutionmodel:beast.base.evolution.likelihood" required="BEAST.base v2.7.8:ORC v1.2.1:BEASTLabs v2.0.3" version="2.7">
+        
+
+    <data
+id="cluster_217"
+spec="Alignment"
+name="alignment">
+                                
+        <sequence id="seq_HM368172/DEU/2008/Myotis-myotis/NA" spec="Sequence" taxon="HM368172/DEU/2008/Myotis-myotis/NA" totalcount="4" value="---CTTGAAGTGTTTAGACACGTTAAGTGGTTTAGGTATCACATGCTTGATCCTGTCTATCATACTGATGTGAATAGAGGTATATATTCGTGGTATGTTGATCAGATGTGCAAGCGCTATGTTCTTCTCCCTAGTGGAGAGGTTACTATTCAGGAGCGCGGGAATCCATCTGGTCAGATTTCTACCACCATGGATAATAATATCATTAATACCTTTTTGCAGGCTTTTGAGTTTGCTTATGTTCACCCCTCTTATTCTGATACCCAGCTTGAAGAAGAATGGAAGAAGTGTGATGCCATTGTTTATGGCGATGATCGTGTCTCTTCATGGCCCTCTGTTCCACCTAACTATGTTGAGGATGTTGTTGACATGTATAAATCTGTG---"/>
+                                
+        <sequence id="seq_HM368173/DEU/2008/Myotis-myotis/NA" spec="Sequence" taxon="HM368173/DEU/2008/Myotis-myotis/NA" totalcount="4" value="---CTTGAAGTGTTTCGGCACATTAAGTGGTTTCGTTATCACATGCTTGATCCATCCTACCATACTGATGTCAATAAGGGTGTGTATTCATGGTATGTAGAACAGATGTGTAAACGTCATGTTCTTCTGCCAAGTGGTGAGGTTACTGTCCAGGAGCGGGGCAACCCGTCTGGTCAAATATCCACTACCATGGATAACAATATGGTTAACACCTTTTTGCAAGCTTTTGAGTTTGCATATGTTCATCCTGAATACACTGACCTCCAACTTGAAGAAGAATGGAAAAAATGTGACACCATAGTTTATGGTGATGACCGTGTTTCATCCTGGCCTAGTGTTCCACCAAATTATGTTGAGTCTGTTGTTGAAATGTACAAAACTGTT---"/>
+                                
+        <sequence id="seq_KJ571430/CHN/2009/Myotis-pilosus/NA" spec="Sequence" taxon="KJ571430/CHN/2009/Myotis-pilosus/NA" totalcount="4" value="---ACTGAAGTGTTTCGACACATTAAGTGGTTTAGGTATCACATGCTTGACCCTGTTTACCACACCGATGAAAATCGTGGTGTCTATTCATGGTATGTGGACCAGATGTGCAGAAGGCATGTTTTACTGCCTAGTGGTGAAGTCACGATACAGGATCGTGGCAACCCTTCTGGCCAGATTTCAACGACCATGGATAATAATATGGTAAACACTTTTTTGCAGGCTTTTGAGTTTGCATATGTCCATCCTCAGTACACTGATCAAGAGCTTGAGGACGAGTGGAAGAAATGTGATTCCATCGTTTATGGTGATGACCGCGTTTCCTCGTGGCCCAGTGTTCCACCTAATTATGTTGAAAAAGTTGTTGAGATGTATAAGGTTGTG---"/>
+                                
+        <sequence id="seq_KT894883/DEU/2014/Myotis-daubentonii/NA" spec="Sequence" taxon="KT894883/DEU/2014/Myotis-daubentonii/NA" totalcount="4" value="---CTTGAGGTGTTTCGACACATCAAGTGGTTTCGGTATCACATGCTTGATCCTGCGTACCAGACAAGTGTTAATAAGGGGATCTACTCATGGTACGTCGACCAGATGTGCCGGAGGCATGTTCTCCTTCCTAGTGGTGAAGTTACTATCCAGGAGCGTGGGAACCCTTCTGGACAGATTTCTACTACTATGGATAACAACATGATTAACACTTTTTTGCAGGCTTTTGAGTTTGCATATGTTCATCCTGATTATACTGATACCATGCTTGAGGCTGAATGGAAAAAGTGTGACACCATCGTGTATGGTGATGATAGGATATCATCTTGGCCTTCTGTTCCACCCAATTATGTTGATACTGTTGTTGAGATGTACAAGGTTGTT---"/>
+                                
+        <sequence id="seq_KT894884/DEU/2014/Myotis-daubentonii/NA" spec="Sequence" taxon="KT894884/DEU/2014/Myotis-daubentonii/NA" totalcount="4" value="------------------CACATTAAGTGGTTTCGGTACCACATGCTTGATCCTGCCTACCAGACAAGTGTTAATAAGGGGATCTACTCTTGGTACGTCGACCAGATGTGCCGGAGGCATGTTCTCCTGCCTAGTGGTGAAGTTACTATCCAGGAGCGTGGAAACCCTTCTGGACAGATTTCTACCACTATGGATAACAACATGATTAACACTTTTTTGCAAGCTTTTGAGTTTGCATATGTCCATCCTGACTATACTGATACCATGCTAGAGACTGAATGGAAGAAGTGTGACACCATCGTGTATGGTGATGATAGGATATCATCATGGCCATCTGTTCCACCCAACTATGTTGAGACTGTTGTTGAAATGTATAAGGTTGTT---"/>
+                                
+        <sequence id="seq_KT894885/DEU/2014/Myotis-daubentonii/NA" spec="Sequence" taxon="KT894885/DEU/2014/Myotis-daubentonii/NA" totalcount="4" value="------------------------AAGTGGTTTCGGTATCACATGCTTGATCCTGCGTACCAGACAAGTGTTAATAAGGGGATCTACTCATGGTACGTCGACCAGATGTGCCGGAGGCATGTTCTCCTTCCTAGTGGTGAAGTCACTATCCAGGAGCGTGGGAACCCTTCTGGACAGATTTCTACTACTATGGATAACAACATGATTAACACTTTTTTGCAGGCTTTTGAGTTTGCATATGTTCATCCTGATTATACTGATACCATGCTTGAGGCTGAATGGAAAAAGTGTGACACCATCGTGTATGGTGATGATAGGATATCATCTTGGCCTTCTGTTCCACCCAATTATGTTGATACTGTTGTTGAGATGTACAAGGTTGTT---"/>
+                                
+        <sequence id="seq_KT894887/DEU/2014/Myotis-daubentonii/NA" spec="Sequence" taxon="KT894887/DEU/2014/Myotis-daubentonii/NA" totalcount="4" value="---CTTGAAGTGTTCCGACACGTCAAGTGGTTTCGGTACCACATGCTTGATCCTGCGTATCAGACAAGTGTTAATAAGGGGATTTACTCTTGGTACGTCGACCAGATGTGCCGGAGGCATGTTCTCCTTCCTAGTGGTGAGGTTACAATCCAGGAGCGTGGGAACCCTTCTGGACAAATCTCTACCACTATGGACAACAACATGATTAACACTTTTTTGCAGGCTTTTGAGTTTGCATATGTTCATCCTGATTATACTGATACCATGCTTGAGGCTGAATGGAAGAAATGTGACACCATCGTGTATGGTGATGATAGGATTTCATCTTGGCCATCTGTTCCACCTAATTATGTTGAAACTGTTGTTGAGATGTATAAGATTGTT---"/>
+                                
+        <sequence id="seq_KT894888/DEU/2014/Myotis-daubentonii/NA" spec="Sequence" taxon="KT894888/DEU/2014/Myotis-daubentonii/NA" totalcount="4" value="------------------CACATTAAGTGGTTTCGGTATCACATGCTTGATCCTGCATACCAAACAAGTGTTAACAAGGGGATCTACTCATGGTACGTCGACCAGATGTGCCGGAGGCATGTTCTCCTACCAAGTGGTGAAGTTACTATCCAGGAGCGCGGAAACCCTTCTGGTCAGATTTCTACCACTATGGATAACAACATGATTAACACTTTTTTGCAAGCTTTTGAGTTTGCGTACGTTCATCCTGATTATACTGACACCATGCTTGAGACCGAATGGAAGAAATGTGATACCATCGTGTATGGTGATGATAGAATTTCATCCTGGCCTTCTGTTCCACCCAATTATGTAGAGACTGTTGTTGAGATGTACAAGGTTGTA---"/>
+                                
+        <sequence id="seq_KT894889/DEU/2014/Myotis-daubentonii/NA" spec="Sequence" taxon="KT894889/DEU/2014/Myotis-daubentonii/NA" totalcount="4" value="---CTTGAAGTGTTCCGACACATCAAGTGGTTTAGGTATCACATGCTGGATCCTGCCTACCATACAAGTGTTAATAAGGGGATATACTCGTGGTATGTTGATCAGATGTGCCGCAGGCATGTCCTCTTGCCTAGTGGTGAGGTCACTATCCAGGAGCGTGGAAACCCTTCTGGTCAGATCTCTACCACTATGGATAACAACATGATTAACACTTTTTTGCAAGCTTTTGAGTTTGCTTATGTACACCCAGATTATACTGATTCCATGCTTGAGGCTGAATGGAAGAAATGTGACACCATCGTGTATGGTGATGATAGGATATCATCTTGGCCATCTGTTCCTCCAAATTATGTTGATACTGTTGTTGAGATGTACAAGGTTGTT---"/>
+                                
+        <sequence id="seq_KT894890/DEU/2014/Myotis-daubentonii/NA" spec="Sequence" taxon="KT894890/DEU/2014/Myotis-daubentonii/NA" totalcount="4" value="------------------CACATCAAGTGGTTTAGATATCACATGCTTGATCCAGCTTATCATACAAGTGTTAACAAGGGCATATACTCGTGGTATATTGACCAAATGTGCCGCAGGCATGTCCTTTTACCTAGTGGTGAAGTCACTATCCAGGAGCGTGGAAACCCTTCTGGACAGATATCCACTACTATGGATAACAACATGATTAACACTTTTTTGCAAGCTTTTGAGTTTGCATATGTTCATCCTGACTATACTGATTCCATGCTTGAGGCTGAGTGGAAAAAATGTGACACTATCGTGTATGGTGACGACCGTATATCGTCATGGCCATCTGTTCCACCAAATTATGTTGAAACTGTTGTTGAGATGTATAAGGTTGTT---"/>
+                                
+        <sequence id="seq_KT894891/DEU/2014/Myotis-daubentonii/NA" spec="Sequence" taxon="KT894891/DEU/2014/Myotis-daubentonii/NA" totalcount="4" value="------------------CACGTCAAGTGGTTTCGGTATCACATGCTTGATCCTGCGTACCAGACAAGTGTTAATAAGGGGATCTACTCTTGGTACGTCGACCAGATGTGCCGGAGGCATGTTCTCCTACCTAGTGGTGAAGTCACTATCCAGGAGCGTGGAAACCCTTCTGGACAGATTTCTACCACTATGGATAACAACATGATTAACACTTTTTTGCAGGCTTTTGAGTTTGCATATGTCCATCCTGATTATACTGATACCATGCTTGAGGCTGAATGGAAGAAGTGTGACACCATCGTGTATGGTGATGACAGGATATCATCATGGCCATCTGTTCCACCCAATTATGTTGAGACTGTTGTTGAAATGTACAAGGTTGTT---"/>
+                                
+        <sequence id="seq_KT894892/DEU/2013/Myotis-daubentonii/NA" spec="Sequence" taxon="KT894892/DEU/2013/Myotis-daubentonii/NA" totalcount="4" value="---CTTGAAGTGTTTCGGCACGTTAAGTGGTTTCGGTATCACATGCTTGATCCTGCGTACCAGACAAGTGTTAATAAGGGGATCTACTCTTGGTACGTCGACCAGATGTGCCGGAGGCATGTTCTCCTACCTAGTGGTGAAGTCACTATCCAGGAGCGTGGAAACCCTTCTGGACAGATTTCTACCACTATGGATAACAACATGATTAACACTTTTTTGCAGGCTTTTGAGTTTGCATATGTCCATCCTGATTATACTGATACCATGCTTGAGGCTGAATGGAAGAAGTGTGACACCATCGTGTATGGTGATGACAGGATATCATCATGGCCATCTGTTCCACCCAATTATGTTGAGATTGTTGTTGAAATGTACAAGGTTGTT---"/>
+                                
+        <sequence id="seq_KT894893/DEU/2013/Myotis-daubentonii/NA" spec="Sequence" taxon="KT894893/DEU/2013/Myotis-daubentonii/NA" totalcount="4" value="---CTTGAAGTGTTCCGACACATCAAATGGTTTCGGTACCACATGCTTGATCCTGCGTACCAGACAAGTGTTAATAAGGGGATTTACTCTTGGTACGTCGACCAGATGTGCCGGAGGCATGTTCTCCTTCCTAGTGGTGAGGTTACAATCCAGGAGCGTGGAAACCCTTCTGGACAAATCTCTACCACTATGGACAACAACATGATTAACACTTTTTTGCAGGCTTTTGAGTTTGCGTATGTTCATCCTGATTATACTGATACCATGCTTGAGGCTGAATGGAAGAAATGTGACACCATCGTGTATGGTGATGATAGGATTTCATCTTGGCCATCTGTTCCACCTAATTATGTTGAAACTGTTGTTGAGATGTATAAGACTGTT---"/>
+                                
+        <sequence id="seq_KT894894/DEU/2013/Myotis-daubentonii/NA" spec="Sequence" taxon="KT894894/DEU/2013/Myotis-daubentonii/NA" totalcount="4" value="---CTTGAGGTGTTTCGACACATCAAGTGGTTTCGGTATCACATGCTTGATCCTGCATACCAAACAAGTGTTAACAAGGGGATCTACTCATGGTACGTCGACCAGATGTGCCGGAGGCATGTTCTCCTACCAAGTGGTGAAGTCACTATCCAGGAGCGCGGAAACCCTTCTGGTCAGATTTCTACCACTATGGATAACAACATGATTAACACTTTTTTGCAAGCTTTTGAGTTTGCGTATGTTCATCCTGATTATACTGACACCATGCTTGAGACCGAATGGAAGAAATGTGATACCATCGTGTATGGTGATGATAGAATTTCATCCTGGCCTTCTGTTCCACCCAATTATGTAGAGACTGTTGTTGAGATGTACAAGGTTGTA---"/>
+                                
+        <sequence id="seq_KT894895/DEU/2013/Myotis-daubentonii/NA" spec="Sequence" taxon="KT894895/DEU/2013/Myotis-daubentonii/NA" totalcount="4" value="---CTTGAGGTGTTTCGACACATCAAGTGGTTTCGGTATCACATGCTTGATCCTGCATACCAAACAAGTGTTAACAAGGGGATCTACTCATGGTACGTCGACCAGATGTGTCGGAGGCATGTTCTCCTACCAAGTGGTGAAGTCACTATCCAGGAGCGCGGAAACCCTTCTGGTCAGATTTCTACCACTATGGATAACAACATGATTAACACTTTTTTGCAAGCTTTTGAGTTTGCGTACGTTCATCCTGATTATACTGACACCATGCTTGAGACCGAATGGAAGAAATGTGATACCATCGTGTATGGTGATGATAGAATTTCATCCTGGCCTTCTGTTCCACCCAATTATGTAGAGACTGTTGTTGAGATGTATAAGGTTGTA---"/>
+                                
+        <sequence id="seq_KT894896/DEU/2013/Myotis-daubentonii/NA" spec="Sequence" taxon="KT894896/DEU/2013/Myotis-daubentonii/NA" totalcount="4" value="---CTTGAGGTGTTTCGACACATCAAGTGGTTTCGGTATCACATGCTTGATCCTGCATACCAAACAAGTGTTAACAAGGGGATCTACTCATGGTACGTCGACCAGATGTGCCGGAGGCATGTTCTCCTACCAAGTGGTGAAGTCACTATCCAGGAGCGCGGAAACCCTTCTGGTCAGATTTCTACCACTATGGATAACAACATGATTAACACTTTTTTGCAAGCTTTTGAGTTTGCATATGTTCATCCTGATTATACTGACACCATGCTTGAGACCGAATGGAAGAAATGTGATACCATCGTGTATGGTGATGATAGAATTTCATCCTGGCCTTCTGTTCCACCCAATTATGTAGAGACTGTTGTTGAGATGTACAAGGTTGTA---"/>
+                                
+        <sequence id="seq_KT894897/DEU/2013/Myotis-daubentonii/NA" spec="Sequence" taxon="KT894897/DEU/2013/Myotis-daubentonii/NA" totalcount="4" value="------GAGGTGTTTCGACACATCAAGTGGTTCCGGTATCACATGCTTGATCCTGCGTACCAGACAAGTGTTAATAAGGGGATCTACTCATGGTACGTCGACCAGATGTGCCGGAGGCATGTTCTCCTTCCTAGTGGTGAAGTTACTATCCAGGAGCGTGGAAACCCTTCTGGACAGATTTCTACTACTATGGATAACAACATGATTAACACTTTTCTGCAGGCTTTTGAGTTTGCATATGTTCATCCTGATTATACTGATACCATGCTTGAGGCTGAATGGAAAAAGTGTGACACCATCGTGTATGGTGATGATAGGATATCATCTTGGCCTTCTGTTCCACCTAATTATGTTGACACTGTTGTTGAGATGTACAAGGTTGTT---"/>
+                                
+        <sequence id="seq_KT894903/DEU/2014/Myotis-nattereri/NA" spec="Sequence" taxon="KT894903/DEU/2014/Myotis-nattereri/NA" totalcount="4" value="------------------------------------TACCACATGCTTGATCCATCTTATCATACTGATGTCAATAAGGGCGTGTATTCATGGTATGTAGAGCAGATGTGTAAACGTCATGTTCTTTTGCCTAGTGGTGAGGTAACTGTCCAGGAGCGGGGCAACCCGTCTGGGCAGATATCTACCACTATGGACAATAATATTGTCAACACTTTTTTGCAAGCTTTTGAGTTTGCATATGTGCATCCTGAATACACTGATACCCAGCTTGAAGAGGAATGGAAAAAATGTGACACCATTGTGTATGGTGATGATCGTGTTTCATCATGGCCTAGTGTTCCACCTAATTATGTAGAATCAGTTGTTGAAATGTATAAAACTGTT---"/>
+                                
+        <sequence id="seq_KT894914/DEU/2011/Myotis-nattereri/NA" spec="Sequence" taxon="KT894914/DEU/2011/Myotis-nattereri/NA" totalcount="4" value="---CTTGAAGTGTTTCGGCATGTTAAGTGGTTTCGTTACCACATGCTTGATCCATCTTATCATACTGATGTCAATAAAGGCGTGTATTCATGGTATGTAGAGCAGATGTGTAAACGTCATGTTCTTTTGCCTAGTGGTGAGGTAACTGTCCAGGAGCGGGGCAACCCGTCTGGGCAGATATCTACCACTATGGACAATAATATTGTCAACACTTTTTTGCAAGCTTTTGAGTTTGCATATGTGCATCCTGAATACACTGATACCCAGCTTGAAGAGGAATGGAAAAAATGTGACACCATTGTGTATGGTGATGATCGTGTTTCATCATGGCCTAGTGTTCCACCTAATTATGTAGAATCAGTTGTTGAAATGTATAAAACTGTT---"/>
+                                
+        <sequence id="seq_MW399226/LAO/2016/Myotis-daubentonii/NA" spec="Sequence" taxon="MW399226/LAO/2016/Myotis-daubentonii/NA" totalcount="4" value="---CTTGAGGTGTTTCGACATATTAAGTGGTTTAGGTACCATATGCTTGATCCAGCTTACCAGACAAGTGTTAATAAAGAGATCTACTCCTGGTACATTGACCAAATGTGTCGGAGACATGTTCTCTTGCCTAGTGGTGAGGTGACTATCCAGGAGCGTGGAAACCCTTCTGGACAAATCTCTACTACTATGGACAACAACATGATTAACACTTTCTTGCAAGCTTTTGAGTTTGCATATGTACATCCTGATTATACTGATACCATGCTTGAGGCAGAGTGGAAGAAGTGTGATACCATCGTGTATGGAGATGATAGGATTTCATCATGGCCTTCTGTTCCACCCAACTATGTTGAGACTGTTGTTGAGATGTATAAGACTGTC---"/>
+                                
+        <sequence id="seq_MZ218053/DNK/2015/Myotis-daubentonii/NA" spec="Sequence" taxon="MZ218053/DNK/2015/Myotis-daubentonii/NA" totalcount="4" value="CCGCTTGAAGTGTTTCGACACATCAAGTGGTTTAGGTATCACATGCTGGATCCTGCCTACCACACAAGTGTTAATAAGGGGATATACTCGTGGTACGTTGATCAGATGTGCCGCAGGCATGTCCTCTTGCCTAGTGGTGAGGTCACTATCCAGGAGCGTGGAAACCCTTCTGGTCAGATCTCTACCACTATGGATAACAATATGATTAACACTTTTTTGCAAGCTTTTGAGTTTGCTTATGTACATCCAGATTATACTGATTCCATGCTTGAGGCTGAATGGAAGAAATGTGACACCATCGTGTATGGTGATGATAGGATATCATCTTGGCCATCTGTTCCTCCGAATTATGTTGATACTGTTGTTGAGATGTATAAGGTTGTTTTT"/>
+                                
+        <sequence id="seq_PP825862/CHN/2023/Myotis-pilosus/NA" spec="Sequence" taxon="PP825862/CHN/2023/Myotis-pilosus/NA" totalcount="4" value="CCGACTGAGGTGTTTCGGCACATCAAGTGGTTTAGGTATCACATGCTTGATCCTGTTTACCACACCCATGAAAATCGTGGTGTTTATTCATGGTATATTGACCAGATGTGCAGAAGGCATGTTCTCCTGCCTAGTGGTGAAGTCACGATACAGGATCGTGGCAACCCTTCTGGCCAAATTTCAACGACCATGGATAATAATATGGTAAACACTTTTTTGCAGGCTTTTGAGTTTGCATATGTCCATCCTCAATATACTGATCAAGAGCTTGAGGACGAATGGAAGAAGTGTGATTCCATTGTGTATGGTGATGACCGCGTTTCCTCATGGCCTAGTGTTCCACCTAATTATGTTGAAAAAGTTGTTGAGATGTACAAGGTTGTGTTC"/>
+                                
+        <sequence id="seq_PP825864/CHN/2023/Myotis-pilosus/NA" spec="Sequence" taxon="PP825864/CHN/2023/Myotis-pilosus/NA" totalcount="4" value="CCTACTGAAGTGTTTCGACACATCAAGTGGTTTCGGTACCACATGCTAGATCCAGTTTACCACACTGATGAAAATCGCGGTGTTTATTCGTGGTATATTGATCAGATGTGCAGGAGGCATGTTCTTTTGCCTAGTGGTGAAGTCACGATCCAGGATCGTGGCAACCCATCTGGTCAAATTTCAACAACCATGGATAATAATATGGTAAACACTTTTTTGCAGGCTTTTGAGTTTGCATATGTCCATCCTCAGTACACTGATCAAGAGCTTGAGGACGAGTGGAAGAAATGTGATTCCATCGTTTATGGTGATGACCGTATTTCCTCGTGGCCCAGTGTTCCACCTAACTATGTTGAAAAAGTTGTTGAGATGTATAAGGTTGTCTTC"/>
+                                
+        <sequence id="seq_PP825867/CHN/2023/Myotis-pilosus/NA" spec="Sequence" taxon="PP825867/CHN/2023/Myotis-pilosus/NA" totalcount="4" value="CCTACTGAAGTGTTTCGACACATTAAGTGGTTTCGGTACCACATGCTAGATCCAGTTTACCACACCGATGAAAATCGCGGTGTTTATTCATGGTATATTGATCAGATGTGCAGGAGGCATGTCCTTTTGCCTAGTGGTGAAGTCACGATTCAGGATCGTGGCAACCCATCTGGTCAAATTTCAACTACCATGGATAATAATATGGTAAACACTTTTTTGCAGGCTTTTGAGTTTGCATATGTCCATCCTCAGTACACTGATCAAGAGCTTGAGGACGAGTGGAAGAAATGTGATTCCATCGTGTATGGTGATGACCGCGTTTCCTCGTGGCCCAGTGTTCCACCTAATTATGTTGATAAAGTTGTTGAAATGTATAAGGTTGTGTTC"/>
+                                
+        <sequence id="seq_SRR14195385_k141_252/DNK/2015/Myotis-daubentonii/NA" spec="Sequence" taxon="SRR14195385_k141_252/DNK/2015/Myotis-daubentonii/NA" totalcount="4" value="CCGCTTGAAGTGTTTCGACACATCAAGTGGTTTAGGTATCACATGCTGGATCCTGCCTACCACACAAGTGTTAATAAGGGGATATACTCGTGGTACGTTGATCAGATGTGCCGCAGGCATGTCCTCTTGCCTAGTGGTGAGGTCACTATCCAGGAGCGTGGAAACCCTTCTGGTCAGATCTCTACCACTATGGATAACAATATGATTAACACTTTTTTGCAAGCTTTTGAGTTTGCTTATGTACATCCAGATTATACTGATTCCATGCTTGAGGCTGAATGGAAGAAATGTGACACCATCGTGTATGGTGATGATAGGATATCATCTTGGCCATCTGTTCCTCCGAATTATGTTGATACTGTTGTTGAGATGTATAAGGTTGTTTTT"/>
+                                
+        <sequence id="seq_SRR14195385_k141_3429/DNK/2015/Myotis-daubentonii/NA" spec="Sequence" taxon="SRR14195385_k141_3429/DNK/2015/Myotis-daubentonii/NA" totalcount="4" value="---------------------------------------------------------------------------AAGGTTATCTATTCATTGTACTTCGACCAGATGTGTCTGAGGCTTGTTCTTCTTCCTAGTGGCGAAGTCACTATCCAGGAGCGTGGGAACCCTTCTGGACAGATTTCTACTACTATGGATAACAACATGATTAACACTTTTTTGCAGGCTTTTGAGTTTGCATATGTTCATCCTGATTATACTGATACCATGCTTGAGGCTGAATGGAAAAAGTGTGACACCATCGTGTATGGTGATGATAGGATATCATCTTGGCCTTCTGTTCCACCTAATTATGTTGATACTGTTGTTGAGATGTAC------------"/>
+                                
+        <sequence id="seq_SRR14195385_k141_6228/DNK/2015/Myotis-daubentonii/NA" spec="Sequence" taxon="SRR14195385_k141_6228/DNK/2015/Myotis-daubentonii/NA" totalcount="4" value="CCGCTTGAGGTGTTTCGACACATCAAGTGGTTTCGGTATCACATGCTTGATCCTGCATACCAAACAAGTGTTAACAAGGGGATCTACTCATGGTACGTCGACCAGATGTGCCGGAGGCATGTTCTCCTACCAAGTGGTGAAGTCACTATCCAGGAGCGTGGAAACCCTTCTGGTCAGATTTCTACCACTATGGATAACAACATGATTAACACTTTTTTGCAAGCTTTTGAGTTTGCGTACGTTCATCCTGATTATACTGACACCATGCTTGAGACCGAATGGAAGAAATGTGATACCATCGTGTATGGTGATGATAGAATTTCATCCTGGCCTTCTGTTCCACCCAATTATGTAGAGACTGTTGTTGAGATGTACAAGGTTGTATTT"/>
+                            
+    </data>
+        
+
+
+
+
+
+    
+
+
+
+
+
+    
+
+
+
+    <map name="Uniform" >beast.base.inference.distribution.Uniform</map>
+
+    
+
+    <map name="Exponential" >beast.base.inference.distribution.Exponential</map>
+
+    
+
+    <map name="LogNormal" >beast.base.inference.distribution.LogNormalDistributionModel</map>
+
+    
+
+    <map name="Normal" >beast.base.inference.distribution.Normal</map>
+
+    
+
+    <map name="Beta" >beast.base.inference.distribution.Beta</map>
+
+    
+
+    <map name="Gamma" >beast.base.inference.distribution.Gamma</map>
+
+    
+
+    <map name="LaplaceDistribution" >beast.base.inference.distribution.LaplaceDistribution</map>
+
+    
+
+    <map name="prior" >beast.base.inference.distribution.Prior</map>
+
+    
+
+    <map name="InverseGamma" >beast.base.inference.distribution.InverseGamma</map>
+
+    
+
+    <map name="OneOnX" >beast.base.inference.distribution.OneOnX</map>
+
+    
+
+    <run id="mcmc" spec="MCMC" chainLength="20000000">
+            
+        <state id="state" spec="State" storeEvery="5000">
+                    
+            <tree id="Tree.t:cluster_217" spec="beast.base.evolution.tree.Tree" name="stateNode">
+                            
+                <trait id="dateTrait.t:cluster_217" spec="beast.base.evolution.tree.TraitSet" traitname="date" value="SRR14195385_k141_252/DNK/2015/Myotis-daubentonii/NA=2015,MZ218053/DNK/2015/Myotis-daubentonii/NA=2015,SRR14195385_k141_6228/DNK/2015/Myotis-daubentonii/NA=2015,MW399226/LAO/2016/Myotis-daubentonii/NA=2016,KT894897/DEU/2013/Myotis-daubentonii/NA=2013,KT894885/DEU/2014/Myotis-daubentonii/NA=2014,KT894896/DEU/2013/Myotis-daubentonii/NA=2013,KT894895/DEU/2013/Myotis-daubentonii/NA=2013,KT894894/DEU/2013/Myotis-daubentonii/NA=2013,KT894893/DEU/2013/Myotis-daubentonii/NA=2013,KT894887/DEU/2014/Myotis-daubentonii/NA=2014,KT894892/DEU/2013/Myotis-daubentonii/NA=2013,KT894883/DEU/2014/Myotis-daubentonii/NA=2014,KT894889/DEU/2014/Myotis-daubentonii/NA=2014,KT894891/DEU/2014/Myotis-daubentonii/NA=2014,KT894888/DEU/2014/Myotis-daubentonii/NA=2014,KT894884/DEU/2014/Myotis-daubentonii/NA=2014,KT894890/DEU/2014/Myotis-daubentonii/NA=2014,HM368172/DEU/2008/Myotis-myotis/NA=2008,PP825867/CHN/2023/Myotis-pilosus/NA=2023,PP825864/CHN/2023/Myotis-pilosus/NA=2023,PP825862/CHN/2023/Myotis-pilosus/NA=2023,KJ571430/CHN/2009/Myotis-pilosus/NA=2009,SRR14195385_k141_3429/DNK/2015/Myotis-daubentonii/NA=2015,HM368173/DEU/2008/Myotis-myotis/NA=2008,KT894914/DEU/2011/Myotis-nattereri/NA=2011,KT894903/DEU/2014/Myotis-nattereri/NA=2014">
+                                    
+                    <taxa id="TaxonSet.cluster_217" spec="TaxonSet">
+                                            
+                        <alignment idref="cluster_217"/>
+                                        
+                    </taxa>
+                                
+                </trait>
+                            
+                <taxonset idref="TaxonSet.cluster_217"/>
+                        
+            </tree>
+                    
+            <parameter id="rateAC.s:cluster_217" spec="parameter.RealParameter" lower="0.0" name="stateNode">1.0</parameter>
+                    
+            <parameter id="rateAG.s:cluster_217" spec="parameter.RealParameter" lower="0.0" name="stateNode">1.0</parameter>
+                    
+            <parameter id="rateAT.s:cluster_217" spec="parameter.RealParameter" lower="0.0" name="stateNode">1.0</parameter>
+                    
+            <parameter id="rateCG.s:cluster_217" spec="parameter.RealParameter" lower="0.0" name="stateNode">1.0</parameter>
+                    
+            <parameter id="rateGT.s:cluster_217" spec="parameter.RealParameter" lower="0.0" name="stateNode">1.0</parameter>
+                    
+            <parameter id="freqParameter.s:cluster_217" spec="parameter.RealParameter" dimension="4" lower="0.0" name="stateNode" upper="1.0">0.25</parameter>
+                    
+            <parameter id="proportionInvariant.s:cluster_217" spec="parameter.RealParameter" lower="0.0" name="stateNode" upper="1.0">0.0</parameter>
+                    
+            <parameter id="gammaShape.s:cluster_217" spec="parameter.RealParameter" lower="0.1" name="stateNode">1.0</parameter>
+                    
+            <parameter id="mutationRate.s:cluster_217" spec="parameter.RealParameter" lower="0.0" name="stateNode">1.0</parameter>
+                    
+            <parameter id="ORCucldMean.c:cluster_217" spec="parameter.RealParameter" name="stateNode">1.0</parameter>
+                    
+            <parameter id="ORCsigma.c:cluster_217" spec="parameter.RealParameter" lower="0.0" name="stateNode">0.2</parameter>
+                    
+            <parameter id="ORCRates.c:cluster_217" spec="parameter.RealParameter" dimension="52" lower="1.0E-100" name="stateNode">0.5</parameter>
+                    
+            <parameter id="bPopSizes.t:cluster_217" spec="parameter.RealParameter" dimension="5" lower="0.0" name="stateNode">380.0</parameter>
+                    
+            <stateNode id="bGroupSizes.t:cluster_217" spec="parameter.IntegerParameter" dimension="5">1</stateNode>
+                
+        </state>
+            
+        <init id="RandomTree.t:cluster_217" spec="RandomTree" estimate="false" initial="@Tree.t:cluster_217" taxa="@cluster_217">
+                    
+            <populationModel id="ConstantPopulation0.t:cluster_217" spec="ConstantPopulation">
+                            
+                <parameter id="randomPopSize.t:cluster_217" spec="parameter.RealParameter" name="popSize">1.0</parameter>
+                        
+            </populationModel>
+                
+        </init>
+            
+        <distribution id="posterior" spec="CompoundDistribution">
+                    
+            <distribution id="prior" spec="CompoundDistribution">
+                            
+                <distribution id="BayesianSkyline.t:cluster_217" spec="BayesianSkyline" groupSizes="@bGroupSizes.t:cluster_217" popSizes="@bPopSizes.t:cluster_217">
+                                    
+                    <treeIntervals id="BSPTreeIntervals.t:cluster_217" spec="beast.base.evolution.tree.TreeIntervals" tree="@Tree.t:cluster_217"/>
+                                
+                </distribution>
+                            
+                <distribution id="MarkovChainedPopSizes.t:cluster_217" spec="distribution.MarkovChainDistribution" jeffreys="true" parameter="@bPopSizes.t:cluster_217"/>
+                            
+                <prior id="ORCRatePriorDistribution.c:cluster_217" name="distribution" x="@ORCRates.c:cluster_217">
+                                    
+                    <LogNormal id="LogNormalDistributionModel.0" S="@ORCsigma.c:cluster_217" meanInRealSpace="true" name="distr">
+                                            
+                        <parameter id="RealParameter.20" spec="parameter.RealParameter" estimate="false" name="M">1.0</parameter>
+                                        
+                    </LogNormal>
+                                
+                </prior>
+                            
+                <prior id="ORCsigmaPrior.c:cluster_217" name="distribution" x="@ORCsigma.c:cluster_217">
+                                    
+                    <Gamma id="Gamma.8" name="distr">
+                                            
+                        <parameter id="RealParameter.21" spec="parameter.RealParameter" estimate="false" name="alpha">5.0</parameter>
+                                            
+                        <parameter id="RealParameter.22" spec="parameter.RealParameter" estimate="false" name="beta">0.05</parameter>
+                                        
+                    </Gamma>
+                                
+                </prior>
+                            
+                <prior id="ORCucldMeanPrior.c:cluster_217" name="distribution" x="@ORCucldMean.c:cluster_217">
+                                    
+                    <Gamma id="Gamma.9" name="distr">
+                                            
+                        <alpha id="Function$Constant.0" spec="Function$Constant" value="0.1"/>
+                                            
+                        <beta id="Function$Constant.1" spec="Function$Constant" value="100.0"/>
+                                        
+                    </Gamma>
+                                
+                </prior>
+                            
+                <prior id="FrequenciesPrior.s:cluster_217" name="distribution" x="@freqParameter.s:cluster_217">
+                                    
+                    <distr id="Dirichlet.0" spec="distribution.Dirichlet">
+                                            
+                        <parameter id="RealParameter.13" spec="parameter.RealParameter" dimension="4" estimate="false" name="alpha">4.0 4.0 4.0 4.0</parameter>
+                                        
+                    </distr>
+                                
+                </prior>
+                            
+                <prior id="GammaShapePrior.s:cluster_217" name="distribution" x="@gammaShape.s:cluster_217">
+                                    
+                    <Exponential id="Exponential.0" name="distr">
+                                            
+                        <parameter id="RealParameter.0" spec="parameter.RealParameter" estimate="false" name="mean">1.0</parameter>
+                                        
+                    </Exponential>
+                                
+                </prior>
+                            
+                <prior id="PropInvariantPrior.s:cluster_217" name="distribution" x="@proportionInvariant.s:cluster_217">
+                                    
+                    <Uniform id="Uniform.2" name="distr"/>
+                                
+                </prior>
+                            
+                <prior id="RateACPrior.s:cluster_217" name="distribution" x="@rateAC.s:cluster_217">
+                                    
+                    <Gamma id="Gamma.0" name="distr">
+                                            
+                        <parameter id="RealParameter.1" spec="parameter.RealParameter" estimate="false" name="alpha">0.05</parameter>
+                                            
+                        <parameter id="RealParameter.2" spec="parameter.RealParameter" estimate="false" name="beta">10.0</parameter>
+                                        
+                    </Gamma>
+                                
+                </prior>
+                            
+                <prior id="RateAGPrior.s:cluster_217" name="distribution" x="@rateAG.s:cluster_217">
+                                    
+                    <Gamma id="Gamma.1" name="distr">
+                                            
+                        <parameter id="RealParameter.3" spec="parameter.RealParameter" estimate="false" name="alpha">0.05</parameter>
+                                            
+                        <parameter id="RealParameter.4" spec="parameter.RealParameter" estimate="false" name="beta">20.0</parameter>
+                                        
+                    </Gamma>
+                                
+                </prior>
+                            
+                <prior id="RateATPrior.s:cluster_217" name="distribution" x="@rateAT.s:cluster_217">
+                                    
+                    <Gamma id="Gamma.2" name="distr">
+                                            
+                        <parameter id="RealParameter.5" spec="parameter.RealParameter" estimate="false" name="alpha">0.05</parameter>
+                                            
+                        <parameter id="RealParameter.6" spec="parameter.RealParameter" estimate="false" name="beta">10.0</parameter>
+                                        
+                    </Gamma>
+                                
+                </prior>
+                            
+                <prior id="RateCGPrior.s:cluster_217" name="distribution" x="@rateCG.s:cluster_217">
+                                    
+                    <Gamma id="Gamma.3" name="distr">
+                                            
+                        <parameter id="RealParameter.7" spec="parameter.RealParameter" estimate="false" name="alpha">0.05</parameter>
+                                            
+                        <parameter id="RealParameter.8" spec="parameter.RealParameter" estimate="false" name="beta">10.0</parameter>
+                                        
+                    </Gamma>
+                                
+                </prior>
+                            
+                <prior id="RateGTPrior.s:cluster_217" name="distribution" x="@rateGT.s:cluster_217">
+                                    
+                    <Gamma id="Gamma.5" name="distr">
+                                            
+                        <parameter id="RealParameter.11" spec="parameter.RealParameter" estimate="false" name="alpha">0.05</parameter>
+                                            
+                        <parameter id="RealParameter.12" spec="parameter.RealParameter" estimate="false" name="beta">10.0</parameter>
+                                        
+                    </Gamma>
+                                
+                </prior>
+                        
+            </distribution>
+                    
+            <distribution id="likelihood" spec="CompoundDistribution" useThreads="true">
+                            
+                <distribution id="treeLikelihood.cluster_217" spec="ThreadedTreeLikelihood" data="@cluster_217" tree="@Tree.t:cluster_217">
+                                    
+                    <siteModel id="SiteModel.s:cluster_217" spec="SiteModel" gammaCategoryCount="4" mutationRate="@mutationRate.s:cluster_217" proportionInvariant="@proportionInvariant.s:cluster_217" shape="@gammaShape.s:cluster_217">
+                                            
+                        <substModel id="gtr.s:cluster_217" spec="GTR" rateAC="@rateAC.s:cluster_217" rateAG="@rateAG.s:cluster_217" rateAT="@rateAT.s:cluster_217" rateCG="@rateCG.s:cluster_217" rateGT="@rateGT.s:cluster_217">
+                                                    
+                            <parameter id="rateCT.s:cluster_217" spec="parameter.RealParameter" estimate="false" lower="0.0" name="rateCT">1.0</parameter>
+                                                    
+                            <frequencies id="estimatedFreqs.s:cluster_217" spec="Frequencies" frequencies="@freqParameter.s:cluster_217"/>
+                                                
+                        </substModel>
+                                        
+                    </siteModel>
+                                    
+                    <branchRateModel id="OptimisedRelaxedClock.c:cluster_217" spec="beast.base.evolution.branchratemodel.UCRelaxedClockModel" clock.rate="@ORCucldMean.c:cluster_217" rates="@ORCRates.c:cluster_217" tree="@Tree.t:cluster_217">
+                                            
+                        <LogNormal id="ORCLogNormalDistributionModel.c:cluster_217" S="@ORCsigma.c:cluster_217" meanInRealSpace="true" name="distr">
+                                                    
+                            <parameter id="RealParameter.19" spec="parameter.RealParameter" estimate="false" name="M">1.0</parameter>
+                                                
+                        </LogNormal>
+                                        
+                    </branchRateModel>
+                                
+                </distribution>
+                        
+            </distribution>
+                
+        </distribution>
+            
+        <operator id="RateACScaler.s:cluster_217" spec="AdaptableOperatorSampler" weight="0.05">
+                    
+            <parameter idref="rateAC.s:cluster_217"/>
+                    
+            <operator id="AVMNOperator.cluster_217" spec="kernel.AdaptableVarianceMultivariateNormalOperator" allowNonsense="true" beta="0.05" burnin="400" initial="800" weight="0.1">
+                            
+                <transformations id="AVMNSumTransform.cluster_217" spec="operator.kernel.Transform$LogConstrainedSumTransform">
+                                    
+                    <f idref="freqParameter.s:cluster_217"/>
+                                
+                </transformations>
+                            
+                <transformations id="AVMNLogTransform.cluster_217" spec="operator.kernel.Transform$LogTransform">
+                                    
+                    <f idref="rateAC.s:cluster_217"/>
+                                    
+                    <f idref="rateAG.s:cluster_217"/>
+                                    
+                    <f idref="rateAT.s:cluster_217"/>
+                                    
+                    <f idref="rateCG.s:cluster_217"/>
+                                    
+                    <f idref="rateGT.s:cluster_217"/>
+                                    
+                    <f idref="proportionInvariant.s:cluster_217"/>
+                                    
+                    <f idref="gammaShape.s:cluster_217"/>
+                                
+                </transformations>
+                            
+                <transformations id="AVMNNoTransform.cluster_217" spec="operator.kernel.Transform$NoTransform">
+                                    
+                    <f idref="Tree.t:cluster_217"/>
+                                
+                </transformations>
+                        
+            </operator>
+                    
+            <operator id="RateACScalerX.s:cluster_217" spec="kernel.BactrianScaleOperator" parameter="@rateAC.s:cluster_217" scaleFactor="0.5" upper="10.0" weight="0.1"/>
+                
+        </operator>
+            
+        <operator id="RateAGScaler.s:cluster_217" spec="AdaptableOperatorSampler" weight="0.05">
+                    
+            <parameter idref="rateAG.s:cluster_217"/>
+                    
+            <operator idref="AVMNOperator.cluster_217"/>
+                    
+            <operator id="RateAGScalerX.s:cluster_217" spec="kernel.BactrianScaleOperator" parameter="@rateAG.s:cluster_217" scaleFactor="0.5" upper="10.0" weight="0.1"/>
+                
+        </operator>
+            
+        <operator id="RateATScaler.s:cluster_217" spec="AdaptableOperatorSampler" weight="0.05">
+                    
+            <parameter idref="rateAT.s:cluster_217"/>
+                    
+            <operator idref="AVMNOperator.cluster_217"/>
+                    
+            <operator id="RateATScalerX.s:cluster_217" spec="kernel.BactrianScaleOperator" parameter="@rateAT.s:cluster_217" scaleFactor="0.5" upper="10.0" weight="0.1"/>
+                
+        </operator>
+            
+        <operator id="RateCGScaler.s:cluster_217" spec="AdaptableOperatorSampler" weight="0.05">
+                    
+            <parameter idref="rateCG.s:cluster_217"/>
+                    
+            <operator idref="AVMNOperator.cluster_217"/>
+                    
+            <operator id="RateCGScalerX.s:cluster_217" spec="kernel.BactrianScaleOperator" parameter="@rateCG.s:cluster_217" scaleFactor="0.5" upper="10.0" weight="0.1"/>
+                
+        </operator>
+            
+        <operator id="RateGTScaler.s:cluster_217" spec="AdaptableOperatorSampler" weight="0.05">
+                    
+            <parameter idref="rateGT.s:cluster_217"/>
+                    
+            <operator idref="AVMNOperator.cluster_217"/>
+                    
+            <operator id="RateGTScalerX.s:cluster_217" spec="kernel.BactrianScaleOperator" parameter="@rateGT.s:cluster_217" scaleFactor="0.5" upper="10.0" weight="0.1"/>
+                
+        </operator>
+            
+        <operator id="FrequenciesExchanger.s:cluster_217" spec="AdaptableOperatorSampler" weight="0.05">
+                    
+            <parameter idref="freqParameter.s:cluster_217"/>
+                    
+            <operator idref="AVMNOperator.cluster_217"/>
+                    
+            <operator id="FrequenciesExchangerX.s:cluster_217" spec="operator.kernel.BactrianDeltaExchangeOperator" delta="0.01" weight="0.1">
+                            
+                <parameter idref="freqParameter.s:cluster_217"/>
+                        
+            </operator>
+                
+        </operator>
+            
+        <operator id="proportionInvariantScaler.s:cluster_217" spec="AdaptableOperatorSampler" weight="0.05">
+                    
+            <parameter idref="proportionInvariant.s:cluster_217"/>
+                    
+            <operator idref="AVMNOperator.cluster_217"/>
+                    
+            <operator id="proportionInvariantScalerX.s:cluster_217" spec="kernel.BactrianScaleOperator" parameter="@proportionInvariant.s:cluster_217" scaleFactor="0.5" upper="10.0" weight="0.1"/>
+                
+        </operator>
+            
+        <operator id="gammaShapeScaler.s:cluster_217" spec="AdaptableOperatorSampler" weight="0.05">
+                    
+            <parameter idref="gammaShape.s:cluster_217"/>
+                    
+            <operator idref="AVMNOperator.cluster_217"/>
+                    
+            <operator id="gammaShapeScalerX.s:cluster_217" spec="kernel.BactrianScaleOperator" parameter="@gammaShape.s:cluster_217" scaleFactor="0.5" upper="10.0" weight="0.1"/>
+                
+        </operator>
+            
+        <operator id="FixMeanMutationRatesOperator" spec="operator.kernel.BactrianDeltaExchangeOperator" delta="0.75" weight="2.0">
+                    
+            <parameter idref="mutationRate.s:cluster_217"/>
+                    
+            <weightvector id="weightparameter" spec="parameter.IntegerParameter" estimate="false" lower="0" upper="0">387</weightvector>
+                
+        </operator>
+            
+        <operator id="ORCucldMeanScaler.c:cluster_217" spec="ScaleOperator" parameter="@ORCucldMean.c:cluster_217" scaleFactor="0.5" weight="3.0"/>
+            
+        <operator id="ORC.UpDown.c:cluster_217" spec="operator.kernel.BactrianUpDownOperator" scaleFactor="0.75" weight="3.0">
+                    
+            <up idref="ORCucldMean.c:cluster_217"/>
+                    
+            <down idref="Tree.t:cluster_217"/>
+                
+        </operator>
+            
+        <operator id="ORCAdaptableOperatorSampler_sigma.c:cluster_217" spec="AdaptableOperatorSampler" weight="3.0">
+                    
+            <parameter idref="ORCsigma.c:cluster_217"/>
+                    
+            <operator id="ORCucldStdevScaler.c:cluster_217" spec="orc.consoperators.UcldScalerOperator" distr="@ORCLogNormalDistributionModel.c:cluster_217" rates="@ORCRates.c:cluster_217" scaleFactor="0.5" stdev="@ORCsigma.c:cluster_217" weight="1.0">
+                            
+                <kernel id="KernelDistribution$Bactrian.22" spec="operator.kernel.KernelDistribution$Bactrian"/>
+                        
+            </operator>
+                    
+            <operator id="ORCUcldStdevRandomWalk.c:cluster_217" spec="operator.kernel.BactrianRandomWalkOperator" parameter="@ORCsigma.c:cluster_217" scaleFactor="0.1" weight="1.0">
+                            
+                <kernelDistribution id="KernelDistribution$Bactrian.23" spec="operator.kernel.KernelDistribution$Bactrian"/>
+                        
+            </operator>
+                    
+            <operator id="ORCUcldStdevScale.c:cluster_217" spec="kernel.BactrianScaleOperator" parameter="@ORCsigma.c:cluster_217" scaleFactor="0.5" upper="10.0" weight="1.0">
+                            
+                <kernelDistribution id="KernelDistribution$Bactrian.24" spec="operator.kernel.KernelDistribution$Bactrian"/>
+                        
+            </operator>
+                    
+            <operator id="ORCSampleFromPriorOperator_sigma.c:cluster_217" spec="orc.operators.SampleFromPriorOperator" parameter="@ORCsigma.c:cluster_217" prior2="@ORCsigmaPrior.c:cluster_217" weight="1.0"/>
+                
+        </operator>
+            
+        <operator id="ORCAdaptableOperatorSampler_rates_root.c:cluster_217" spec="AdaptableOperatorSampler" weight="1.0">
+                    
+            <parameter idref="ORCRates.c:cluster_217"/>
+                    
+            <tree idref="Tree.t:cluster_217"/>
+                    
+            <operator id="ORCRootOperator1.c:cluster_217" spec="orc.consoperators.SimpleDistance" clockModel="@OptimisedRelaxedClock.c:cluster_217" rates="@ORCRates.c:cluster_217" tree="@Tree.t:cluster_217" twindowSize="0.005" weight="1.0">
+                            
+                <kernel id="KernelDistribution$Bactrian.25" spec="operator.kernel.KernelDistribution$Bactrian"/>
+                        
+            </operator>
+                    
+            <operator id="ORCRootOperator2.c:cluster_217" spec="orc.consoperators.SmallPulley" clockModel="@OptimisedRelaxedClock.c:cluster_217" dwindowSize="0.005" rates="@ORCRates.c:cluster_217" tree="@Tree.t:cluster_217" weight="1.0">
+                            
+                <kernel id="KernelDistribution$Bactrian.26" spec="operator.kernel.KernelDistribution$Bactrian"/>
+                        
+            </operator>
+                
+        </operator>
+            
+        <operator id="ORCAdaptableOperatorSampler_rates_internal.c:cluster_217" spec="AdaptableOperatorSampler" weight="20.0">
+                    
+            <parameter idref="ORCRates.c:cluster_217"/>
+                    
+            <tree idref="Tree.t:cluster_217"/>
+                    
+            <operator id="ORCInternalnodesOperator.c:cluster_217" spec="orc.consoperators.InConstantDistanceOperator" clockModel="@OptimisedRelaxedClock.c:cluster_217" rates="@ORCRates.c:cluster_217" tree="@Tree.t:cluster_217" twindowSize="0.005" weight="1.0">
+                            
+                <kernel id="KernelDistribution$Bactrian.27" spec="operator.kernel.KernelDistribution$Bactrian"/>
+                        
+            </operator>
+                    
+            <operator id="ORCRatesRandomWalk.c:cluster_217" spec="operator.kernel.BactrianRandomWalkOperator" parameter="@ORCRates.c:cluster_217" scaleFactor="0.1" weight="1.0">
+                            
+                <kernelDistribution id="KernelDistribution$Bactrian.28" spec="operator.kernel.KernelDistribution$Bactrian"/>
+                        
+            </operator>
+                    
+            <operator id="ORCRatesScale.c:cluster_217" spec="kernel.BactrianScaleOperator" parameter="@ORCRates.c:cluster_217" scaleFactor="0.5" upper="10.0" weight="1.0">
+                            
+                <kernelDistribution id="KernelDistribution$Bactrian.29" spec="operator.kernel.KernelDistribution$Bactrian"/>
+                        
+            </operator>
+                    
+            <operator id="ORCSampleFromPriorOperator.rates.c:cluster_217" spec="orc.operators.SampleFromPriorOperator" parameter="@ORCRates.c:cluster_217" prior2="@ORCRatePriorDistribution.c:cluster_217" weight="1.0"/>
+                
+        </operator>
+            
+        <operator id="ORCAdaptableOperatorSampler_NER.c:cluster_217" spec="AdaptableOperatorSampler" weight="10.0">
+                    
+            <tree idref="Tree.t:cluster_217"/>
+                    
+            <operator id="ORCNER_null.c:cluster_217" spec="orc.operators.MetaNEROperator" rates="@ORCRates.c:cluster_217" tree="@Tree.t:cluster_217" weight="1.0"/>
+                    
+            <operator id="ORCNER_dAE_dBE_dCE.c:cluster_217" spec="orc.ner.NEROperator_dAE_dBE_dCE" rates="@ORCRates.c:cluster_217" tree="@Tree.t:cluster_217" weight="1.0"/>
+                    
+            <metric id="RNNIMetric.0" spec="beastlabs.evolution.tree.RNNIMetric" taxonset="@TaxonSet.cluster_217"/>
+                
+        </operator>
+            
+        <operator id="BayesianSkylineBICEPSEpochTop.t:cluster_217" spec="EpochFlexOperator" scaleFactor="0.1" tree="@Tree.t:cluster_217" weight="2.0"/>
+            
+        <operator id="BayesianSkylineBICEPSEpochAll.t:cluster_217" spec="EpochFlexOperator" fromOldestTipOnly="false" scaleFactor="0.1" tree="@Tree.t:cluster_217" weight="2.0"/>
+            
+        <operator id="BayesianSkylineBICEPSTreeFlex.t:cluster_217" spec="TreeStretchOperator" scaleFactor="0.01" tree="@Tree.t:cluster_217" weight="2.0"/>
+            
+        <operator id="BayesianSkylineTreeRootScaler.t:cluster_217" spec="kernel.BactrianScaleOperator" rootOnly="true" scaleFactor="0.1" tree="@Tree.t:cluster_217" upper="10.0" weight="3.0"/>
+            
+        <operator id="BayesianSkylineUniformOperator.t:cluster_217" spec="kernel.BactrianNodeOperator" tree="@Tree.t:cluster_217" weight="30.0"/>
+            
+        <operator id="BayesianSkylineSubtreeSlide.t:cluster_217" spec="kernel.BactrianSubtreeSlide" tree="@Tree.t:cluster_217" weight="15.0"/>
+            
+        <operator id="BayesianSkylineNarrow.t:cluster_217" spec="Exchange" tree="@Tree.t:cluster_217" weight="15.0"/>
+            
+        <operator id="BayesianSkylineWide.t:cluster_217" spec="Exchange" isNarrow="false" tree="@Tree.t:cluster_217" weight="3.0"/>
+            
+        <operator id="BayesianSkylineWilsonBalding.t:cluster_217" spec="WilsonBalding" tree="@Tree.t:cluster_217" weight="3.0"/>
+            
+        <operator id="popSizesScaler.t:cluster_217" spec="kernel.BactrianScaleOperator" parameter="@bPopSizes.t:cluster_217" upper="10.0" weight="15.0"/>
+            
+        <operator id="groupSizesDelta.t:cluster_217" spec="operator.kernel.BactrianDeltaExchangeOperator" integer="true" weight="6.0">
+                    
+            <intparameter idref="bGroupSizes.t:cluster_217"/>
+                
+        </operator>
+            
+        <logger id="tracelog" spec="Logger" fileName="$(filebase).log" logEvery="2000" model="@posterior" sanitiseHeaders="true" sort="smart">
+                    
+            <log idref="posterior"/>
+                    
+            <log idref="likelihood"/>
+                    
+            <log idref="prior"/>
+                    
+            <log idref="treeLikelihood.cluster_217"/>
+                    
+            <log id="TreeHeight.t:cluster_217" spec="beast.base.evolution.tree.TreeStatLogger" tree="@Tree.t:cluster_217"/>
+                    
+            <log idref="rateAC.s:cluster_217"/>
+                    
+            <log idref="rateAG.s:cluster_217"/>
+                    
+            <log idref="rateAT.s:cluster_217"/>
+                    
+            <log idref="rateCG.s:cluster_217"/>
+                    
+            <log idref="rateGT.s:cluster_217"/>
+                    
+            <log idref="freqParameter.s:cluster_217"/>
+                    
+            <log idref="proportionInvariant.s:cluster_217"/>
+                    
+            <log idref="gammaShape.s:cluster_217"/>
+                    
+            <log idref="mutationRate.s:cluster_217"/>
+                    
+            <log idref="ORCucldMean.c:cluster_217"/>
+                    
+            <log idref="ORCsigma.c:cluster_217"/>
+                    
+            <log id="ORCRatesStat.c:cluster_217" spec="beast.base.evolution.RateStatistic" branchratemodel="@OptimisedRelaxedClock.c:cluster_217" tree="@Tree.t:cluster_217"/>
+                    
+            <log idref="BayesianSkyline.t:cluster_217"/>
+                    
+            <log idref="bPopSizes.t:cluster_217"/>
+                    
+            <log idref="bGroupSizes.t:cluster_217"/>
+                
+        </logger>
+            
+        <logger id="screenlog" spec="Logger" logEvery="1000">
+                    
+            <log idref="posterior"/>
+                    
+            <log idref="likelihood"/>
+                    
+            <log idref="prior"/>
+                
+        </logger>
+            
+        <logger id="treelog.t:cluster_217" spec="Logger" fileName="$(filebase)-$(tree).trees" logEvery="2000" mode="tree">
+                    
+            <log id="TreeWithMetaDataLogger.t:cluster_217" spec="beast.base.evolution.TreeWithMetaDataLogger" branchratemodel="@OptimisedRelaxedClock.c:cluster_217" tree="@Tree.t:cluster_217"/>
+                
+        </logger>
+            
+        <operatorschedule id="OperatorSchedule" spec="OperatorSchedule"/>
+        
+    </run>
+
+    
+
+</beast>

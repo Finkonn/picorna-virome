@@ -1,4 +1,4 @@
-$ C:\Users\Mate_\Downloads\Main\Tools\MAFFT\mafft-win\mafft.bat --auto --thread 4 cluster_fastas\cluster_404.fasta > aligned\cluster_404.aln.fasta
+$ C:\MALICHAVA\Tools\mafft-win\mafft.bat --auto --thread 4 C:\MALICHAVA\Virome\picorna-virome\miniproj\phylo_geo\cluster_fastas\cluster_404.faa > C:\MALICHAVA\Virome\picorna-virome\miniproj\phylo_geo\aligned\cluster_404.aln.fasta
 
 Active code page: 65001
  
@@ -14,7 +14,7 @@ treein = 0
 compacttree = 0
 rescale = 1
 All-to-all alignment.
-    0 / 20 (by thread   0)    10 / 20 (by thread   0) tbfast-pair (aa) Version 7.520
+    0 / 20 (by thread   0)    10 / 20 (by thread   2) tbfast-pair (aa) Version 7.429
 alg=L, model=BLOSUM62, 2.00, -0.10, +0.10, noshift, amax=0.0
 4 thread(s)
 
@@ -30,9 +30,9 @@ Constructing a UPGMA tree ...
 done.
 
 Progressive alignment ... 
-STEP     1 /19 (thread    0) STEP     3 /19 (thread    1) STEP     2 /19 (thread    2) STEP     6 /19 (thread    1) STEP     4 /19 (thread    3) STEP     7 /19 (thread    1) STEP     8 /19 (thread    1) STEP    10 /19 (thread    3) STEP     5 /19 (thread    0) STEP     9 /19 (thread    2) STEP    12 /19 (thread    2) STEP    14 /19 (thread    0) STEP    11 /19 (thread    1) STEP    13 /19 (thread    3) STEP    17 /19 (thread    1) STEP    15 /19 (thread    2) STEP    16 /19 (thread    0) STEP    18 /19 (thread    3) STEP    19 /19 (thread    1) 
+STEP     1 /19 (thread    0) STEP     3 /19 (thread    3) STEP     6 /19 (thread    3) STEP     4 /19 (thread    1) STEP     2 /19 (thread    2) STEP     7 /19 (thread    3) STEP     8 /19 (thread    3) STEP    10 /19 (thread    3) STEP     9 /19 (thread    1) STEP     5 /19 (thread    0) STEP    14 /19 (thread    3) STEP    11 /19 (thread    2) STEP    12 /19 (thread    1) STEP    17 /19 (thread    2) STEP    13 /19 (thread    0) STEP    15 /19 (thread    3) STEP    16 /19 (thread    1) STEP    18 /19 (thread    2) STEP    19 /19 (thread    0) 
 done.
-C:\Users\Mate_\Downloads\Main\Tools\MAFFT\mafft-win\usr\lib\mafft\tbfast.exe (aa) Version 7.520
+C:\MALICHAVA\Tools\mafft-win\usr\lib\mafft\tbfast.exe (aa) Version 7.429
 alg=A, model=BLOSUM62, 1.53, -0.00, -0.00, noshift, amax=0.0
 4 thread(s)
 
@@ -50,10 +50,10 @@ rescale = 1
 
     0 / 20   10 / 20
 Segment   1/  1    1- 130
-001-0000-1 (thread    3) identical     001-0001-0 (thread    2) identical     001-0002-1 (thread    4) identical     001-0003-0 (thread    3) identical     001-0004-0 (thread    1) identical     001-0005-1 (thread    2) identical     001-0006-0 (thread    4) identical     001-0007-1 (thread    3) identical     001-0008-0 (thread    1) identical     001-0009-1 (thread    2) identical     001-0010-0 (thread    4) identical     001-0011-0 (thread    1) identical     001-0012-1 (thread    2) identical     001-0013-0 (thread    4) identical     001-0014-1 (thread    3) identical     001-0015-1 (thread    1) identical     001-0016-0 (thread    2) identical     001-0017-1 (thread    4) identical     001-0018-1 (thread    1) identical     001-0019-0 (thread    3) identical     001-0020-0 (thread    2) identical     001-0021-1 (thread    4) identical     001-0022-0 (thread    1) identical     001-0023-1 (thread    4) identical     001-0024-0 (thread    2) identical     001-0025-0 (thread    1) identical     001-0026-1 (thread    3) identical     001-0027-1 (thread    4) identical     001-0028-0 (thread    2) identical     001-0029-1 (thread    1) identical     001-0030-1 (thread    4) identical     001-0031-0 (thread    2) identical     001-0032-0 (thread    3) identical     001-0033-1 (thread    1) identical     001-0034-0 (thread    4) identical     001-0035-1 (thread    2) identical     001-0036-1 (thread    3) identical     
+001-0000-0 (thread    1) identical     001-0001-1 (thread    4) identical     001-0002-0 (thread    1) identical     001-0003-0 (thread    1) identical     001-0004-0 (thread    2) identical     001-0005-1 (thread    4) identical     001-0006-1 (thread    3) identical     001-0007-1 (thread    1) identical     001-0008-1 (thread    4) identical     001-0009-0 (thread    2) identical     001-0010-0 (thread    3) identical     001-0011-1 (thread    1) identical     001-0012-0 (thread    4) identical     001-0013-1 (thread    2) identical     001-0014-0 (thread    3) identical     001-0015-1 (thread    1) identical     001-0016-0 (thread    4) identical     001-0017-0 (thread    3) identical     001-0018-1 (thread    1) identical     001-0019-1 (thread    2) identical     001-0020-0 (thread    4) identical     001-0021-1 (thread    3) identical     001-0022-0 (thread    1) identical     001-0023-0 (thread    4) identical     001-0024-1 (thread    2) identical     001-0025-1 (thread    3) identical     001-0026-0 (thread    1) identical     001-0027-1 (thread    4) identical     001-0028-0 (thread    2) identical     001-0029-0 (thread    1) identical     001-0030-1 (thread    3) identical     001-0031-1 (thread    4) identical     001-0032-0 (thread    2) identical     001-0033-1 (thread    1) identical     001-0034-0 (thread    3) identical     001-0035-1 (thread    4) identical     001-0036-1 (thread    2) identical     
 Converged.
 done
-C:\Users\Mate_\Downloads\Main\Tools\MAFFT\mafft-win\usr\lib\mafft\dvtditr.exe (aa) Version 7.520
+C:\MALICHAVA\Tools\mafft-win\usr\lib\mafft\dvtditr.exe (aa) Version 7.429
 alg=A, model=BLOSUM62, 1.53, -0.00, -0.00, noshift, amax=0.0
 4 thread(s)
 
