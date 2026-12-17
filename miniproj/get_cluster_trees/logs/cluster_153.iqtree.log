@@ -1,0 +1,1185 @@
+$ C:\MALICHAVA\Tools\iqtree-3.0.1\iqtree-3.0.1-Windows\bin\iqtree3.exe -s C:\MALICHAVA\Virome\picorna-virome\miniproj\get_cluster_trees\aligned\cluster_153.aln.fasta -m MFP -B 1000 -T 4 --prefix C:\MALICHAVA\Virome\picorna-virome\miniproj\get_cluster_trees\trees\cluster_153 -redo
+
+IQ-TREE version 3.0.1 for Windows 64-bit built May  5 2025
+Developed by Bui Quang Minh, Thomas Wong, Nhan Ly-Trong, Huaiyan Ren
+Contributed by Lam-Tung Nguyen, Dominik Schrempf, Chris Bielow,
+Olga Chernomor, Michael Woodhams, Diep Thi Hoang, Heiko Schmidt
+
+Host:    DESKTOP-VDA4GDN (AVX2, FMA3, 15 GB RAM)
+Command: C:\MALICHAVA\Tools\iqtree-3.0.1\iqtree-3.0.1-Windows\bin\iqtree3.exe -s C:\MALICHAVA\Virome\picorna-virome\miniproj\get_cluster_trees\aligned\cluster_153.aln.fasta -m MFP -B 1000 -T 4 --prefix C:\MALICHAVA\Virome\picorna-virome\miniproj\get_cluster_trees\trees\cluster_153 -redo
+Seed:    308630 (Using SPRNG - Scalable Parallel Random Number Generator)
+Time:    Thu Dec 17 16:59:01 2026
+Kernel:  AVX+FMA - 4 threads (8 CPU cores detected)
+
+Reading alignment file C:\MALICHAVA\Virome\picorna-virome\miniproj\get_cluster_trees\aligned\cluster_153.aln.fasta ... Fasta format detected
+Reading fasta file: done in 0.0001635 secs
+Alignment most likely contains protein sequences
+Constructing alignment: done in 0.0001183 secs
+Alignment has 36 sequences with 128 columns, 57 distinct patterns
+16 parsimony-informative, 13 singleton sites, 99 constant sites
+                                             Gap/Ambiguity  Composition  p-value
+Analyzing sequences: done in 7.3e-06 secs
+   1  KT008050/CHN/2015/Megaerops-kusnotoi/NA        0.00%    passed    100.00%
+   2  MT470275/CHN/2015/Roussetus-leschenaulti/NA    2.34%    passed    100.00%
+   3  MF983849/SGP/2011/Eonycteris-spelaea/NA        3.12%    passed    100.00%
+   4  MF983848/SGP/2011/Eonycteris-spelaea/NA        3.12%    passed    100.00%
+   5  MF983843/SGP/2011/Eonycteris-spelaea/NA        3.12%    passed    100.00%
+   6  MF983838/SGP/2011/Eonycteris-spelaea/NA        3.12%    passed    100.00%
+   7  MF983835/SGP/2011/Eonycteris-spelaea/NA        3.12%    passed    100.00%
+   8  MF983830/SGP/2011/Eonycteris-spelaea/NA        3.12%    passed    100.00%
+   9  MF983823/SGP/2011/Eonycteris-spelaea/NA        3.12%    passed    100.00%
+  10  MF983840/SGP/2011/Eonycteris-spelaea/NA        3.12%    passed    100.00%
+  11  MF983832/SGP/2011/Eonycteris-spelaea/NA        3.12%    passed    100.00%
+  12  MF983825/SGP/2011/Eonycteris-spelaea/NA        3.12%    passed    100.00%
+  13  MF983846/SGP/2011/Eonycteris-spelaea/NA        3.12%    passed    100.00%
+  14  MF983833/SGP/2011/Eonycteris-spelaea/NA        3.12%    passed    100.00%
+  15  MF983818/SGP/2011/Eonycteris-spelaea/NA        3.12%    passed    100.00%
+  16  MF983820/SGP/2011/Eonycteris-spelaea/NA        3.12%    passed    100.00%
+  17  MF983817/SGP/2011/Eonycteris-spelaea/NA        3.12%    passed    100.00%
+  18  MF983842/SGP/2011/Eonycteris-spelaea/NA        3.12%    passed    100.00%
+  19  MF983828/SGP/2011/Eonycteris-spelaea/NA        3.12%    passed    100.00%
+  20  MF983824/SGP/2011/Eonycteris-spelaea/NA        3.12%    passed    100.00%
+  21  MF983834/SGP/2011/Eonycteris-spelaea/NA        3.12%    passed    100.00%
+  22  MF983836/SGP/2011/Eonycteris-spelaea/NA        3.12%    passed    100.00%
+  23  MF983845/SGP/2011/Eonycteris-spelaea/NA        3.12%    passed    100.00%
+  24  MF983837/SGP/2011/Eonycteris-spelaea/NA        3.12%    passed    100.00%
+  25  MF983819/SGP/2011/Eonycteris-spelaea/NA        3.12%    passed    100.00%
+  26  MF983815/SGP/2011/Eonycteris-spelaea/NA        3.12%    passed    100.00%
+  27  MF983821/SGP/2011/Eonycteris-spelaea/NA        3.12%    passed    100.00%
+  28  MF983841/SGP/2011/Eonycteris-spelaea/NA        3.12%    passed    100.00%
+  29  MT470273/CHN/2015/Roussetus-leschenaulti/NA    7.81%    passed    100.00%
+  30  MF983847/SGP/2011/Eonycteris-spelaea/NA        3.12%    passed     99.97%
+  31  MF983839/SGP/2011/Eonycteris-spelaea/NA        3.12%    passed     48.39%
+  32  MF983826/SGP/2011/Eonycteris-spelaea/NA        3.12%    passed     48.39%
+  33  MF983829/SGP/2011/Eonycteris-spelaea/NA        3.12%    passed     99.96%
+  34  MT470274/CHN/2015/Roussetus-leschenaulti/NA    5.47%    passed    100.00%
+  35  MF983816/SGP/2011/Eonycteris-spelaea/NA        3.12%    passed     99.99%
+  36  KX858376/LAO/2012/NA/NA                        0.78%    passed     99.99%
+****  TOTAL                                          3.15%  0 sequences failed composition chi2 test (p-value<5%; df=19)
+NOTE: MF983843/SGP/2011/Eonycteris-spelaea/NA is identical to MF983848/SGP/2011/Eonycteris-spelaea/NA but kept for subsequent analysis
+NOTE: MF983826/SGP/2011/Eonycteris-spelaea/NA is identical to MF983839/SGP/2011/Eonycteris-spelaea/NA but kept for subsequent analysis
+Checking for duplicate sequences: done in 4.54e-05 secs
+Identifying sites to remove: done in 0.0001031 secs
+NOTE: 3 identical sequences (see below) will be ignored for subsequent analysis
+NOTE: MF983838/SGP/2011/Eonycteris-spelaea/NA (identical to MF983848/SGP/2011/Eonycteris-spelaea/NA) is ignored but added at the end
+NOTE: MF983835/SGP/2011/Eonycteris-spelaea/NA (identical to MF983848/SGP/2011/Eonycteris-spelaea/NA) is ignored but added at the end
+NOTE: MF983830/SGP/2011/Eonycteris-spelaea/NA (identical to MF983848/SGP/2011/Eonycteris-spelaea/NA) is ignored but added at the end
+Alignment was printed to C:\MALICHAVA\Virome\picorna-virome\miniproj\get_cluster_trees\trees\cluster_153.uniqueseq.phy
+
+For your convenience alignment with unique sequences printed to C:\MALICHAVA\Virome\picorna-virome\miniproj\get_cluster_trees\trees\cluster_153.uniqueseq.phy
+
+Creating fast initial parsimony tree by random order stepwise addition...
+0.002 seconds, parsimony score: 54 (based on 29 sites)
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+Perform fast likelihood tree search using LG+I+G model...
+Estimate model parameters (epsilon = 5.000)
+Perform nearest neighbor interchange...
+Optimizing NNI: done in 0.0368266 secs using 339.4% CPU
+Estimate model parameters (epsilon = 1.000)
+1. Initial log-likelihood: -724.069
+Optimal log-likelihood: -724.065
+Proportion of invariable sites: 0.385
+Gamma shape alpha: 0.504
+Parameters optimization took 1 rounds (0.007 sec)
+Time for fast ML tree search: 0.053 seconds
+
+NOTE: ModelFinder requires 4 MB RAM!
+ModelFinder will test up to 1232 protein models (sample size: 128 epsilon: 0.100) ...
+ No. Model         -LnL         df  AIC          AICc         BIC
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+  1  LG            743.068      63  1612.136     1738.136     1791.814
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+  2  LG+I          725.635      64  1579.269     1711.333     1761.799
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+  3  LG+G4         724.393      64  1576.786     1708.850     1759.316
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+  4  LG+I+G4       724.066      65  1578.131     1716.518     1763.513
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+  5  LG+R2         723.612      65  1577.224     1715.611     1762.606
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+  6  LG+R3         723.604      67  1581.208     1733.075     1772.294
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+ 14  LG+I+R2       723.837      66  1579.675     1724.658     1767.909
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
++I+R3 reinitialized from +I+R2 with factor 0.500
+ 15  LG+I+R3       723.839      68  1583.679     1742.729     1777.617
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+ 24  LG+F+I        718.196      83  1602.393     1919.302     1839.111
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+ 25  LG+F+G4       716.961      83  1599.922     1916.831     1836.641
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+ 26  LG+F+I+G4     716.784      84  1601.569     1933.662     1841.139
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+ 27  LG+F+R2       716.317      84  1600.634     1932.727     1840.205
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+ 36  LG+F+I+R2     716.528      85  1603.056     1951.151     1845.478
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+ 46  WAG+I         730.097      64  1588.195     1720.258     1770.725
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+ 47  WAG+G4        729.143      64  1586.287     1718.350     1768.816
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+ 48  WAG+I+G4      729.002      65  1588.004     1726.391     1773.386
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+ 49  WAG+R2        728.559      65  1587.117     1725.504     1772.499
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+ 58  WAG+I+R2      728.751      66  1589.501     1734.485     1777.735
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+ 68  WAG+F+I       720.133      83  1606.266     1923.175     1842.984
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+ 69  WAG+F+G4      719.150      83  1604.301     1921.210     1841.019
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+ 70  WAG+F+I+G4    719.105      84  1606.210     1938.303     1845.780
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+ 71  WAG+F+R2      718.643      84  1605.286     1937.379     1844.857
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+ 80  WAG+F+I+R2    718.850      85  1607.699     1955.794     1850.122
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+ 90  JTT+I         720.009      64  1568.018     1700.082     1750.548
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+ 91  JTT+G4        719.056      64  1566.112     1698.175     1748.642
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+ 92  JTT+I+G4      718.859      65  1567.717     1706.104     1753.099
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+ 93  JTT+R2        718.482      65  1566.964     1705.351     1752.346
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+102  JTT+I+R2      718.620      66  1569.241     1714.224     1757.475
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+112  JTT+F+I       712.104      83  1590.208     1907.117     1826.927
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+113  JTT+F+G4      711.066      83  1588.131     1905.040     1824.850
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+114  JTT+F+I+G4    711.008      84  1590.016     1922.109     1829.586
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+115  JTT+F+R2      710.548      84  1589.096     1921.189     1828.667
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+124  JTT+F+I+R2    710.748      85  1591.495     1939.590     1833.918
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+134  Q.PFAM+I      726.492      64  1580.984     1713.048     1763.514
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+135  Q.PFAM+G4     725.035      64  1578.070     1710.134     1760.600
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+136  Q.PFAM+I+G4   724.641      65  1579.281     1717.668     1764.663
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+137  Q.PFAM+R2     724.012      65  1578.024     1716.411     1763.406
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+146  Q.PFAM+I+R2   724.245      66  1580.491     1725.474     1768.725
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+156  Q.PFAM+F+I    718.988      83  1603.975     1920.885     1840.694
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+157  Q.PFAM+F+G4   717.452      83  1600.905     1917.814     1837.623
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+158  Q.PFAM+F+I+G4 717.195      84  1602.391     1934.484     1841.961
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+159  Q.PFAM+F+R2   716.581      84  1601.163     1933.256     1840.733
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+168  Q.PFAM+F+I+R2 716.819      85  1603.638     1951.733     1846.061
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+178  Q.BIRD+I      725.828      64  1579.656     1711.719     1762.186
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+179  Q.BIRD+G4     724.077      64  1576.154     1708.218     1758.684
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+180  Q.BIRD+I+G4   723.350      65  1576.700     1715.087     1762.081
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+181  Q.BIRD+R2     722.759      65  1575.517     1713.904     1760.899
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+190  Q.BIRD+I+R2   722.865      66  1577.730     1722.713     1765.964
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+200  Q.BIRD+F+I    715.690      83  1597.380     1914.289     1834.099
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+201  Q.BIRD+F+G4   713.403      83  1592.806     1909.715     1829.524
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+202  Q.BIRD+F+I+G4 712.939      84  1593.878     1925.971     1833.449
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+203  Q.BIRD+F+R2   712.089      84  1592.179     1924.272     1831.749
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+212  Q.BIRD+F+I+R2 712.349      85  1594.698     1942.794     1837.121
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+222  Q.MAMMAL+I    725.302      64  1578.603     1710.667     1761.133
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+223  Q.MAMMAL+G4   723.698      64  1575.395     1707.459     1757.925
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+224  Q.MAMMAL+I+G4 723.110      65  1576.220     1714.607     1761.602
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+225  Q.MAMMAL+R2   722.470      65  1574.939     1713.327     1760.321
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+234  Q.MAMMAL+I+R2 722.620      66  1577.240     1722.224     1765.474
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+244  Q.MAMMAL+F+I  714.229      83  1594.458     1911.367     1831.176
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+245  Q.MAMMAL+F+G4 712.219      83  1590.437     1907.346     1827.156
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+246  Q.MAMMAL+F+I+G4 711.858      84  1591.717     1923.810     1831.287
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+247  Q.MAMMAL+F+R2 711.062      84  1590.124     1922.217     1829.694
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+256  Q.MAMMAL+F+I+R2 711.321      85  1592.642     1940.737     1835.065
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+266  Q.INSECT+I    725.060      64  1578.120     1710.184     1760.650
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+267  Q.INSECT+G4   723.819      64  1575.638     1707.701     1758.168
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+268  Q.INSECT+I+G4 723.427      65  1576.853     1715.241     1762.235
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+269  Q.INSECT+R2   722.966      65  1575.933     1714.320     1761.315
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+278  Q.INSECT+I+R2 723.075      66  1578.150     1723.134     1766.384
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+288  Q.INSECT+F+I  712.958      83  1591.915     1908.824     1828.634
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+289  Q.INSECT+F+G4 711.789      83  1589.578     1906.487     1826.296
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+290  Q.INSECT+F+I+G4 711.595      84  1591.190     1923.283     1830.760
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+291  Q.INSECT+F+R2 711.205      84  1590.411     1922.504     1829.981
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+300  Q.INSECT+F+I+R2 711.334      85  1592.668     1940.763     1835.091
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+310  Q.PLANT+I     719.844      64  1567.688     1699.752     1750.218
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+311  Q.PLANT+G4    718.659      64  1565.317     1697.381     1747.847
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+312  Q.PLANT+I+G4  718.363      65  1566.726     1705.113     1752.108
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+313  Q.PLANT+R2    718.018      65  1566.036     1704.423     1751.418
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+322  Q.PLANT+I+R2  718.071      66  1568.143     1713.126     1756.377
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+332  Q.PLANT+F+I   710.813      83  1587.625     1904.534     1824.344
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+333  Q.PLANT+F+G4  709.569      83  1585.137     1902.046     1821.856
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+334  Q.PLANT+F+I+G4 709.492      84  1586.984     1919.077     1826.554
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+335  Q.PLANT+F+R2  709.052      84  1586.104     1918.197     1825.674
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+344  Q.PLANT+F+I+R2 709.204      85  1588.409     1936.504     1830.831
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+354  Q.YEAST+I     725.971      64  1579.943     1712.006     1762.473
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+355  Q.YEAST+G4    724.614      64  1577.229     1709.292     1759.759
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+356  Q.YEAST+I+G4  724.186      65  1578.372     1716.759     1763.754
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+357  Q.YEAST+R2    723.649      65  1577.297     1715.684     1762.679
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+366  Q.YEAST+I+R2  723.780      66  1579.560     1724.544     1767.794
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+376  Q.YEAST+F+I   712.894      83  1591.789     1908.698     1828.507
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+377  Q.YEAST+F+G4  711.558      83  1589.116     1906.025     1825.835
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+378  Q.YEAST+F+I+G4 711.358      84  1590.717     1922.810     1830.287
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+379  Q.YEAST+F+R2  710.827      84  1589.654     1921.747     1829.224
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+388  Q.YEAST+F+I+R2 711.001      85  1592.003     1940.098     1834.425
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+398  JTTDCMUT+I    719.830      64  1567.660     1699.724     1750.190
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+399  JTTDCMUT+G4   718.915      64  1565.830     1697.893     1748.360
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+400  JTTDCMUT+I+G4 718.738      65  1567.476     1705.863     1752.857
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+401  JTTDCMUT+R2   718.385      65  1566.771     1705.158     1752.153
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+410  JTTDCMUT+I+R2 718.484      66  1568.967     1713.951     1757.201
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+420  JTTDCMUT+F+I  711.902      83  1589.804     1906.713     1826.522
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+421  JTTDCMUT+F+G4 710.898      83  1587.795     1904.704     1824.514
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+422  JTTDCMUT+F+I+G4 710.850      84  1589.699     1921.792     1829.270
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+423  JTTDCMUT+F+R2 710.423      84  1588.847     1920.940     1828.417
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+432  JTTDCMUT+F+I+R2 710.573      85  1591.147     1939.242     1833.569
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+442  DCMUT+I       735.787      64  1599.574     1731.638     1782.104
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+443  DCMUT+G4      734.975      64  1597.950     1730.013     1780.479
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+444  DCMUT+I+G4    734.932      65  1599.864     1738.251     1785.246
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+445  DCMUT+R2      734.807      65  1599.614     1738.001     1784.996
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+454  DCMUT+I+R2    734.800      66  1601.600     1746.583     1789.834
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+464  DCMUT+F+I     718.976      83  1603.952     1920.861     1840.671
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+465  DCMUT+F+G4    718.225      83  1602.450     1919.359     1839.168
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+466  DCMUT+F+I+G4  718.287      84  1604.574     1936.667     1844.145
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+467  DCMUT+F+R2    718.051      84  1604.102     1936.195     1843.672
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+476  DCMUT+F+I+R2  718.130      85  1606.259     1954.354     1848.682
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+486  VT+I          729.839      64  1587.679     1719.742     1770.208
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+487  VT+G4         728.892      64  1585.783     1717.846     1768.313
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+488  VT+I+G4       728.676      65  1587.353     1725.740     1772.735
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+489  VT+R2         728.250      65  1586.499     1724.887     1771.881
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+498  VT+I+R2       728.381      66  1588.762     1733.746     1776.996
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+508  VT+F+I        721.739      83  1609.477     1926.386     1846.196
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+509  VT+F+G4       720.764      83  1607.528     1924.437     1844.247
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+510  VT+F+I+G4     720.639      84  1609.278     1941.371     1848.849
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+511  VT+F+R2       720.175      84  1608.351     1940.444     1847.921
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+520  VT+F+I+R2     720.333      85  1610.666     1958.762     1853.089
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+530  PMB+I         739.936      64  1607.873     1739.936     1790.403
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+531  PMB+G4        738.855      64  1605.710     1737.774     1788.240
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+532  PMB+I+G4      738.571      65  1607.141     1745.528     1792.523
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+533  PMB+R2        738.028      65  1606.056     1744.443     1791.438
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+542  PMB+I+R2      738.200      66  1608.401     1753.384     1796.635
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+552  PMB+F+I       731.337      83  1628.675     1945.584     1865.393
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+553  PMB+F+G4      730.330      83  1626.660     1943.569     1863.378
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+554  PMB+F+I+G4    730.168      84  1628.335     1960.428     1867.906
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+555  PMB+F+R2      729.683      84  1627.365     1959.458     1866.936
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+564  PMB+F+I+R2    729.838      85  1629.676     1977.771     1872.098
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+574  BLOSUM62+I    740.281      64  1608.562     1740.626     1791.092
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+575  BLOSUM62+G4   739.035      64  1606.069     1738.133     1788.599
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+576  BLOSUM62+I+G4 738.668      65  1607.336     1745.723     1792.718
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+577  BLOSUM62+R2   738.018      65  1606.037     1744.424     1791.419
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+586  BLOSUM62+I+R2 738.212      66  1608.424     1753.407     1796.658
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+596  BLOSUM62+F+I  731.358      83  1628.716     1945.625     1865.434
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+597  BLOSUM62+F+G4 730.226      83  1626.453     1943.362     1863.171
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+598  BLOSUM62+F+I+G4 729.981      84  1627.961     1960.054     1867.532
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+599  BLOSUM62+F+R2 729.431      84  1626.862     1958.955     1866.433
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+608  BLOSUM62+F+I+R2 729.597      85  1629.195     1977.290     1871.618
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+618  DAYHOFF+I     735.695      64  1599.390     1731.453     1781.920
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+619  DAYHOFF+G4    734.882      64  1597.763     1729.827     1780.293
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+620  DAYHOFF+I+G4  734.835      65  1599.670     1738.057     1785.052
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+621  DAYHOFF+R2    734.713      65  1599.426     1737.813     1784.808
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+630  DAYHOFF+I+R2  734.724      66  1601.447     1746.431     1789.681
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+640  DAYHOFF+F+I   718.920      83  1603.840     1920.749     1840.558
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+641  DAYHOFF+F+G4  718.170      83  1602.340     1919.249     1839.059
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+642  DAYHOFF+F+I+G4 718.230      84  1604.460     1936.553     1844.031
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+643  DAYHOFF+F+R2  718.011      84  1604.022     1936.115     1843.592
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+652  DAYHOFF+F+I+R2 718.065      85  1606.129     1954.225     1848.552
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+662  MTREV+I       765.471      64  1658.942     1791.005     1841.472
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+663  MTREV+G4      762.633      64  1653.266     1785.330     1835.796
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+664  MTREV+I+G4    761.857      65  1653.714     1792.101     1839.096
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+665  MTREV+R2      761.278      65  1652.556     1790.943     1837.938
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+674  MTREV+I+R2    761.251      66  1654.503     1799.487     1842.737
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+684  MTREV+F+I     725.948      83  1617.896     1934.805     1854.614
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+685  MTREV+F+G4    724.290      83  1614.581     1931.490     1851.299
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+686  MTREV+F+I+G4  724.323      84  1616.646     1948.739     1856.216
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+687  MTREV+F+R2    723.778      84  1615.557     1947.650     1855.128
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+696  MTREV+F+I+R2  723.930      85  1617.860     1965.955     1860.282
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+706  MTART+I       764.751      64  1657.501     1789.565     1840.031
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+707  MTART+G4      758.714      64  1645.427     1777.491     1827.957
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+708  MTART+I+G4    757.477      65  1644.955     1783.342     1830.337
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+709  MTART+R2      755.715      65  1641.429     1779.816     1826.811
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+718  MTART+I+R2    755.777      66  1643.553     1788.537     1831.787
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+728  MTART+F+I     725.463      83  1616.926     1933.835     1853.645
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+729  MTART+F+G4    722.863      83  1611.725     1928.634     1848.444
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+730  MTART+F+I+G4  722.633      84  1613.265     1945.358     1852.836
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+731  MTART+F+R2    721.703      84  1611.405     1943.498     1850.976
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+740  MTART+F+I+R2  721.922      85  1613.845     1961.940     1856.267
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+750  MTZOA+I       755.662      64  1639.324     1771.388     1821.854
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+751  MTZOA+G4      750.477      64  1628.954     1761.018     1811.484
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+752  MTZOA+I+G4    749.309      65  1628.619     1767.006     1814.001
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+753  MTZOA+R2      747.552      65  1625.103     1763.490     1810.485
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+762  MTZOA+I+R2    747.621      66  1627.242     1772.226     1815.476
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+772  MTZOA+F+I     721.027      83  1608.053     1924.962     1844.772
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+773  MTZOA+F+G4    718.925      83  1603.849     1920.758     1840.568
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+774  MTZOA+F+I+G4  718.785      84  1605.570     1937.663     1845.140
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+775  MTZOA+F+R2    717.981      84  1603.961     1936.054     1843.532
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+784  MTZOA+F+I+R2  718.193      85  1606.387     1954.482     1848.809
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+794  MTMET+I       763.322      64  1654.644     1786.708     1837.174
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+795  MTMET+G4      759.379      64  1646.758     1778.821     1829.288
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+796  MTMET+I+G4    758.475      65  1646.951     1785.338     1832.332
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+797  MTMET+R2      757.023      65  1644.047     1782.434     1829.429
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+806  MTMET+I+R2    757.150      66  1646.301     1791.284     1834.535
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+816  MTMET+F+I     718.549      83  1603.098     1920.007     1839.817
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+817  MTMET+F+G4    716.759      83  1599.518     1916.427     1836.236
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+818  MTMET+F+I+G4  716.652      84  1601.303     1933.396     1840.874
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+819  MTMET+F+R2    716.025      84  1600.050     1932.143     1839.621
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+828  MTMET+F+I+R2  716.194      85  1602.388     1950.483     1844.810
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+838  MTVER+I       769.436      64  1666.871     1798.935     1849.401
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+839  MTVER+G4      764.781      64  1657.562     1789.625     1840.092
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+840  MTVER+I+G4    763.830      65  1657.660     1796.048     1843.042
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+841  MTVER+R2      762.499      65  1654.998     1793.385     1840.380
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+850  MTVER+I+R2    762.540      66  1657.079     1802.063     1845.313
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+860  MTVER+F+I     723.117      83  1612.234     1929.143     1848.953
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+861  MTVER+F+G4    721.609      83  1609.217     1926.127     1845.936
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+862  MTVER+F+I+G4  721.536      84  1611.073     1943.166     1850.643
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+863  MTVER+F+R2    721.213      84  1610.425     1942.518     1849.996
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+872  MTVER+F+I+R2  721.320      85  1612.641     1960.736     1855.063
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+882  MTINV+I       770.503      64  1669.005     1801.069     1851.535
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+883  MTINV+G4      767.593      64  1663.187     1795.250     1845.716
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+884  MTINV+I+G4    766.806      65  1663.611     1801.998     1848.993
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+885  MTINV+R2      765.620      65  1661.241     1799.628     1846.622
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+894  MTINV+I+R2    765.738      66  1663.477     1808.460     1851.711
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+904  MTINV+F+I     718.037      83  1602.073     1918.982     1838.792
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+905  MTINV+F+G4    716.643      83  1599.286     1916.195     1836.004
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+906  MTINV+F+I+G4  716.559      84  1601.119     1933.212     1840.690
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+907  MTINV+F+R2    716.000      84  1600.001     1932.094     1839.571
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+916  MTINV+F+I+R2  716.143      85  1602.286     1950.381     1844.709
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+926  MTMAM+I       773.338      64  1674.676     1806.740     1857.206
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+927  MTMAM+G4      765.894      64  1659.788     1791.851     1842.318
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+928  MTMAM+I+G4    764.436      65  1658.872     1797.259     1844.254
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+929  MTMAM+R2      763.513      65  1657.025     1795.412     1842.407
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+938  MTMAM+I+R2    763.203      66  1658.407     1803.390     1846.641
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+948  MTMAM+F+I     731.279      83  1628.557     1945.467     1865.276
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+949  MTMAM+F+G4    728.056      83  1622.112     1939.021     1858.831
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+950  MTMAM+F+I+G4  727.778      84  1623.556     1955.649     1863.126
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+951  MTMAM+F+R2    727.252      84  1622.504     1954.597     1862.075
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+960  MTMAM+F+I+R2  727.359      85  1624.719     1972.814     1867.141
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+970  FLAVI+I       720.298      64  1568.596     1700.660     1751.126
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+971  FLAVI+G4      717.745      64  1563.490     1695.554     1746.020
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+972  FLAVI+I+G4    717.119      65  1564.238     1702.625     1749.620
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+973  FLAVI+R2      716.450      65  1562.901     1701.288     1748.283
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+982  FLAVI+I+R2    716.509      66  1565.019     1710.002     1753.253
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+992  FLAVI+F+I     709.740      83  1585.480     1902.389     1822.198
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+993  FLAVI+F+G4    707.776      83  1581.552     1898.461     1818.271
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+994  FLAVI+F+I+G4  707.596      84  1583.192     1915.285     1822.763
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+995  FLAVI+F+R2    707.097      84  1582.195     1914.288     1821.765
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+1004  FLAVI+F+I+R2  707.244      85  1584.488     1932.583     1826.911
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+1014  HIVB+I        717.334      64  1562.669     1694.732     1745.199
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+1015  HIVB+G4       716.504      64  1561.008     1693.072     1743.538
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+1016  HIVB+I+G4     716.447      65  1562.895     1701.282     1748.277
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+1017  HIVB+R2       716.197      65  1562.394     1700.781     1747.775
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+1026  HIVB+I+R2     716.236      66  1564.471     1709.455     1752.705
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+1036  HIVB+F+I      713.057      83  1592.114     1909.023     1828.832
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+1037  HIVB+F+G4     711.926      83  1589.852     1906.761     1826.571
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+1038  HIVB+F+I+G4   711.970      84  1591.941     1924.034     1831.511
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+1039  HIVB+F+R2     711.563      84  1591.126     1923.219     1830.697
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+1048  HIVB+F+I+R2   711.644      85  1593.289     1941.384     1835.711
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+1058  HIVW+I        732.308      64  1592.616     1724.679     1775.146
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+1059  HIVW+G4       730.984      64  1589.968     1722.032     1772.498
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+1060  HIVW+I+G4     730.551      65  1591.102     1729.489     1776.484
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+1061  HIVW+R2       730.428      65  1590.856     1729.243     1776.238
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+1070  HIVW+I+R2     730.487      66  1592.975     1737.958     1781.209
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+1080  HIVW+F+I      718.404      83  1602.809     1919.718     1839.527
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+1081  HIVW+F+G4     716.583      83  1599.166     1916.075     1835.884
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+1082  HIVW+F+I+G4   716.148      84  1600.297     1932.390     1839.867
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+1083  HIVW+F+R2     715.760      84  1599.521     1931.614     1839.092
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+1092  HIVW+F+I+R2   715.881      85  1601.763     1949.858     1844.186
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+1102  FLU+I         715.483      64  1558.965     1691.029     1741.495
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+1103  FLU+G4        714.077      64  1556.154     1688.218     1738.684
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+1104  FLU+I+G4      713.987      65  1557.975     1696.362     1743.357
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+1105  FLU+R2        713.390      65  1556.780     1695.168     1742.162
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+1114  FLU+I+R2      713.533      66  1559.067     1704.050     1747.301
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+1124  FLU+F+I       709.755      83  1585.511     1902.420     1822.230
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+1125  FLU+F+G4      707.842      83  1581.683     1898.592     1818.402
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+1126  FLU+F+I+G4    707.865      84  1583.730     1915.823     1823.300
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+1127  FLU+F+R2      707.090      84  1582.179     1914.272     1821.750
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+1136  FLU+F+I+R2    707.296      85  1584.592     1932.687     1827.014
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+1146  RTREV+I       731.388      64  1590.777     1722.840     1773.307
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+1147  RTREV+G4      729.871      64  1587.742     1719.805     1770.272
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+1148  RTREV+I+G4    729.444      65  1588.889     1727.276     1774.271
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+1149  RTREV+R2      728.789      65  1587.579     1725.966     1772.961
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+1158  RTREV+I+R2    728.893      66  1589.786     1734.770     1778.020
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+1168  RTREV+F+I     718.758      83  1603.515     1920.424     1840.234
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+1169  RTREV+F+G4    717.508      83  1601.017     1917.926     1837.735
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+1170  RTREV+F+I+G4  717.271      84  1602.542     1934.635     1842.113
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+1171  RTREV+F+R2    716.836      84  1601.672     1933.765     1841.243
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+1180  RTREV+F+I+R2  716.914      85  1603.827     1951.922     1846.250
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+1190  CPREV+I       726.520      64  1581.039     1713.103     1763.569
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+1191  CPREV+G4      725.271      64  1578.542     1710.605     1761.071
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+1192  CPREV+I+G4    725.167      65  1580.335     1718.722     1765.717
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+1193  CPREV+R2      724.635      65  1579.269     1717.656     1764.651
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+1202  CPREV+I+R2    724.758      66  1581.516     1726.499     1769.750
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+1212  CPREV+F+I     718.811      83  1603.621     1920.531     1840.340
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+1213  CPREV+F+G4    717.704      83  1601.408     1918.317     1838.126
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+1214  CPREV+F+I+G4  717.797      84  1603.594     1935.687     1843.164
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+1215  CPREV+F+R2    717.376      84  1602.753     1934.846     1842.323
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+1224  CPREV+F+I+R2  717.490      85  1604.979     1953.075     1847.402
+Akaike Information Criterion:           FLU+G4
+Corrected Akaike Information Criterion: FLU+G4
+Bayesian Information Criterion:         FLU+G4
+Best-fit model: FLU+G4 chosen according to BIC
+
+All model information printed to C:\MALICHAVA\Virome\picorna-virome\miniproj\get_cluster_trees\trees\cluster_153.model.gz
+CPU time for ModelFinder: 10.141 seconds (0h:0m:10s)
+Wall-clock time for ModelFinder: 2.735 seconds (0h:0m:2s)
+Generating 1000 samples for ultrafast bootstrap (seed: 308630)...
+
+NOTE: 1 MB RAM (0 GB) is required!
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+Estimate model parameters (epsilon = 0.100)
+1. Initial log-likelihood: -714.221
+2. Current log-likelihood: -714.076
+Optimal log-likelihood: -714.076
+Gamma shape alpha: 0.241
+Parameters optimization took 2 rounds (0.014 sec)
+Wrote distance file to... 
+Computing ML distances based on estimated model parameters...
+Calculating distance matrix: done in 0.0262781 secs using 297.3% CPU
+Computing ML distances took 0.027207 sec (of wall-clock time) 0.078125 sec (of CPU time)
+Setting up auxiliary I and S matrices: done in 0.0007559 secs
+Constructing RapidNJ tree: done in 0.0001012 secs
+Computing RapidNJ tree took 0.000938 sec (of wall-clock time) 0.000000 sec (of CPU time)
+Log-likelihood of RapidNJ tree: -714.326
+--------------------------------------------------------------------
+|             INITIALIZING CANDIDATE TREE SET                      |
+--------------------------------------------------------------------
+Generating 98 parsimony trees... 0.070 second
+Computing log-likelihood of 98 initial trees ... 0.181 seconds
+Current best score: -710.919
+
+Do NNI search on 20 best initial trees
+Optimizing NNI: done in 0.0201927 secs using 309.5% CPU
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 1: -710.568
+Optimizing NNI: done in 0.0202351 secs
+Optimizing NNI: done in 0.0193459 secs
+Optimizing NNI: done in 0.0474023 secs using 395.6% CPU
+Optimizing NNI: done in 0.0461822 secs using 406% CPU
+Optimizing NNI: done in 0.0191153 secs
+Optimizing NNI: done in 0.0189454 secs
+Optimizing NNI: done in 0.0192738 secs using 648.5% CPU
+Optimizing NNI: done in 0.0280994 secs using 222.4% CPU
+Optimizing NNI: done in 0.0097935 secs using 638.2% CPU
+Iteration 10 / LogL: -714.076 / Time: 0h:0m:3s
+Optimizing NNI: done in 0.0282256 secs using 664.3% CPU
+Optimizing NNI: done in 0.0191676 secs using 326.1% CPU
+Optimizing NNI: done in 0.0189804 secs using 329.3% CPU
+Optimizing NNI: done in 0.0189633 secs
+Optimizing NNI: done in 0.0286223 secs using 436.7% CPU
+Optimizing NNI: done in 0.0422416 secs using 443.9% CPU
+Optimizing NNI: done in 0.0285254 secs using 438.2% CPU
+Optimizing NNI: done in 0.0175343 secs using 356.4% CPU
+Optimizing NNI: done in 0.0188626 secs using 331.3% CPU
+Optimizing NNI: done in 0.0186279 secs
+Iteration 20 / LogL: -715.070 / Time: 0h:0m:3s
+Finish initializing candidate tree set (20)
+Current best tree score: -710.568 / CPU time: 0.761
+Number of iterations: 20
+--------------------------------------------------------------------
+|               OPTIMIZING CANDIDATE TREE SET                      |
+--------------------------------------------------------------------
+Optimizing NNI: done in 0.0532423 secs using 352.2% CPU
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 21: -710.370
+Optimizing NNI: done in 0.0254799 secs using 245.3% CPU
+Optimizing NNI: done in 0.0730292 secs using 342.3% CPU
+Optimizing NNI: done in 0.0454074 secs using 412.9% CPU
+Optimizing NNI: done in 0.0463039 secs using 404.9% CPU
+Optimizing NNI: done in 0.0615374 secs using 406.3% CPU
+Optimizing NNI: done in 0.0353344 secs using 353.8% CPU
+Optimizing NNI: done in 0.0361225 secs using 346% CPU
+Optimizing NNI: done in 0.0269438 secs using 463.9% CPU
+Optimizing NNI: done in 0.0372026 secs using 504% CPU
+Iteration 30 / LogL: -710.572 / Time: 0h:0m:4s (0h:0m:4s left)
+Optimizing NNI: done in 0.0458053 secs using 409.3% CPU
+Optimizing NNI: done in 0.0528681 secs using 354.7% CPU
+Optimizing NNI: done in 0.055927 secs using 335.3% CPU
+Optimizing NNI: done in 0.0363919 secs using 515.2% CPU
+Optimizing NNI: done in 0.0734546 secs using 425.4% CPU
+Optimizing NNI: done in 0.0542155 secs using 345.8% CPU
+Optimizing NNI: done in 0.0502896 secs using 310.7% CPU
+Optimizing NNI: done in 0.0442639 secs using 423.6% CPU
+Optimizing NNI: done in 0.0545827 secs using 429.4% CPU
+Optimizing NNI: done in 0.0361571 secs using 345.7% CPU
+Iteration 40 / LogL: -710.572 / Time: 0h:0m:4s (0h:0m:3s left)
+Optimizing NNI: done in 0.0356866 secs using 350.3% CPU
+Optimizing NNI: done in 0.0342602 secs using 364.9% CPU
+Optimizing NNI: done in 0.034489 secs using 362.4% CPU
+Optimizing NNI: done in 0.0362597 secs using 344.7% CPU
+Optimizing NNI: done in 0.051683 secs using 332.6% CPU
+Optimizing NNI: done in 0.0598643 secs using 417.6% CPU
+Optimizing NNI: done in 0.044117 secs using 425% CPU
+Optimizing NNI: done in 0.0264567 secs using 472.5% CPU
+Optimizing NNI: done in 0.0433938 secs using 396.1% CPU
+Optimizing NNI: done in 0.044824 secs using 418.3% CPU
+Iteration 50 / LogL: -710.372 / Time: 0h:0m:5s (0h:0m:3s left)
+Log-likelihood cutoff on original alignment: -728.079
+Optimizing NNI: done in 0.024327 secs using 256.9% CPU
+Optimizing NNI: done in 0.0346191 secs using 361.1% CPU
+Optimizing NNI: done in 0.0356927 secs using 350.2% CPU
+Optimizing NNI: done in 0.0263878 secs using 236.9% CPU
+Optimizing NNI: done in 0.0435133 secs using 287.3% CPU
+Optimizing NNI: done in 0.035428 secs using 264.6% CPU
+Optimizing NNI: done in 0.0451083 secs using 415.7% CPU
+Optimizing NNI: done in 0.0441749 secs using 283% CPU
+Optimizing NNI: done in 0.0378818 secs using 330% CPU
+Optimizing NNI: done in 0.0444708 secs using 281.1% CPU
+Iteration 60 / LogL: -712.709 / Time: 0h:0m:5s (0h:0m:2s left)
+Optimizing NNI: done in 0.0460115 secs using 407.5% CPU
+Optimizing NNI: done in 0.0452768 secs using 379.6% CPU
+Optimizing NNI: done in 0.0436847 secs using 429.2% CPU
+Optimizing NNI: done in 0.0365712 secs using 512.7% CPU
+Optimizing NNI: done in 0.0616719 secs using 354.7% CPU
+Optimizing NNI: done in 0.0353804 secs using 530% CPU
+Optimizing NNI: done in 0.0515262 secs using 333.6% CPU
+Optimizing NNI: done in 0.0591636 secs using 316.9% CPU
+Optimizing NNI: done in 0.0430883 secs using 290.1% CPU
+Optimizing NNI: done in 0.0454604 secs using 412.4% CPU
+Iteration 70 / LogL: -716.700 / Time: 0h:0m:6s (0h:0m:2s left)
+Optimizing NNI: done in 0.04373 secs using 428.8% CPU
+Optimizing NNI: done in 0.0544844 secs using 458.8% CPU
+Optimizing NNI: done in 0.0341273 secs using 320.5% CPU
+Optimizing NNI: done in 0.0361412 secs using 518.8% CPU
+Optimizing NNI: done in 0.0327986 secs using 381.1% CPU
+Optimizing NNI: done in 0.0353274 secs using 353.8% CPU
+Optimizing NNI: done in 0.04441 secs using 422.2% CPU
+Optimizing NNI: done in 0.0449245 secs using 382.6% CPU
+Optimizing NNI: done in 0.047465 secs using 493.8% CPU
+Optimizing NNI: done in 0.0366617 secs using 341% CPU
+Iteration 80 / LogL: -710.371 / Time: 0h:0m:6s (0h:0m:1s left)
+Optimizing NNI: done in 0.0456779 secs using 273.7% CPU
+Optimizing NNI: done in 0.0370355 secs using 337.5% CPU
+Optimizing NNI: done in 0.0547522 secs using 342.5% CPU
+Optimizing NNI: done in 0.0353321 secs using 530.7% CPU
+Optimizing NNI: done in 0.0609256 secs using 359% CPU
+Optimizing NNI: done in 0.0556189 secs using 337.1% CPU
+Optimizing NNI: done in 0.0394125 secs using 475.7% CPU
+Optimizing NNI: done in 0.0270435 secs using 462.2% CPU
+Optimizing NNI: done in 0.0496464 secs using 377.7% CPU
+Optimizing NNI: done in 0.044461 secs using 246% CPU
+Iteration 90 / LogL: -711.801 / Time: 0h:0m:7s (0h:0m:1s left)
+Optimizing NNI: done in 0.0304443 secs using 410.6% CPU
+Optimizing NNI: done in 0.0494876 secs using 284.2% CPU
+Optimizing NNI: done in 0.0367732 secs using 297.4% CPU
+Optimizing NNI: done in 0.0456341 secs using 410.9% CPU
+Optimizing NNI: done in 0.043072 secs using 290.2% CPU
+Optimizing NNI: done in 0.0621403 secs using 402.3% CPU
+Optimizing NNI: done in 0.0537042 secs using 320% CPU
+Optimizing NNI: done in 0.0608255 secs using 411% CPU
+Optimizing NNI: done in 0.0452884 secs using 414% CPU
+Optimizing NNI: done in 0.0557849 secs using 448.1% CPU
+Iteration 100 / LogL: -710.371 / Time: 0h:0m:7s (0h:0m:1s left)
+Log-likelihood cutoff on original alignment: -728.942
+NOTE: Bootstrap correlation coefficient of split occurrence frequencies: 0.996
+Optimizing NNI: done in 0.03535 secs using 530.4% CPU
+Optimizing NNI: done in 0.0435809 secs using 430.2% CPU
+Optimizing NNI: done in 0.0447625 secs using 418.9% CPU
+Optimizing NNI: done in 0.0363994 secs using 300.5% CPU
+Optimizing NNI: done in 0.0357999 secs using 523.7% CPU
+Optimizing NNI: done in 0.0356868 secs using 350.3% CPU
+Optimizing NNI: done in 0.0543292 secs using 345.1% CPU
+Optimizing NNI: done in 0.043895 secs using 284.8% CPU
+Optimizing NNI: done in 0.0344819 secs using 362.5% CPU
+Optimizing NNI: done in 0.0455495 secs using 411.6% CPU
+Iteration 110 / LogL: -710.371 / Time: 0h:0m:8s (0h:0m:4s left)
+Optimizing NNI: done in 0.0434125 secs using 395.9% CPU
+Optimizing NNI: done in 0.0440922 secs using 425.2% CPU
+Optimizing NNI: done in 0.0537535 secs using 465.1% CPU
+Optimizing NNI: done in 0.0543672 secs using 459.8% CPU
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 114: -709.784
+Optimizing NNI: done in 0.0538062 secs using 464.6% CPU
+Optimizing NNI: done in 0.0400463 secs using 468.2% CPU
+Optimizing NNI: done in 0.0355222 secs using 527.8% CPU
+Optimizing NNI: done in 0.0458102 secs using 409.3% CPU
+Optimizing NNI: done in 0.0261077 secs using 478.8% CPU
+Optimizing NNI: done in 0.0357829 secs using 524% CPU
+Iteration 120 / LogL: -710.469 / Time: 0h:0m:8s (0h:0m:4s left)
+Optimizing NNI: done in 0.0259617 secs using 481.5% CPU
+Optimizing NNI: done in 0.0264541 secs using 472.5% CPU
+Optimizing NNI: done in 0.0437778 secs using 428.3% CPU
+Optimizing NNI: done in 0.0414351 secs using 452.5% CPU
+Optimizing NNI: done in 0.0450098 secs using 243% CPU
+Optimizing NNI: done in 0.0359767 secs using 304% CPU
+Optimizing NNI: done in 0.0457378 secs using 409.9% CPU
+Optimizing NNI: done in 0.0449274 secs using 417.3% CPU
+Optimizing NNI: done in 0.0653527 secs using 382.5% CPU
+Optimizing NNI: done in 0.0476512 secs using 393.5% CPU
+Iteration 130 / LogL: -717.919 / Time: 0h:0m:9s (0h:0m:4s left)
+Optimizing NNI: done in 0.036669 secs using 511.3% CPU
+Optimizing NNI: done in 0.0455211 secs using 411.9% CPU
+Optimizing NNI: done in 0.0523434 secs using 477.6% CPU
+Optimizing NNI: done in 0.0517289 secs using 362.5% CPU
+Optimizing NNI: done in 0.051705 secs using 362.6% CPU
+Optimizing NNI: done in 0.0431814 secs using 289.5% CPU
+Optimizing NNI: done in 0.0575323 secs using 325.9% CPU
+Optimizing NNI: done in 0.0352352 secs using 354.8% CPU
+Optimizing NNI: done in 0.0435165 secs using 287.2% CPU
+Optimizing NNI: done in 0.0352045 secs using 355.1% CPU
+Iteration 140 / LogL: -714.886 / Time: 0h:0m:9s (0h:0m:3s left)
+Optimizing NNI: done in 0.0441347 secs using 424.8% CPU
+Optimizing NNI: done in 0.0501134 secs using 374.2% CPU
+Optimizing NNI: done in 0.05409 secs using 462.2% CPU
+Optimizing NNI: done in 0.0173857 secs
+Optimizing NNI: done in 0.0669122 secs using 373.6% CPU
+Optimizing NNI: done in 0.0269603 secs using 463.6% CPU
+Optimizing NNI: done in 0.0445863 secs using 280.4% CPU
+Optimizing NNI: done in 0.034533 secs using 362% CPU
+Optimizing NNI: done in 0.0398593 secs using 470.4% CPU
+Optimizing NNI: done in 0.0412283 secs using 416.9% CPU
+Iteration 150 / LogL: -714.724 / Time: 0h:0m:10s (0h:0m:3s left)
+Log-likelihood cutoff on original alignment: -728.079
+Optimizing NNI: done in 0.0618434 secs using 480% CPU
+Optimizing NNI: done in 0.0402931 secs using 465.3% CPU
+Optimizing NNI: done in 0.0619928 secs using 277.2% CPU
+Optimizing NNI: done in 0.0402384 secs using 582.5% CPU
+Optimizing NNI: done in 0.0586187 secs using 319.9% CPU
+Optimizing NNI: done in 0.065938 secs using 379.1% CPU
+Optimizing NNI: done in 0.0293343 secs using 426.1% CPU
+Optimizing NNI: done in 0.0373821 secs using 292.6% CPU
+Optimizing NNI: done in 0.0525655 secs using 356.7% CPU
+Optimizing NNI: done in 0.0372948 secs using 335.2% CPU
+Iteration 160 / LogL: -709.784 / Time: 0h:0m:10s (0h:0m:2s left)
+Optimizing NNI: done in 0.0361255 secs using 302.8% CPU
+Optimizing NNI: done in 0.0610957 secs using 409.2% CPU
+Optimizing NNI: done in 0.0438002 secs using 428.1% CPU
+Optimizing NNI: done in 0.0460184 secs using 407.4% CPU
+Optimizing NNI: done in 0.0453026 secs using 413.9% CPU
+Optimizing NNI: done in 0.0456599 secs using 410.6% CPU
+Optimizing NNI: done in 0.0442036 secs using 424.2% CPU
+Optimizing NNI: done in 0.0521497 secs using 359.5% CPU
+Optimizing NNI: done in 0.0409074 secs using 305.6% CPU
+Optimizing NNI: done in 0.0447276 secs using 419.2% CPU
+Iteration 170 / LogL: -709.785 / Time: 0h:0m:11s (0h:0m:2s left)
+Optimizing NNI: done in 0.0525388 secs using 475.8% CPU
+Optimizing NNI: done in 0.0370617 secs using 337.3% CPU
+Optimizing NNI: done in 0.0272955 secs using 458% CPU
+Optimizing NNI: done in 0.037063 secs using 505.9% CPU
+Optimizing NNI: done in 0.0462207 secs using 405.7% CPU
+Optimizing NNI: done in 0.0453752 secs using 275.5% CPU
+Optimizing NNI: done in 0.0456405 secs using 410.8% CPU
+Optimizing NNI: done in 0.0454805 secs using 412.3% CPU
+Optimizing NNI: done in 0.0235304 secs using 265.6% CPU
+Optimizing NNI: done in 0.0267827 secs using 408.4% CPU
+Iteration 180 / LogL: -711.216 / Time: 0h:0m:11s (0h:0m:1s left)
+Optimizing NNI: done in 0.0358111 secs using 349.1% CPU
+Optimizing NNI: done in 0.0443068 secs using 423.2% CPU
+Optimizing NNI: done in 0.0254836 secs using 490.5% CPU
+Optimizing NNI: done in 0.0520989 secs using 479.9% CPU
+Optimizing NNI: done in 0.0358172 secs using 349% CPU
+Optimizing NNI: done in 0.0441778 secs using 424.4% CPU
+Optimizing NNI: done in 0.0448197 secs using 418.3% CPU
+Optimizing NNI: done in 0.054541 secs using 343.8% CPU
+Optimizing NNI: done in 0.0267989 secs using 233.2% CPU
+Optimizing NNI: done in 0.0462948 secs using 405% CPU
+Iteration 190 / LogL: -713.399 / Time: 0h:0m:12s (0h:0m:1s left)
+Optimizing NNI: done in 0.0363777 secs using 343.6% CPU
+Optimizing NNI: done in 0.041142 secs using 303.8% CPU
+Optimizing NNI: done in 0.0386861 secs using 323.1% CPU
+Optimizing NNI: done in 0.0470494 secs using 398.5% CPU
+Optimizing NNI: done in 0.0544703 secs using 459% CPU
+Optimizing NNI: done in 0.0475668 secs using 394.2% CPU
+Optimizing NNI: done in 0.0437356 secs using 428.7% CPU
+Optimizing NNI: done in 0.0358182 secs using 349% CPU
+Optimizing NNI: done in 0.0462144 secs using 405.7% CPU
+Optimizing NNI: done in 0.0357925 secs using 523.9% CPU
+Iteration 200 / LogL: -716.710 / Time: 0h:0m:12s (0h:0m:0s left)
+Log-likelihood cutoff on original alignment: -728.079
+NOTE: Bootstrap correlation coefficient of split occurrence frequencies: 0.986
+NOTE: UFBoot does not converge, continue at least 100 more iterations
+Optimizing NNI: done in 0.0543734 secs using 459.8% CPU
+Optimizing NNI: done in 0.0134404 secs
+Optimizing NNI: done in 0.0355901 secs using 351.2% CPU
+Optimizing NNI: done in 0.0609045 secs using 410.5% CPU
+Optimizing NNI: done in 0.0619232 secs using 403.7% CPU
+Optimizing NNI: done in 0.0369922 secs using 295.7% CPU
+Optimizing NNI: done in 0.0272056 secs using 459.5% CPU
+Optimizing NNI: done in 0.0543918 secs using 459.6% CPU
+Optimizing NNI: done in 0.0451912 secs using 414.9% CPU
+Optimizing NNI: done in 0.0627244 secs using 398.6% CPU
+Iteration 210 / LogL: -709.784 / Time: 0h:0m:13s (0h:0m:4s left)
+Optimizing NNI: done in 0.0172016 secs
+Optimizing NNI: done in 0.0363867 secs using 343.5% CPU
+Optimizing NNI: done in 0.0368123 secs using 297.1% CPU
+Optimizing NNI: done in 0.0346185 secs using 361.1% CPU
+Optimizing NNI: done in 0.0373686 secs using 334.5% CPU
+Optimizing NNI: done in 0.0266817 secs using 409.9% CPU
+Optimizing NNI: done in 0.0624082 secs using 400.6% CPU
+Optimizing NNI: done in 0.0418324 secs using 298.8% CPU
+Optimizing NNI: done in 0.0545137 secs using 344% CPU
+Optimizing NNI: done in 0.0531806 secs using 470.1% CPU
+BETTER TREE FOUND at iteration 220: -709.784
+Iteration 220 / LogL: -709.784 / Time: 0h:0m:13s (0h:0m:5s left)
+Optimizing NNI: done in 0.0692443 secs using 451.3% CPU
+Optimizing NNI: done in 0.0538298 secs using 406.4% CPU
+Optimizing NNI: done in 0.0260298 secs using 480.2% CPU
+Optimizing NNI: done in 0.0450265 secs using 277.6% CPU
+Optimizing NNI: done in 0.0267174 secs using 467.9% CPU
+Optimizing NNI: done in 0.0364127 secs using 472% CPU
+Optimizing NNI: done in 0.0465385 secs using 402.9% CPU
+Optimizing NNI: done in 0.0529981 secs using 353.8% CPU
+Optimizing NNI: done in 0.0440145 secs using 390.5% CPU
+Optimizing NNI: done in 0.0639358 secs using 391% CPU
+Iteration 230 / LogL: -711.216 / Time: 0h:0m:14s (0h:0m:4s left)
+Optimizing NNI: done in 0.0479328 secs using 391.2% CPU
+Optimizing NNI: done in 0.0552403 secs using 311.1% CPU
+Optimizing NNI: done in 0.0442706 secs using 423.5% CPU
+Optimizing NNI: done in 0.0236921 secs using 527.6% CPU
+Optimizing NNI: done in 0.0362381 secs using 517.4% CPU
+Optimizing NNI: done in 0.0559664 secs using 446.7% CPU
+Optimizing NNI: done in 0.0677044 secs using 369.3% CPU
+Optimizing NNI: done in 0.03734 secs using 334.8% CPU
+Optimizing NNI: done in 0.0621039 secs using 402.6% CPU
+BETTER TREE FOUND at iteration 239: -709.783
+Optimizing NNI: done in 0.0358663 secs using 348.5% CPU
+Iteration 240 / LogL: -717.421 / Time: 0h:0m:15s (0h:0m:5s left)
+Optimizing NNI: done in 0.0466511 secs using 401.9% CPU
+Optimizing NNI: done in 0.0539341 secs using 347.6% CPU
+Optimizing NNI: done in 0.0444563 secs using 421.8% CPU
+Optimizing NNI: done in 0.0512738 secs using 365.7% CPU
+Optimizing NNI: done in 0.0388482 secs using 442.4% CPU
+Optimizing NNI: done in 0.0473389 secs using 396.1% CPU
+Optimizing NNI: done in 0.0470675 secs using 398.4% CPU
+Optimizing NNI: done in 0.0373087 secs using 335% CPU
+Optimizing NNI: done in 0.0450741 secs using 277.3% CPU
+Optimizing NNI: done in 0.0538096 secs using 435.6% CPU
+Iteration 250 / LogL: -716.753 / Time: 0h:0m:15s (0h:0m:4s left)
+Log-likelihood cutoff on original alignment: -728.079
+Optimizing NNI: done in 0.0445 secs using 421.3% CPU
+Optimizing NNI: done in 0.0353963 secs using 353.1% CPU
+Optimizing NNI: done in 0.0450385 secs using 381.6% CPU
+Optimizing NNI: done in 0.0349523 secs using 491.7% CPU
+Optimizing NNI: done in 0.0505761 secs using 494.3% CPU
+Optimizing NNI: done in 0.0612304 secs using 408.3% CPU
+Optimizing NNI: done in 0.0454572 secs using 412.5% CPU
+Optimizing NNI: done in 0.0261202 secs using 478.6% CPU
+Optimizing NNI: done in 0.044384 secs using 422.4% CPU
+Optimizing NNI: done in 0.0530687 secs using 471.1% CPU
+Iteration 260 / LogL: -709.784 / Time: 0h:0m:16s (0h:0m:4s left)
+Optimizing NNI: done in 0.0449684 secs using 417% CPU
+Optimizing NNI: done in 0.0333302 secs using 375% CPU
+Optimizing NNI: done in 0.06114 secs using 408.9% CPU
+Optimizing NNI: done in 0.0360345 secs using 346.9% CPU
+Optimizing NNI: done in 0.0445603 secs using 280.5% CPU
+Optimizing NNI: done in 0.0455776 secs using 411.4% CPU
+Optimizing NNI: done in 0.0625154 secs using 399.9% CPU
+Optimizing NNI: done in 0.0348416 secs using 538.1% CPU
+Optimizing NNI: done in 0.0460725 secs using 407% CPU
+Optimizing NNI: done in 0.0342912 secs using 364.5% CPU
+Iteration 270 / LogL: -709.784 / Time: 0h:0m:16s (0h:0m:3s left)
+Optimizing NNI: done in 0.0263445 secs using 415.2% CPU
+Optimizing NNI: done in 0.0364797 secs using 514% CPU
+Optimizing NNI: done in 0.0457177 secs using 410.1% CPU
+Optimizing NNI: done in 0.0448493 secs using 418.1% CPU
+Optimizing NNI: done in 0.0459054 secs using 408.4% CPU
+Optimizing NNI: done in 0.0366857 secs using 425.9% CPU
+Optimizing NNI: done in 0.0336766 secs using 371.2% CPU
+Optimizing NNI: done in 0.0311811 secs using 400.9% CPU
+Optimizing NNI: done in 0.0457781 secs using 409.6% CPU
+Optimizing NNI: done in 0.058646 secs using 319.7% CPU
+Iteration 280 / LogL: -711.222 / Time: 0h:0m:17s (0h:0m:3s left)
+Optimizing NNI: done in 0.0508021 secs using 369.1% CPU
+Optimizing NNI: done in 0.0273622 secs using 399.7% CPU
+Optimizing NNI: done in 0.0647521 secs using 482.6% CPU
+Optimizing NNI: done in 0.0318605 secs using 392.3% CPU
+Optimizing NNI: done in 0.0422563 secs using 443.7% CPU
+Optimizing NNI: done in 0.0642696 secs using 486.2% CPU
+Optimizing NNI: done in 0.0362664 secs using 517% CPU
+Optimizing NNI: done in 0.0536641 secs using 436.7% CPU
+Optimizing NNI: done in 0.0369908 secs using 506.9% CPU
+Optimizing NNI: done in 0.0353915 secs using 353.2% CPU
+BETTER TREE FOUND at iteration 290: -709.783
+Iteration 290 / LogL: -709.783 / Time: 0h:0m:17s (0h:0m:5s left)
+Optimizing NNI: done in 0.0359646 secs using 347.6% CPU
+Optimizing NNI: done in 0.0555442 secs using 337.6% CPU
+Optimizing NNI: done in 0.0354054 secs using 353.1% CPU
+Optimizing NNI: done in 0.044676 secs using 419.7% CPU
+Optimizing NNI: done in 0.0615797 secs using 406% CPU
+Optimizing NNI: done in 0.0526197 secs using 356.3% CPU
+Optimizing NNI: done in 0.0362653 secs using 344.7% CPU
+Optimizing NNI: done in 0.0264599 secs using 472.4% CPU
+Optimizing NNI: done in 0.0502586 secs using 497.4% CPU
+Optimizing NNI: done in 0.0539728 secs using 463.2% CPU
+Iteration 300 / LogL: -709.785 / Time: 0h:0m:18s (0h:0m:4s left)
+Log-likelihood cutoff on original alignment: -728.721
+NOTE: Bootstrap correlation coefficient of split occurrence frequencies: 0.995
+Optimizing NNI: done in 0.0428186 secs using 291.9% CPU
+Optimizing NNI: done in 0.0346454 secs using 360.8% CPU
+Optimizing NNI: done in 0.0492753 secs using 380.5% CPU
+Optimizing NNI: done in 0.0276078 secs using 396.2% CPU
+Optimizing NNI: done in 0.0472297 secs using 397% CPU
+Optimizing NNI: done in 0.0531158 secs using 353% CPU
+Optimizing NNI: done in 0.0355034 secs using 352.1% CPU
+Optimizing NNI: done in 0.0270874 secs using 403.8% CPU
+Optimizing NNI: done in 0.0460724 secs using 407% CPU
+Optimizing NNI: done in 0.0362234 secs using 517.6% CPU
+Iteration 310 / LogL: -709.784 / Time: 0h:0m:18s (0h:0m:4s left)
+Optimizing NNI: done in 0.0612659 secs using 306% CPU
+Optimizing NNI: done in 0.0451537 secs using 415.2% CPU
+Optimizing NNI: done in 0.0520746 secs using 360.1% CPU
+Optimizing NNI: done in 0.0604097 secs using 413.8% CPU
+Optimizing NNI: done in 0.0442282 secs using 423.9% CPU
+Optimizing NNI: done in 0.0438369 secs using 427.7% CPU
+Optimizing NNI: done in 0.0183134 secs
+Optimizing NNI: done in 0.0260677 secs using 479.5% CPU
+Optimizing NNI: done in 0.0269339 secs using 232% CPU
+Optimizing NNI: done in 0.045293 secs using 414% CPU
+Iteration 320 / LogL: -709.784 / Time: 0h:0m:19s (0h:0m:4s left)
+Optimizing NNI: done in 0.0369391 secs using 338.4% CPU
+Optimizing NNI: done in 0.0459165 secs using 374.3% CPU
+Optimizing NNI: done in 0.0454736 secs using 412.3% CPU
+Optimizing NNI: done in 0.0439403 secs using 391.2% CPU
+Optimizing NNI: done in 0.0430377 secs using 435.7% CPU
+Optimizing NNI: done in 0.0462794 secs using 405.1% CPU
+Optimizing NNI: done in 0.0355444 secs using 527.5% CPU
+Optimizing NNI: done in 0.0454511 secs using 412.5% CPU
+Optimizing NNI: done in 0.0346609 secs using 360.6% CPU
+Optimizing NNI: done in 0.0512928 secs using 365.5% CPU
+Iteration 330 / LogL: -709.784 / Time: 0h:0m:20s (0h:0m:3s left)
+Optimizing NNI: done in 0.0167777 secs
+Optimizing NNI: done in 0.0350013 secs using 357.1% CPU
+Optimizing NNI: done in 0.0514828 secs using 394.5% CPU
+Optimizing NNI: done in 0.0454157 secs using 412.9% CPU
+Optimizing NNI: done in 0.0537136 secs using 465.4% CPU
+Optimizing NNI: done in 0.0569458 secs using 439% CPU
+Optimizing NNI: done in 0.0270847 secs using 461.5% CPU
+Optimizing NNI: done in 0.0532889 secs using 439.8% CPU
+Optimizing NNI: done in 0.0354819 secs using 352.3% CPU
+Optimizing NNI: done in 0.0567141 secs using 330.6% CPU
+Iteration 340 / LogL: -713.112 / Time: 0h:0m:20s (0h:0m:3s left)
+Optimizing NNI: done in 0.0462492 secs using 371.6% CPU
+Optimizing NNI: done in 0.0518668 secs using 331.4% CPU
+Optimizing NNI: done in 0.0353683 secs using 353.4% CPU
+Optimizing NNI: done in 0.034864 secs using 358.5% CPU
+Optimizing NNI: done in 0.0368065 secs using 509.4% CPU
+Optimizing NNI: done in 0.0361826 secs using 518.2% CPU
+Optimizing NNI: done in 0.0334862 secs using 373.3% CPU
+Optimizing NNI: done in 0.0441007 secs using 425.2% CPU
+Optimizing NNI: done in 0.0554264 secs using 422.9% CPU
+Optimizing NNI: done in 0.0362874 secs using 516.7% CPU
+Iteration 350 / LogL: -711.222 / Time: 0h:0m:21s (0h:0m:2s left)
+Log-likelihood cutoff on original alignment: -728.721
+Optimizing NNI: done in 0.0362647 secs using 344.7% CPU
+Optimizing NNI: done in 0.0275135 secs using 454.3% CPU
+Optimizing NNI: done in 0.0363795 secs using 343.6% CPU
+Optimizing NNI: done in 0.0354712 secs using 352.4% CPU
+Optimizing NNI: done in 0.0451272 secs using 415.5% CPU
+Optimizing NNI: done in 0.01699 secs
+Optimizing NNI: done in 0.0465059 secs using 403.2% CPU
+Optimizing NNI: done in 0.0525266 secs using 357% CPU
+Optimizing NNI: done in 0.0573092 secs using 409% CPU
+Optimizing NNI: done in 0.0475482 secs using 361.5% CPU
+Iteration 360 / LogL: -713.111 / Time: 0h:0m:21s (0h:0m:2s left)
+Optimizing NNI: done in 0.0373764 secs using 334.4% CPU
+Optimizing NNI: done in 0.0716214 secs using 414.5% CPU
+Optimizing NNI: done in 0.0267774 secs using 466.8% CPU
+Optimizing NNI: done in 0.0434156 secs using 431.9% CPU
+Optimizing NNI: done in 0.062686 secs using 398.8% CPU
+Optimizing NNI: done in 0.0471555 secs using 397.6% CPU
+Optimizing NNI: done in 0.0456351 secs using 410.9% CPU
+Optimizing NNI: done in 0.0452473 secs using 414.4% CPU
+Optimizing NNI: done in 0.0465312 secs using 369.4% CPU
+Optimizing NNI: done in 0.0630159 secs using 396.7% CPU
+Iteration 370 / LogL: -709.785 / Time: 0h:0m:22s (0h:0m:1s left)
+Optimizing NNI: done in 0.0625883 secs using 399.4% CPU
+Optimizing NNI: done in 0.0365907 secs using 512.4% CPU
+Optimizing NNI: done in 0.0361978 secs using 345.3% CPU
+Optimizing NNI: done in 0.0262663 secs using 416.4% CPU
+Optimizing NNI: done in 0.0360095 secs using 347.1% CPU
+Optimizing NNI: done in 0.0356412 secs using 350.7% CPU
+Optimizing NNI: done in 0.0591961 secs using 422.3% CPU
+Optimizing NNI: done in 0.0358148 secs using 349% CPU
+Optimizing NNI: done in 0.0271542 secs using 460.3% CPU
+Optimizing NNI: done in 0.0356062 secs using 526.6% CPU
+Iteration 380 / LogL: -713.111 / Time: 0h:0m:22s (0h:0m:1s left)
+Optimizing NNI: done in 0.0444812 secs using 421.5% CPU
+Optimizing NNI: done in 0.0482794 secs using 517.8% CPU
+Optimizing NNI: done in 0.0447677 secs using 279.2% CPU
+Optimizing NNI: done in 0.0363185 secs using 516.3% CPU
+Optimizing NNI: done in 0.045671 secs using 410.5% CPU
+Optimizing NNI: done in 0.0434062 secs using 396% CPU
+Optimizing NNI: done in 0.0467202 secs using 401.3% CPU
+Optimizing NNI: done in 0.0451134 secs using 415.6% CPU
+Optimizing NNI: done in 0.047228 secs using 397% CPU
+Optimizing NNI: done in 0.0267158 secs using 467.9% CPU
+Iteration 390 / LogL: -709.784 / Time: 0h:0m:23s (0h:0m:0s left)
+Optimizing NNI: done in 0.046151 secs using 406.3% CPU
+TREE SEARCH COMPLETED AFTER 391 ITERATIONS / Time: 0h:0m:23s
+
+--------------------------------------------------------------------
+|                    FINALIZING TREE SEARCH                        |
+--------------------------------------------------------------------
+Performs final model parameters optimization
+Estimate model parameters (epsilon = 0.010)
+1. Initial log-likelihood: -709.783
+Optimal log-likelihood: -709.783
+Gamma shape alpha: 0.243
+Parameters optimization took 1 rounds (0.003 sec)
+BEST SCORE FOUND : -709.783
+Creating bootstrap support values...
+Split supports printed to NEXUS file C:\MALICHAVA\Virome\picorna-virome\miniproj\get_cluster_trees\trees\cluster_153.splits.nex
+Total tree length: 0.459
+
+Total number of iterations: 391
+CPU time used for tree search: 81.375 sec (0h:1m:21s)
+Wall-clock time used for tree search: 20.787 sec (0h:0m:20s)
+Total CPU time used: 92.078 sec (0h:1m:32s)
+Total wall-clock time used: 23.687 sec (0h:0m:23s)
+
+Computing bootstrap consensus tree...
+Reading input file C:\MALICHAVA\Virome\picorna-virome\miniproj\get_cluster_trees\trees\cluster_153.splits.nex...
+33 taxa and 802 splits.
+Consensus tree written to C:\MALICHAVA\Virome\picorna-virome\miniproj\get_cluster_trees\trees\cluster_153.contree
+Reading input trees file C:\MALICHAVA\Virome\picorna-virome\miniproj\get_cluster_trees\trees\cluster_153.contree
+Log-likelihood of consensus tree: -709.789
+
+Analysis results written to: 
+  IQ-TREE report:                C:\MALICHAVA\Virome\picorna-virome\miniproj\get_cluster_trees\trees\cluster_153.iqtree
+  Maximum-likelihood tree:       C:\MALICHAVA\Virome\picorna-virome\miniproj\get_cluster_trees\trees\cluster_153.treefile
+  Likelihood distances:          C:\MALICHAVA\Virome\picorna-virome\miniproj\get_cluster_trees\trees\cluster_153.mldist
+
+Ultrafast bootstrap approximation results written to:
+  Split support values:          C:\MALICHAVA\Virome\picorna-virome\miniproj\get_cluster_trees\trees\cluster_153.splits.nex
+  Consensus tree:                C:\MALICHAVA\Virome\picorna-virome\miniproj\get_cluster_trees\trees\cluster_153.contree
+  Screen log file:               C:\MALICHAVA\Virome\picorna-virome\miniproj\get_cluster_trees\trees\cluster_153.log
+
+Date and Time: Thu Dec 17 16:59:25 2026

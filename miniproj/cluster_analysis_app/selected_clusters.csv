@@ -6,9 +6,9 @@ cluster_number,center,member_norm,n_seqs_in_cluster,country,sublocation,geo_loca
 1,EU847218/CHN/2006/Miniopterus-magnater/NA,KY054507/CHN/2011/Miniopterus-fuliginosus/NA,10,CHN,,China,2011.0,Miniopterus fuliginosus,bat,,KY054507,True
 1,EU847218/CHN/2006/Miniopterus-magnater/NA,KY054508/CHN/2010/Miniopterus-fuliginosus/NA,10,CHN,,China,2010.0,Miniopterus fuliginosus,bat,,KY054508,True
 1,EU847218/CHN/2006/Miniopterus-magnater/NA,KY054509/CHN/2010/Miniopterus-fuliginosus/NA,10,CHN,,China,2010.0,Miniopterus fuliginosus,bat,,KY054509,True
-1,EU847218/CHN/2006/Miniopterus-magnater/NA,MG840968/KOR/NA/Miniopterus-schreibersii/NA,10,KOR,,South Korea,,Miniopterus schreibersii,bat,,MG840968,True
-1,EU847218/CHN/2006/Miniopterus-magnater/NA,MG841009/KOR/NA/Miniopterus-schreibersii/NA,10,KOR,,South Korea,,Miniopterus schreibersii,bat,,MG841009,True
-1,EU847218/CHN/2006/Miniopterus-magnater/NA,MG841026/KOR/NA/Miniopterus-schreibersii/NA,10,KOR,,South Korea,,Miniopterus schreibersii,bat,,MG841026,True
+1,EU847218/CHN/2006/Miniopterus-magnater/NA,MG840968/KOR/NA/Miniopterus-schreibersii/NA,10,KOR,,South Korea,2016.0,Miniopterus schreibersii,bat,,MG840968,True
+1,EU847218/CHN/2006/Miniopterus-magnater/NA,MG841009/KOR/NA/Miniopterus-schreibersii/NA,10,KOR,,South Korea,2016.0,Miniopterus schreibersii,bat,,MG841009,True
+1,EU847218/CHN/2006/Miniopterus-magnater/NA,MG841026/KOR/NA/Miniopterus-schreibersii/NA,10,KOR,,South Korea,2016.0,Miniopterus schreibersii,bat,,MG841026,True
 25,SRR24113076_k141_5530/CHN/2016/Myotis_chinensis/NA,FJ571081/CHN/2005/Myotis-pilosus/NA,16,CHN,Anhui,China:Anhui,2005.0,Myotis pilosus,bat,,FJ571081,True
 25,SRR24113076_k141_5530/CHN/2016/Myotis_chinensis/NA,KX702337/CHN/2015/Myotis-pilosus/NA,16,CHN,,China,2015.0,Myotis pilosus,bat,,KX702337,True
 25,SRR24113076_k141_5530/CHN/2016/Myotis_chinensis/NA,KX858434/KHM/2011/Myotis-horsfieldii/NA,16,KHM,,Cambodia,2011.0,Myotis horsfieldii,bat,,KX858434,True
@@ -30,9 +30,9 @@ cluster_number,center,member_norm,n_seqs_in_cluster,country,sublocation,geo_loca
 34,OR613304/CHN/2022/Miniopterus-schreibersii/NA,JX863707/MMR/2008/Miniopterus-fuliginosus/NA,12,MMR,,Myanmar,2008.0,Miniopterus fuliginosus,bat,,JX863707,True
 34,OR613304/CHN/2022/Miniopterus-schreibersii/NA,KJ571392/CHN/2008/Miniopterus-magnater/NA,12,CHN,,China,2008.0,Miniopterus magnater,bat,,KJ571392,True
 34,OR613304/CHN/2022/Miniopterus-schreibersii/NA,KY054217/LAO/2012/Miniopterus-magnater/NA,12,THA,,Thailand,2012.0,Miniopterus magnater,bat,,KY054217,True
-34,OR613304/CHN/2022/Miniopterus-schreibersii/NA,MG840977/KOR/NA/Miniopterus-schreibersii/NA,12,KOR,,South Korea,,Miniopterus schreibersii,bat,,MG840977,True
-34,OR613304/CHN/2022/Miniopterus-schreibersii/NA,MG840978/KOR/NA/Miniopterus-schreibersii/NA,12,KOR,,South Korea,,Miniopterus schreibersii,bat,,MG840978,True
-34,OR613304/CHN/2022/Miniopterus-schreibersii/NA,MG841012/KOR/NA/Miniopterus-schreibersii/NA,12,KOR,,South Korea,,Miniopterus schreibersii,bat,,MG841012,True
+34,OR613304/CHN/2022/Miniopterus-schreibersii/NA,MG840977/KOR/NA/Miniopterus-schreibersii/NA,12,KOR,,South Korea,2016.0,Miniopterus schreibersii,bat,,MG840977,True
+34,OR613304/CHN/2022/Miniopterus-schreibersii/NA,MG840978/KOR/NA/Miniopterus-schreibersii/NA,12,KOR,,South Korea,2016.0,Miniopterus schreibersii,bat,,MG840978,True
+34,OR613304/CHN/2022/Miniopterus-schreibersii/NA,MG841012/KOR/NA/Miniopterus-schreibersii/NA,12,KOR,,South Korea,2016.0,Miniopterus schreibersii,bat,,MG841012,True
 34,OR613304/CHN/2022/Miniopterus-schreibersii/NA,MK004976/CHN/2016/Miniopterus-schreibersii/NA,12,CHN,Guangxi,China: Guangxi,2016.0,Miniopterus schreibersii,bat,,MK004976,True
 34,OR613304/CHN/2022/Miniopterus-schreibersii/NA,OR613300/CHN/2015/Miniopterus-schreibersii/NA,12,CHN,Guangxi,China: Guangxi,2015.0,Miniopterus schreibersii,bat,,OR613300,True
 34,OR613304/CHN/2022/Miniopterus-schreibersii/NA,OR613301/CHN/2015/Miniopterus-schreibersii/NA,12,CHN,Guangxi,China: Guangxi,2015.0,Miniopterus schreibersii,bat,,OR613301,True
@@ -45,12 +45,12 @@ cluster_number,center,member_norm,n_seqs_in_cluster,country,sublocation,geo_loca
 66,EU847191/CHN/2005/Miniopterus-magnater/NA,KY054093/LAO/2013/Miniopterus-magnater/NA,14,THA,,Thailand,2013.0,Miniopterus magnater,bat,,KY054093,True
 66,EU847191/CHN/2005/Miniopterus-magnater/NA,KY054306/LAO/2013/Miniopterus-magnater/NA,14,THA,,Thailand,2013.0,Miniopterus magnater,bat,,KY054306,True
 66,EU847191/CHN/2005/Miniopterus-magnater/NA,KY054545/CHN/2010/Miniopterus-fuliginosus/NA,14,CHN,,China,2010.0,Miniopterus fuliginosus,bat,,KY054545,True
-66,EU847191/CHN/2005/Miniopterus-magnater/NA,MG840974/KOR/NA/Miniopterus-schreibersii/NA,14,KOR,,South Korea,,Miniopterus schreibersii,bat,,MG840974,True
-66,EU847191/CHN/2005/Miniopterus-magnater/NA,MG840975/KOR/NA/Miniopterus-schreibersii/NA,14,KOR,,South Korea,,Miniopterus schreibersii,bat,,MG840975,True
-66,EU847191/CHN/2005/Miniopterus-magnater/NA,MG840976/KOR/NA/Miniopterus-schreibersii/NA,14,KOR,,South Korea,,Miniopterus schreibersii,bat,,MG840976,True
-66,EU847191/CHN/2005/Miniopterus-magnater/NA,MG840984/KOR/NA/Miniopterus-schreibersii/NA,14,KOR,,South Korea,,Miniopterus schreibersii,bat,,MG840984,True
-66,EU847191/CHN/2005/Miniopterus-magnater/NA,MG840985/KOR/NA/Miniopterus-schreibersii/NA,14,KOR,,South Korea,,Miniopterus schreibersii,bat,,MG840985,True
-66,EU847191/CHN/2005/Miniopterus-magnater/NA,MG841008/KOR/NA/Miniopterus-schreibersii/NA,14,KOR,,South Korea,,Miniopterus schreibersii,bat,,MG841008,True
+66,EU847191/CHN/2005/Miniopterus-magnater/NA,MG840974/KOR/NA/Miniopterus-schreibersii/NA,14,KOR,,South Korea,2016.0,Miniopterus schreibersii,bat,,MG840974,True
+66,EU847191/CHN/2005/Miniopterus-magnater/NA,MG840975/KOR/NA/Miniopterus-schreibersii/NA,14,KOR,,South Korea,2016.0,Miniopterus schreibersii,bat,,MG840975,True
+66,EU847191/CHN/2005/Miniopterus-magnater/NA,MG840976/KOR/NA/Miniopterus-schreibersii/NA,14,KOR,,South Korea,2016.0,Miniopterus schreibersii,bat,,MG840976,True
+66,EU847191/CHN/2005/Miniopterus-magnater/NA,MG840984/KOR/NA/Miniopterus-schreibersii/NA,14,KOR,,South Korea,2016.0,Miniopterus schreibersii,bat,,MG840984,True
+66,EU847191/CHN/2005/Miniopterus-magnater/NA,MG840985/KOR/NA/Miniopterus-schreibersii/NA,14,KOR,,South Korea,2016.0,Miniopterus schreibersii,bat,,MG840985,True
+66,EU847191/CHN/2005/Miniopterus-magnater/NA,MG841008/KOR/NA/Miniopterus-schreibersii/NA,14,KOR,,South Korea,2016.0,Miniopterus schreibersii,bat,,MG841008,True
 138,OR951077/CHN/2016/NA/NA,FJ571087/CHN/2007/Taphozous-melanopogon/NA,19,CHN,Guangxi,China:Guangxi,2007.0,Taphozous melanopogon,bat,,FJ571087,True
 138,OR951077/CHN/2016/NA/NA,FJ571109/CHN/2007/Taphozous-melanopogon/NA,19,CHN,Guangxi,China:Guangxi,2007.0,Taphozous melanopogon,bat,,FJ571109,True
 138,OR951077/CHN/2016/NA/NA,KY054236/LAO/2012/Taphozous-melanopogon/NA,19,THA,,Thailand,2012.0,Taphozous melanopogon,bat,,KY054236,True
@@ -173,12 +173,12 @@ cluster_number,center,member_norm,n_seqs_in_cluster,country,sublocation,geo_loca
 219,EU847165/CHN/2004/Myotis-chinensis/NA,KX702351/CHN/2015/Myotis-pequinius/NA,19,CHN,,China,2015.0,Myotis pequinius,bat,,KX702351,True
 219,EU847165/CHN/2004/Myotis-chinensis/NA,KX702352/CHN/2015/Myotis-pequinius/NA,19,CHN,,China,2015.0,Myotis pequinius,bat,,KX702352,True
 219,EU847165/CHN/2004/Myotis-chinensis/NA,KX702353/CHN/2015/Myotis-pequinius/NA,19,CHN,,China,2015.0,Myotis pequinius,bat,,KX702353,True
-219,EU847165/CHN/2004/Myotis-chinensis/NA,MG840955/KOR/NA/Myotis-petax/NA,19,KOR,,South Korea,,Myotis petax,bat,,MG840955,True
-219,EU847165/CHN/2004/Myotis-chinensis/NA,MG840958/KOR/NA/Myotis-petax/NA,19,KOR,,South Korea,,Myotis petax,bat,,MG840958,True
-219,EU847165/CHN/2004/Myotis-chinensis/NA,MG840959/KOR/NA/Myotis-petax/NA,19,KOR,,South Korea,,Myotis petax,bat,,MG840959,True
-219,EU847165/CHN/2004/Myotis-chinensis/NA,MG840960/KOR/NA/Myotis-petax/NA,19,KOR,,South Korea,,Myotis petax,bat,,MG840960,True
-219,EU847165/CHN/2004/Myotis-chinensis/NA,MG840961/KOR/NA/Myotis-petax/NA,19,KOR,,South Korea,,Myotis petax,bat,,MG840961,True
-219,EU847165/CHN/2004/Myotis-chinensis/NA,MG840963/KOR/NA/Myotis-petax/NA,19,KOR,,South Korea,,Myotis petax,bat,,MG840963,True
+219,EU847165/CHN/2004/Myotis-chinensis/NA,MG840955/KOR/NA/Myotis-petax/NA,19,KOR,,South Korea,2016.0,Myotis petax,bat,,MG840955,True
+219,EU847165/CHN/2004/Myotis-chinensis/NA,MG840958/KOR/NA/Myotis-petax/NA,19,KOR,,South Korea,2016.0,Myotis petax,bat,,MG840958,True
+219,EU847165/CHN/2004/Myotis-chinensis/NA,MG840959/KOR/NA/Myotis-petax/NA,19,KOR,,South Korea,2016.0,Myotis petax,bat,,MG840959,True
+219,EU847165/CHN/2004/Myotis-chinensis/NA,MG840960/KOR/NA/Myotis-petax/NA,19,KOR,,South Korea,2016.0,Myotis petax,bat,,MG840960,True
+219,EU847165/CHN/2004/Myotis-chinensis/NA,MG840961/KOR/NA/Myotis-petax/NA,19,KOR,,South Korea,2016.0,Myotis petax,bat,,MG840961,True
+219,EU847165/CHN/2004/Myotis-chinensis/NA,MG840963/KOR/NA/Myotis-petax/NA,19,KOR,,South Korea,2016.0,Myotis petax,bat,,MG840963,True
 219,EU847165/CHN/2004/Myotis-chinensis/NA,OP121131/CHN/2020/Myotis-fimbriatus/NA,19,CHN,,China,2020.0,Myotis fimbriatus,bat,,OP121131,True
 219,EU847165/CHN/2004/Myotis-chinensis/NA,OR951016/CHN/2020/Myotis-chinensis/NA,19,CHN,,China,2020.0,Myotis chinensis,bat,,OR951016,True
 221,OR951072/CHN/2016/Myotis-chinensis/NA,EU847146/CHN/2004/Myotis-chinensis/NA,10,CHN,Hong Kong,China: Hong Kong,2004.0,Myotis chinensis,bat,,EU847146,True
@@ -260,9 +260,9 @@ cluster_number,center,member_norm,n_seqs_in_cluster,country,sublocation,geo_loca
 404,EU847153/CHN/2005/Miniopterus-magnater/NA,KY054134/LAO/2013/Miniopterus-magnater/NA,20,THA,,Thailand,2013.0,Miniopterus magnater,bat,,KY054134,True
 404,EU847153/CHN/2005/Miniopterus-magnater/NA,KY054303/LAO/2013/Miniopterus-magnater/NA,20,THA,,Thailand,2013.0,Miniopterus magnater,bat,,KY054303,True
 404,EU847153/CHN/2005/Miniopterus-magnater/NA,LC810951/JPN/2021/Miniopterus-fuliginosus/NA,20,JPN,,Japan,2021.0,Miniopterus fuliginosus,bat,,LC810951,True
-404,EU847153/CHN/2005/Miniopterus-magnater/NA,MG840998/KOR/NA/Miniopterus-schreibersii/NA,20,KOR,,South Korea,,Miniopterus schreibersii,bat,,MG840998,True
-404,EU847153/CHN/2005/Miniopterus-magnater/NA,MG840999/KOR/NA/Miniopterus-schreibersii/NA,20,KOR,,South Korea,,Miniopterus schreibersii,bat,,MG840999,True
-404,EU847153/CHN/2005/Miniopterus-magnater/NA,MG841000/KOR/NA/Miniopterus-schreibersii/NA,20,KOR,,South Korea,,Miniopterus schreibersii,bat,,MG841000,True
+404,EU847153/CHN/2005/Miniopterus-magnater/NA,MG840998/KOR/NA/Miniopterus-schreibersii/NA,20,KOR,,South Korea,2016.0,Miniopterus schreibersii,bat,,MG840998,True
+404,EU847153/CHN/2005/Miniopterus-magnater/NA,MG840999/KOR/NA/Miniopterus-schreibersii/NA,20,KOR,,South Korea,2016.0,Miniopterus schreibersii,bat,,MG840999,True
+404,EU847153/CHN/2005/Miniopterus-magnater/NA,MG841000/KOR/NA/Miniopterus-schreibersii/NA,20,KOR,,South Korea,2016.0,Miniopterus schreibersii,bat,,MG841000,True
 404,EU847153/CHN/2005/Miniopterus-magnater/NA,PP825859/CHN/2023/Miniopterus-schreibersii/NA,20,CHN,Guangdong,China: Guangdong,2023.0,Miniopterus schreibersii,bat,,PP825859,True
 406,EU847213/CHN/2005/Miniopterus-magnater/NA,EU847185/CHN/2005/Miniopterus-magnater/NA,24,CHN,Hong Kong,China: Hong Kong,2005.0,Miniopterus magnater,bat,,EU847185,True
 406,EU847213/CHN/2005/Miniopterus-magnater/NA,EU847200/CHN/2006/Miniopterus-pusillus/NA,24,CHN,Hong Kong,China: Hong Kong,2006.0,Miniopterus pusillus,bat,,EU847200,True
@@ -276,15 +276,15 @@ cluster_number,center,member_norm,n_seqs_in_cluster,country,sublocation,geo_loca
 406,EU847213/CHN/2005/Miniopterus-magnater/NA,KU510470/GAB/2009/Miniopterus-inflatus/NA,24,GAB,,Gabon,2009.0,Miniopterus inflatus,bat,,KU510470,True
 406,EU847213/CHN/2005/Miniopterus-magnater/NA,KY054003/COG/2012/Triaenops-persicus/NA,24,COG,,Republic of the Congo,2012.0,Triaenops persicus,bat,,KY054003,True
 406,EU847213/CHN/2005/Miniopterus-magnater/NA,KY054125/LAO/2013/Miniopterus-magnater/NA,24,THA,,Thailand,2013.0,Miniopterus magnater,bat,,KY054125,True
-406,EU847213/CHN/2005/Miniopterus-magnater/NA,MG840987/KOR/NA/Miniopterus-schreibersii/NA,24,KOR,,South Korea,,Miniopterus schreibersii,bat,,MG840987,True
-406,EU847213/CHN/2005/Miniopterus-magnater/NA,MG841018/KOR/NA/Miniopterus-schreibersii/NA,24,KOR,,South Korea,,Miniopterus schreibersii,bat,,MG841018,True
-406,EU847213/CHN/2005/Miniopterus-magnater/NA,MG841020/KOR/NA/Miniopterus-schreibersii/NA,24,KOR,,South Korea,,Miniopterus schreibersii,bat,,MG841020,True
-406,EU847213/CHN/2005/Miniopterus-magnater/NA,MG841027/KOR/NA/Miniopterus-schreibersii/NA,24,KOR,,South Korea,,Miniopterus schreibersii,bat,,MG841027,True
-406,EU847213/CHN/2005/Miniopterus-magnater/NA,MG841028/KOR/NA/Miniopterus-schreibersii/NA,24,KOR,,South Korea,,Miniopterus schreibersii,bat,,MG841028,True
-406,EU847213/CHN/2005/Miniopterus-magnater/NA,MG841030/KOR/NA/Miniopterus-schreibersii/NA,24,KOR,,South Korea,,Miniopterus schreibersii,bat,,MG841030,True
-406,EU847213/CHN/2005/Miniopterus-magnater/NA,MG841031/KOR/NA/Miniopterus-schreibersii/NA,24,KOR,,South Korea,,Miniopterus schreibersii,bat,,MG841031,True
-406,EU847213/CHN/2005/Miniopterus-magnater/NA,MG841032/KOR/NA/Miniopterus-schreibersii/NA,24,KOR,,South Korea,,Miniopterus schreibersii,bat,,MG841032,True
-406,EU847213/CHN/2005/Miniopterus-magnater/NA,MG841034/KOR/NA/Miniopterus-schreibersii/NA,24,KOR,,South Korea,,Miniopterus schreibersii,bat,,MG841034,True
+406,EU847213/CHN/2005/Miniopterus-magnater/NA,MG840987/KOR/NA/Miniopterus-schreibersii/NA,24,KOR,,South Korea,2016.0,Miniopterus schreibersii,bat,,MG840987,True
+406,EU847213/CHN/2005/Miniopterus-magnater/NA,MG841018/KOR/NA/Miniopterus-schreibersii/NA,24,KOR,,South Korea,2016.0,Miniopterus schreibersii,bat,,MG841018,True
+406,EU847213/CHN/2005/Miniopterus-magnater/NA,MG841020/KOR/NA/Miniopterus-schreibersii/NA,24,KOR,,South Korea,2016.0,Miniopterus schreibersii,bat,,MG841020,True
+406,EU847213/CHN/2005/Miniopterus-magnater/NA,MG841027/KOR/NA/Miniopterus-schreibersii/NA,24,KOR,,South Korea,2016.0,Miniopterus schreibersii,bat,,MG841027,True
+406,EU847213/CHN/2005/Miniopterus-magnater/NA,MG841028/KOR/NA/Miniopterus-schreibersii/NA,24,KOR,,South Korea,2016.0,Miniopterus schreibersii,bat,,MG841028,True
+406,EU847213/CHN/2005/Miniopterus-magnater/NA,MG841030/KOR/NA/Miniopterus-schreibersii/NA,24,KOR,,South Korea,2016.0,Miniopterus schreibersii,bat,,MG841030,True
+406,EU847213/CHN/2005/Miniopterus-magnater/NA,MG841031/KOR/NA/Miniopterus-schreibersii/NA,24,KOR,,South Korea,2016.0,Miniopterus schreibersii,bat,,MG841031,True
+406,EU847213/CHN/2005/Miniopterus-magnater/NA,MG841032/KOR/NA/Miniopterus-schreibersii/NA,24,KOR,,South Korea,2016.0,Miniopterus schreibersii,bat,,MG841032,True
+406,EU847213/CHN/2005/Miniopterus-magnater/NA,MG841034/KOR/NA/Miniopterus-schreibersii/NA,24,KOR,,South Korea,2016.0,Miniopterus schreibersii,bat,,MG841034,True
 406,EU847213/CHN/2005/Miniopterus-magnater/NA,OP589977/AUS/2013/Miniopterus-orianae/NA,24,AUS,Yass,Australia: Yass,2013.0,Miniopterus orianae,bat,,OP589977,True
 406,EU847213/CHN/2005/Miniopterus-magnater/NA,SRR27962830_k141_6149/ESP/2022/Miniopterus-schreibersii/NA,24,ESP,,,2022.0,Miniopterus schreibersii,bat,,SRR27962830_k141_6149,False
 406,EU847213/CHN/2005/Miniopterus-magnater/NA,SRR28250537_k141_24845/KEN/2015/Miniopterus-sp.-clade-10-TD-2020/NA,24,KEN,,,2015.0,Miniopterus sp. clade 10 TD 2020,bat,,SRR28250537_k141_24845,False
@@ -297,10 +297,10 @@ cluster_number,center,member_norm,n_seqs_in_cluster,country,sublocation,geo_loca
 408,EU847154/CHN/2005/Miniopterus-pusillus/NA,KY054207/LAO/2013/Miniopterus-magnater/NA,12,THA,,Thailand,2013.0,Miniopterus magnater,bat,,KY054207,True
 408,EU847154/CHN/2005/Miniopterus-pusillus/NA,KY054208/LAO/2013/Miniopterus-magnater/NA,12,THA,,Thailand,2013.0,Miniopterus magnater,bat,,KY054208,True
 408,EU847154/CHN/2005/Miniopterus-pusillus/NA,LC810949/JPN/2021/Miniopterus-fuliginosus/NA,12,JPN,,Japan,2021.0,Miniopterus fuliginosus,bat,,LC810949,True
-408,EU847154/CHN/2005/Miniopterus-pusillus/NA,MG841029/KOR/NA/Miniopterus-schreibersii/NA,12,KOR,,South Korea,,Miniopterus schreibersii,bat,,MG841029,True
+408,EU847154/CHN/2005/Miniopterus-pusillus/NA,MG841029/KOR/NA/Miniopterus-schreibersii/NA,12,KOR,,South Korea,2016.0,Miniopterus schreibersii,bat,,MG841029,True
 408,EU847154/CHN/2005/Miniopterus-pusillus/NA,OP589978/AUS/2013/Miniopterus-orianae/NA,12,AUS,Yass,Australia: Yass,2013.0,Miniopterus orianae,bat,,OP589978,True
 408,EU847154/CHN/2005/Miniopterus-pusillus/NA,PP825860/CHN/2023/Miniopterus-schreibersii/NA,12,CHN,Guangdong,China: Guangdong,2023.0,Miniopterus schreibersii,bat,,PP825860,True
-444,OR951069/CHN/2017/Rousettus-leschenaultii/NA,KT003283/CHN/NA/Megaerops-kusnotoi/NA,21,CHN,Yunnan,China: Yunnan,,Megaerops kusnotoi,bat,,KT003283,True
+444,OR951069/CHN/2017/Rousettus-leschenaultii/NA,KT003283/CHN/NA/Megaerops-kusnotoi/NA,21,CHN,Yunnan,China: Yunnan,2015.0,Megaerops kusnotoi,bat,,KT003283,True
 444,OR951069/CHN/2017/Rousettus-leschenaultii/NA,KX645667/LAO/2011/NA/NA,21,LAO,PDR,Laos: PDR,2011.0,,bat,,KX645667,True
 444,OR951069/CHN/2017/Rousettus-leschenaultii/NA,KX858350/LAO/2011/NA/NA,21,LAO,,Laos,2011.0,,bat,,KX858350,True
 444,OR951069/CHN/2017/Rousettus-leschenaultii/NA,KX858351/LAO/2011/NA/NA,21,LAO,,Laos,2011.0,,bat,,KX858351,True

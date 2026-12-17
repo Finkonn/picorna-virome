@@ -1,0 +1,71 @@
+$ C:\MALICHAVA\Tools\mafft-win\mafft.bat --auto --thread 4 C:\MALICHAVA\Virome\picorna-virome\miniproj\get_cluster_trees\cluster_fastas\cluster_66.faa > C:\MALICHAVA\Virome\picorna-virome\miniproj\get_cluster_trees\aligned\cluster_66.aln.fasta
+
+Active code page: 65001
+ 
+Preparing environment to run MAFFT on Windows. 
+This may take a while, if real-time scanning by anti-virus software is on. 
+
+It may take a while before the calculation starts
+if being scanned by anti-virus software.
+Also consider using a faster version for Windows 10:
+https://mafft.cbrc.jp/alignment/software/wsl.html
+outputhat23=16
+treein = 0
+compacttree = 0
+rescale = 1
+All-to-all alignment.
+    0 / 14 (by thread   0)    10 / 14 (by thread   1) tbfast-pair (aa) Version 7.429
+alg=L, model=BLOSUM62, 2.00, -0.10, +0.10, noshift, amax=0.0
+4 thread(s)
+
+outputhat23=16
+Loading 'hat3.seed' ... 
+done.
+Writing hat3 for iterative refinement
+rescale = 1
+Gap Penalty = -1.53, +0.00, +0.00
+tbutree = 1, compacttree = 0
+Constructing a UPGMA tree ... 
+    0 / 14   10 / 14
+done.
+
+Progressive alignment ... 
+STEP     1 /13 (thread    0) STEP     2 /13 (thread    1) STEP     3 /13 (thread    3) STEP     5 /13 (thread    0) STEP     6 /13 (thread    1) STEP     4 /13 (thread    2) STEP     9 /13 (thread    1) STEP     7 /13 (thread    3) STEP     8 /13 (thread    0) STEP    10 /13 (thread    1) STEP    11 /13 (thread    2) STEP    12 /13 (thread    3) STEP    13 /13 (thread    0) 
+done.
+C:\MALICHAVA\Tools\mafft-win\usr\lib\mafft\tbfast.exe (aa) Version 7.429
+alg=A, model=BLOSUM62, 1.53, -0.00, -0.00, noshift, amax=0.0
+4 thread(s)
+
+minimumweight = 0.000010
+autosubalignment = 0.000000
+nthread = 4
+randomseed = 0
+blosum 62 / kimura 200
+poffset = 0
+niter = 16
+sueff_global = 0.100000
+nadd = 16
+Loading 'hat3' ... done.
+rescale = 1
+
+    0 / 14   10 / 14
+Segment   1/  1    1- 130
+001-0000-1 (thread    3) identical     001-0001-0 (thread    1) identical     001-0002-0 (thread    4) identical     001-0002-1 (thread    2) identical     001-0004-0 (thread    3) identical     001-0005-1 (thread    1) identical     001-0006-1 (thread    2) identical     001-0007-0 (thread    4) identical     001-0008-0 (thread    3) identical     001-0009-1 (thread    1) identical     001-0010-1 (thread    4) identical     001-0010-0 (thread    2) identical     001-0012-0 (thread    3) identical     001-0013-1 (thread    1) identical     001-0014-0 (thread    3) identical     001-0015-1 (thread    2) identical     001-0016-0 (thread    4) identical     001-0017-1 (thread    1) identical     001-0018-0 (thread    3) identical     001-0019-1 (thread    2) identical     001-0020-0 (thread    4) identical     001-0021-1 (thread    1) identical     001-0022-0 (thread    3) identical     001-0023-1 (thread    4) identical     001-0024-1 (thread    2) identical     
+Converged.
+done
+C:\MALICHAVA\Tools\mafft-win\usr\lib\mafft\dvtditr.exe (aa) Version 7.429
+alg=A, model=BLOSUM62, 1.53, -0.00, -0.00, noshift, amax=0.0
+4 thread(s)
+
+
+Strategy:
+ L-INS-i (Probably most accurate, very slow)
+ Iterative refinement method (<16) with LOCAL pairwise alignment information
+
+If unsure which option to use, try 'mafft --auto input > output'.
+For more information, see 'mafft --help', 'mafft --man' and the mafft page.
+
+The default gap scoring scheme has been changed in version 7.110 (2013 Oct).
+It tends to insert more gaps into gap-rich regions than previous versions.
+To disable this change, add the --leavegappyregion option.
+
