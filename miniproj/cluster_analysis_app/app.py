@@ -1,5 +1,4 @@
 import os
-import csv
 import re
 
 import pandas as pd
@@ -22,7 +21,7 @@ st.markdown(
 
 APP_DIR = os.path.dirname(os.path.abspath(__file__))
 CSV_PATH = os.path.join(APP_DIR, "clusters_members_normalized.csv")
-EXPORT_DIR = os.path.join(APP_DIR)
+EXPORT_DIR = APP_DIR
 
 NA_COLOR = "#9ca3af"
 HOST_COL = "host_names_normalized"
@@ -33,14 +32,11 @@ CLASS_COL = "host_class"
 VIRUS_COL = "virus"
 
 
-# ---------- normalization helpers ----------
 def norm(s):
     if s is None:
         return ""
-    s = str(s).strip()
-    s = s.replace("_", " ")
-    s = re.sub(r"\s+", " ", s)
-    return s
+    s = str(s).strip().replace("_", " ")
+    return re.sub(r"\s+", " ", s)
 
 
 def norm_year(s):
@@ -58,18 +54,6 @@ def norm_year(s):
     return v
 
 
-def region_key(country, sublocation):
-    c = norm(country)
-    s = norm(sublocation)
-    if not c and not s:
-        return "NA"
-    if not s or s == "NA":
-        return f"{c}: NA" if c else "NA"
-    if not c or c == "NA":
-        return f"NA: {s}"
-    return f"{c}: {s}"
-
-
 def _normalize_na(series):
     return (series.astype(str)
             .replace({"nan": "NA", "None": "NA", "": "NA", "NaN": "NA"})
@@ -80,24 +64,32 @@ def _region_label(r):
     return str(r).replace(",", ";")
 
 
-# ---------- data ----------
 @st.cache_data
 def load():
     df = pd.read_csv(CSV_PATH)
     df["cluster_number"] = df["cluster_number"].astype(int)
     df["n_seqs_in_cluster"] = df["n_seqs_in_cluster"].astype(int)
 
-    for col in ("country", "sublocation",
-                HOST_COL, CLASS_COL, VIRUS_COL, "accession"):
+    for col in ("country", "sublocation", HOST_COL, CLASS_COL, VIRUS_COL, "accession"):
         df[col] = df[col].fillna("NA").astype(str)
 
     df[YEAR_COL] = df[YEAR_COL].map(norm_year)
     df["is_genbank"] = df["is_genbank"].astype(bool)
-
     df["country_norm"] = df[COUNTRY_COL].map(norm)
     df["sublocation_norm"] = df[SUB_COL].map(norm)
-    df["region"] = df["geo_location"].fillna("NA").astype(str).str.strip().replace("", "NA")
+    df["region"] = (df["geo_location"].fillna("NA").astype(str)
+                    .str.strip().replace("", "NA"))
+
+    if "center" in df.columns:
+        df["center"] = df["center"].fillna("NA").astype(str)
+    else:
+        df["center"] = "NA"
     return df
+
+
+@st.cache_data
+def get_centers(df):
+    return df.sort_index().groupby("cluster_number", as_index=False).first()
 
 
 @st.cache_data
@@ -111,7 +103,7 @@ def summary(df):
         a, b = int(y.min()), int(y.max())
         return f"{a}-{b}" if a != b else str(a)
 
-    out = pd.DataFrame({
+    return pd.DataFrame({
         "n_seqs": g.size(),
         "n_countries": g[COUNTRY_COL].apply(
             lambda s: s.map(norm).replace("", pd.NA).replace("NA", pd.NA).nunique()),
@@ -123,14 +115,13 @@ def summary(df):
         "class_set": g[CLASS_COL].apply(lambda s: frozenset(s)),
         "classes": g[CLASS_COL].apply(lambda s: ",".join(sorted(set(s)))),
     }).reset_index().sort_values("cluster_number")
-    return out
 
 
 df = load()
 summ = summary(df)
+centers_all = get_centers(df)
 
 
-# ---------- chart helpers ----------
 def _count_with_na(series, sort_numeric=False):
     s = _normalize_na(series)
     vc = s.value_counts(dropna=False)
@@ -153,9 +144,7 @@ def distribution_bar_chart(series, color, height=360, title=None,
             head = pd.concat([head, vc.loc[["NA"]]])
         vc = head
 
-    order = list(vc.index)
-    if not sort_numeric:
-        order = list(vc.sort_values(ascending=True).index)
+    order = list(vc.index) if sort_numeric else list(vc.sort_values(ascending=True).index)
     vc = vc.reindex(order).dropna()
 
     d = vc.reset_index()
@@ -180,19 +169,6 @@ def distribution_bar_chart(series, color, height=360, title=None,
     return fig
 
 
-def na_count(series):
-    return int((_normalize_na(series) == "NA").sum())
-
-
-def n_categories(series, exclude_na=True):
-    s = _normalize_na(series)
-    v = s.nunique()
-    if exclude_na and "NA" in s.unique():
-        v -= 1
-    return int(v)
-
-
-# ---------- slider + number input pair ----------
 def slider_with_input(label, min_v, max_v, default_v, key_prefix):
     sk = f"{key_prefix}_slider"
     nk = f"{key_prefix}_num"
@@ -206,8 +182,7 @@ def slider_with_input(label, min_v, max_v, default_v, key_prefix):
         st.session_state[nk] = int(st.session_state[sk])
 
     def _on_num():
-        v = int(st.session_state[nk])
-        v = max(min_v, min(max_v, v))
+        v = max(min_v, min(max_v, int(st.session_state[nk])))
         st.session_state[nk] = v
         st.session_state[sk] = v
 
@@ -223,7 +198,6 @@ def slider_with_input(label, min_v, max_v, default_v, key_prefix):
     return int(st.session_state[sk])
 
 
-# ---------- sidebar ----------
 st.sidebar.header("Filters")
 
 class_filter = st.sidebar.multiselect(
@@ -254,14 +228,10 @@ all_countries = sorted(df[COUNTRY_COL].unique().tolist())
 all_years = sorted(df[YEAR_COL].unique().tolist())
 all_viruses = sorted(df[VIRUS_COL].unique().tolist())
 
-host_filter = st.sidebar.multiselect(
-    "Clusters containing host(s):", all_hosts, default=[])
-country_filter = st.sidebar.multiselect(
-    "Clusters containing country/countries:", all_countries, default=[])
-year_filter = st.sidebar.multiselect(
-    "Clusters containing year(s):", all_years, default=[])
-virus_filter = st.sidebar.multiselect(
-    "Clusters containing virus(es):", all_viruses, default=[])
+host_filter = st.sidebar.multiselect("Clusters containing host(s):", all_hosts, default=[])
+country_filter = st.sidebar.multiselect("Clusters containing country/countries:", all_countries, default=[])
+year_filter = st.sidebar.multiselect("Clusters containing year(s):", all_years, default=[])
+virus_filter = st.sidebar.multiselect("Clusters containing virus(es):", all_viruses, default=[])
 
 view = summ.copy()
 if class_filter:
@@ -272,18 +242,15 @@ view = view[view["n_seqs"] >= min_seqs]
 view = view[view["n_countries"] >= min_countries]
 view = view[view["n_regions"] >= min_regions]
 
-if host_filter:
-    keep = df.loc[df[HOST_COL].isin(host_filter), "cluster_number"].unique()
-    view = view[view["cluster_number"].isin(keep)]
-if country_filter:
-    keep = df.loc[df[COUNTRY_COL].isin(country_filter), "cluster_number"].unique()
-    view = view[view["cluster_number"].isin(keep)]
-if year_filter:
-    keep = df.loc[df[YEAR_COL].isin(year_filter), "cluster_number"].unique()
-    view = view[view["cluster_number"].isin(keep)]
-if virus_filter:
-    keep = df.loc[df[VIRUS_COL].isin(virus_filter), "cluster_number"].unique()
-    view = view[view["cluster_number"].isin(keep)]
+for flt, col in (
+    (host_filter, HOST_COL),
+    (country_filter, COUNTRY_COL),
+    (year_filter, YEAR_COL),
+    (virus_filter, VIRUS_COL),
+):
+    if flt:
+        keep = df.loc[df[col].isin(flt), "cluster_number"].unique()
+        view = view[view["cluster_number"].isin(keep)]
 
 any_filter = any([
     class_filter, class_contains,
@@ -292,16 +259,13 @@ any_filter = any([
     host_filter, country_filter, year_filter, virus_filter,
 ])
 
-# ---------- header (centered) ----------
 st.markdown(
     "<h1 style='text-align:center; margin:0 0 0.4rem 0;'>Cluster browser</h1>",
     unsafe_allow_html=True,
 )
 
-# ---------- layout ----------
 col_table, col_detail = st.columns([1, 1.7], gap="large")
 
-# init table key counter (for clearing selection)
 if "table_key_n" not in st.session_state:
     st.session_state["table_key_n"] = 0
 
@@ -331,8 +295,7 @@ with col_table:
         selection_mode="multi-row",
         key=f"cluster_table_{st.session_state['table_key_n']}",
         column_config={
-            "Cluster number": st.column_config.NumberColumn("Cluster number",
-                                                            format="C%d"),
+            "Cluster number": st.column_config.NumberColumn("Cluster number", format="C%d"),
         },
     )
 
@@ -340,17 +303,12 @@ with col_table:
     picked_nums = (view.iloc[selected_rows]["cluster_number"].astype(int).tolist()
                    if selected_rows else [])
 
-# ---------- export / clear ----------
-# ---------- export / clear ----------
-with col_table:
     if picked_nums:
         b1, b2 = st.columns(2)
         with b1:
             if st.button("💾 Save selected", use_container_width=True):
-                # read the raw CSV exactly as it is (same columns, same order)
                 raw = pd.read_csv(CSV_PATH)
                 raw["cluster_number"] = raw["cluster_number"].astype(int)
-
                 sel = raw[raw["cluster_number"].isin(picked_nums)].copy()
 
                 os.makedirs(EXPORT_DIR, exist_ok=True)
@@ -366,18 +324,22 @@ with col_table:
                 st.session_state["table_key_n"] += 1
                 st.rerun()
 
-# =========================================================
-# OVERVIEW
-# =========================================================
-def overview_panel(df, view, title=None, show_top_chart=False, show_members=True):
+
+def overview_panel(view, title=None, show_top_chart=False, show_members=True, key_prefix="ov"):
     if title:
         st.subheader(title)
 
-    sub_view = df[df["cluster_number"].isin(view["cluster_number"])]
+    if len(view) == 0:
+        st.info("No sequences to show.")
+        return
 
-    # top chart — only when no filters are applied
     if show_top_chart:
-        cls = view["classes"].value_counts().reset_index()
+        if "classes" in view.columns:
+            cls_src = view
+        else:
+            active = view["cluster_number"].unique()
+            cls_src = summ[summ["cluster_number"].isin(active)]
+        cls = cls_src["classes"].value_counts().reset_index()
         cls.columns = ["classes", "n_clusters"]
         fig_cls = px.bar(cls, x="classes", y="n_clusters",
                          text="n_clusters", color_discrete_sequence=["#6b7280"])
@@ -386,12 +348,11 @@ def overview_panel(df, view, title=None, show_top_chart=False, show_members=True
                               xaxis_title=None, yaxis_title="clusters",
                               xaxis=dict(tickangle=-30), showlegend=False)
         st.markdown("**Clusters by host-class composition**")
-        st.plotly_chart(fig_cls, use_container_width=True, key="ov_class_bar")
+        st.plotly_chart(fig_cls, use_container_width=True, key=f"{key_prefix}_class_bar")
 
-    # Cluster sequences — right after Overview title, before graphs
     if show_members:
         with st.expander("Cluster sequences"):
-            seq_table = sub_view[[
+            seq_table = view[[
                 "cluster_number", "member_norm", "region",
                 YEAR_COL, HOST_COL, CLASS_COL, VIRUS_COL
             ]].rename(columns={
@@ -403,42 +364,35 @@ def overview_panel(df, view, title=None, show_top_chart=False, show_members=True
                 CLASS_COL: "Host class",
                 VIRUS_COL: "Virus species",
             })
-            st.dataframe(
-                seq_table,
-                use_container_width=True,
-                hide_index=True,
-            )
+            st.dataframe(seq_table, use_container_width=True, hide_index=True)
 
     c1, c2, c3 = st.columns(3)
     with c1:
         st.plotly_chart(
-            distribution_bar_chart(sub_view[HOST_COL], "#d97706", 420,
-                                   title="Host", top_n=20),
-            use_container_width=True, key="ov_host")
+            distribution_bar_chart(view[HOST_COL], "#d97706", 420, title="Host", top_n=20),
+            use_container_width=True, key=f"{key_prefix}_host")
     with c2:
         st.plotly_chart(
-            distribution_bar_chart(sub_view[COUNTRY_COL], "#059669", 420,
-                                   title="Country", top_n=20),
-            use_container_width=True, key="ov_country")
+            distribution_bar_chart(view[COUNTRY_COL], "#059669", 420, title="Country", top_n=20),
+            use_container_width=True, key=f"{key_prefix}_country")
     with c3:
         st.plotly_chart(
-            distribution_bar_chart(sub_view[YEAR_COL], "#2563eb", 420,
-                                   title="Year", sort_numeric=True),
-            use_container_width=True, key="ov_year")
+            distribution_bar_chart(view[YEAR_COL], "#2563eb", 420, title="Year", sort_numeric=True),
+            use_container_width=True, key=f"{key_prefix}_year")
 
     st.plotly_chart(
         distribution_bar_chart(
-            sub_view["region"], "#4C72B0",
-            max(360, 22 * min(25, sub_view["region"].nunique()) + 60),
-            title="Regions", top_n=25,
-            label_transform=_region_label),
-        use_container_width=True, key="ov_region")
+            view["region"], "#4C72B0",
+            max(360, 22 * min(25, view["region"].nunique()) + 60),
+            title="Regions", top_n=25, label_transform=_region_label),
+        use_container_width=True, key=f"{key_prefix}_region")
 
     st.plotly_chart(
-        distribution_bar_chart(sub_view[VIRUS_COL], "#9333ea",
-                               max(320, 20 * len(sub_view[VIRUS_COL].unique())),
-                               title="Virus", top_n=20),
-        use_container_width=True, key="ov_virus")
+        distribution_bar_chart(
+            view[VIRUS_COL], "#9333ea",
+            max(320, 20 * len(view[VIRUS_COL].unique())),
+            title="Virus", top_n=20),
+        use_container_width=True, key=f"{key_prefix}_virus")
 
 
 with col_detail:
@@ -447,27 +401,40 @@ with col_detail:
         st.stop()
 
     if len(picked_nums) == 0:
-        overview_panel(
-            df, view,
-            title=f"Overview of {view['cluster_number'].nunique()} clusters "
-                  f"(N = {int(view['n_seqs'].sum())})",
-            show_top_chart=(not any_filter),
-            show_members=True,
-        )
+        active_clusters = view["cluster_number"].tolist()
+        title_prefix = (f"Overview of {view['cluster_number'].nunique()} clusters "
+                        f"(N = {int(view['n_seqs'].sum())})")
+        show_top = not any_filter
     else:
+        active_clusters = picked_nums
         sel_view = view[view["cluster_number"].isin(picked_nums)]
+        title_prefix = (f"Overview of {len(picked_nums)} clusters "
+                        f"(N = {int(sel_view['n_seqs'].sum())})")
+        show_top = False
+
+    tab_seq, tab_centers = st.tabs(["Sequences", "Cluster centers"])
+
+    with tab_seq:
+        sub_view = df[df["cluster_number"].isin(active_clusters)].copy()
         overview_panel(
-            df, sel_view,
-            title=f"Overview of {len(picked_nums)} clusters "
-                  f"(N = {int(sel_view['n_seqs'].sum())})",
-            show_top_chart=False,
+            sub_view,
+            title=title_prefix,
+            show_top_chart=show_top,
             show_members=True,
+            key_prefix="seq",
+        )
+
+    with tab_centers:
+        centers_view = centers_all[centers_all["cluster_number"].isin(active_clusters)].copy()
+        overview_panel(
+            centers_view,
+            title=f"Cluster centers — {title_prefix}",
+            show_top_chart=False,
+            show_members=False,
+            key_prefix="centers",
         )
 
 
-# =========================================================
-# BOTTOM — top-10 stacked panel
-# =========================================================
 st.divider()
 st.subheader("Top 10 clusters")
 
